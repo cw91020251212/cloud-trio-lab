@@ -1,5 +1,7 @@
 雲端搭檔｜開始使用
 
+文字大小：頁頂揀「加大」或「特大」，揀返「大字」就還原。每課影片下有跟住旁白更新嘅大字字幕；撳「睇完整大字講稿」可以停低慢慢睇。舊七課概念教室都可以離線打開：course/classic/index.html。
+
 先將整個教材 ZIP 解壓縮。Windows 右鍵 ZIP 揀「全部解壓縮」；Mac 雙擊 ZIP。唔好喺壓縮檔預覽入面開網站或改程式。
 
 離線睇課程
@@ -16,9 +18,9 @@ verify.txt 記低製作時實際做過嘅測試。自己帳戶登入、部署、
 1. 先備份原網站。打開你現有 Pages 使用嘅 publishing source，核對係邊個分支及邊個資料夾。如設定係 /docs，就放入 docs；如係分支根目錄，就放喺根目錄。
 2. 將成個 course/ 資料夾複製到 publishing source 內。保持 index.html 喺 course/ 入面。唔好把 course 內檔案搬出嚟覆蓋舊網站首頁。若原本已有 course/，先改名或備份，唔好直接覆蓋。
 3. 如果 Pages 係由 GitHub Actions 自建，將 course/ 加入實際輸出／上傳嘅網站產物，單放喺原始碼未必會被發布。唔需要改成另一個 publishing source。
-4. 提交同推送，等 Pages 部署完成。教材預設嘅 HTTPS 網址係：
-   https://cw91020251212.github.io/cloud-trio-lab/course/
-   呢個係預定發布位置。要等擁有該倉庫嘅人完成部署，公開網址先有教材。其他帳戶或倉庫會有另一條網址。
+4. 提交同推送，等 Pages 部署完成。呢套教材嘅公開原站係：
+   https://cw91020251212.github.io/cloud-trio-lab/
+   如果係將教材放喺你自己網站嘅 course/，先用下方工具將分享網址改成你自己網站嘅實際地址。
 5. 用公開 HTTPS 網址測首頁、影片同一個練習 ZIP。再直接打開 assets/whatsapp-course.jpg，確認係圖片而唔係錯誤頁。
 
 WhatsApp 分享預覽

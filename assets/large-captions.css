@@ -1,0 +1,58 @@
+/* All rem sizes inherit the shared html[data-reading] scale from the header. */
+body[data-page^="lessons/"] { font-size: 1rem; }
+.large-captions {
+  margin-top: .7rem;
+  padding: .8rem;
+  color: #fff;
+  background: #101625;
+  border: 2px solid #101625;
+  border-radius: .25rem;
+}
+.large-captions h2 { font-size: 1.15rem; line-height: 1.4; margin-bottom: .35rem; }
+.large-captions #caption-help, .caption-fallback { font-size: .85rem; line-height: 1.65; }
+.caption-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: .7rem; }
+.caption-tools a, .caption-tools button { font: inherit; font-size: .9rem; }
+.caption-tools a, .caption-tools button {
+  color: #101625;
+  background: #fff;
+  border: 2px solid #fff;
+  border-radius: .2rem;
+  padding: .35rem .5rem;
+  min-height: 2rem;
+  max-width: 100%;
+}
+.caption-tools button { cursor: pointer; }
+.caption-tools :disabled { cursor: default; }
+.caption-tools :focus-visible { outline: 3px solid #ffda42; outline-offset: 4px; }
+.large-caption-text {
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  margin: 0;
+}
+.large-transcript.more { margin-top: .6rem; padding: .65rem 0; font-size: 1rem; }
+.large-transcript summary { padding: .25rem; color: #17223b; background: #ffed99; font-size: 1.05rem; }
+.large-transcript .transcript-copy { font-size: 1.15rem; line-height: 1.8; }
+.large-transcript .transcript-copy p { margin: .65rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+/* Replace legacy fixed-pixel reading text on lesson pages only. */
+body[data-page^="lessons/"] .lead { font-size: 1rem; }
+body[data-page^="lessons/"] .finenote,
+body[data-page^="lessons/"] .prepkit,
+body[data-page^="lessons/"] .asidecard p,
+body[data-page^="lessons/"] .asidecard small,
+body[data-page^="lessons/"] .more,
+body[data-page^="lessons/"] .asideanchors { font-size: .9rem; }
+body[data-page^="lessons/"] .btn { font-size: .9rem; }
+body[data-page^="lessons/"] .lessonpart h2,
+body[data-page^="lessons/"] .checkcard h2,
+body[data-page^="lessons/"] .asidecard h2 { font-size: 1.25rem; }
+body[data-page^="lessons/"] .asidecard h3,
+body[data-page^="lessons/"] .more h3 { font-size: 1.05rem; }
+body[data-page^="lessons/"] .study > aside { grid-row: auto; }
+@media (max-width: 800px) {
+  .caption-tools { align-items: stretch; }
+  .large-captions { padding: .6rem; }
+}
