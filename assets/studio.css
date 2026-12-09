@@ -6,7 +6,7 @@ body {
 }
 header,.readbar,.mast {background:var(--cream);color:var(--ink)}
 header,.readbar {border:0;border-bottom:1px solid var(--line)}
-.brand img {content:url('studio-mark.webp');border:0;border-radius:0;object-fit:contain}
+.brand img {border:0;border-radius:0;object-fit:contain}
 .mast nav a,.foot a,.textlink{color:var(--blue)}
 .mast nav .navshare,.btn {border:1px solid var(--ui);border-radius:.45rem;box-shadow:none}
 .readchoices {padding:2px;gap:0;background:#fffdfa;border:1px solid var(--ui);border-radius:.7rem}
@@ -48,3 +48,6 @@ body .caption-tools button,body .caption-tools a {border:1px solid #d1ded8;backg
 body .large-transcript.more summary {background:#e8ece0;color:var(--ink);border-radius:.25rem;padding-inline:.55rem}
 @media(max-width:700px){.hero {grid-template-columns:minmax(0,1fr);gap:18px;padding-block:24px}.hero-print {width:100%;max-width:440px;justify-self:start}.actions {gap:4px 16px}.hero h1{font-size:clamp(1.85rem,calc(10 * var(--reader-vw,1vw)),2.9rem)}}
 @media(forced-colors:active){.readchoices button[aria-pressed="true"]{outline:3px double ButtonText;outline-offset:-5px}.tag,.btn.blue,.btn.ink{border:1px solid ButtonText}}
+
+/* Brand preview panels only: neutral paper, no legacy blue/yellow. */
+.sharegrid .assetprev,.sharegrid .assetprev.square {background:var(--warm)}
