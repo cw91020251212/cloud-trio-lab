@@ -1,0 +1,50 @@
+/* Cloud Trio Studio: paper, ink and a single action colour. Reading sizes remain user-controlled. */
+body {
+  --ink:#302d36; --blue:#205653; --cream:#fffdf8; --warm:#f6f3eb; --line:#dad7ca; --coral:#bd765c;
+  --quiet:#625e59; --edge:#cfcbbf; --ui:#858981;
+  color:var(--ink); background:var(--cream);
+}
+header,.readbar,.mast {background:var(--cream);color:var(--ink)}
+header,.readbar {border:0;border-bottom:1px solid var(--line)}
+.brand img {content:url('studio-mark.webp');border:0;border-radius:0;object-fit:contain}
+.mast nav a,.foot a,.textlink{color:var(--blue)}
+.mast nav .navshare,.btn {border:1px solid var(--ui);border-radius:.45rem;box-shadow:none}
+.readchoices {padding:2px;gap:0;background:#fffdfa;border:1px solid var(--ui);border-radius:.7rem}
+.readchoices button {border:0;border-radius:.5rem;background:transparent;color:var(--ink);font-weight:550}
+.readchoices button[aria-pressed="true"] {background:var(--blue);color:white;box-shadow:none;font-weight:700}
+.btn.blue,.btn.ink {background:var(--blue);border-color:var(--blue);color:white;box-shadow:none}
+.btn.pale {background:#fffdf8;color:var(--blue)}
+.btn:hover,.mast nav .navshare:hover {filter:none;background:#e6eee7;color:#123d3b}
+.btn.blue:hover,.btn.ink:hover {background:#173f3d;color:white}
+a:hover {color:#183f3d}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,.readchoices button:focus-visible {outline:3px solid #9a4a31;outline-offset:3px}
+.hero {grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:6%;padding-block:clamp(32px,4.4vw,68px)}
+.hero h1,.intitle h1,.lesson-intro h1,.secthead h2,.shelfcap h3,.bottomlinks h2 {font-family:Georgia,'Noto Serif CJK HK','Songti TC','PMingLiU',serif;font-weight:650;letter-spacing:-.035em}
+.hero h1 {font-size:clamp(1.8rem,calc(6 * var(--reader-vw,1vw)),3.85rem);line-height:1.26;margin:.36em 0}
+.hero em {color:inherit}
+.eyebrow,.hero-print figcaption,.crumb,.finenote,.runtime,.shelfcap small,.secthead>p {color:var(--quiet)}
+.eyebrow i,.playcap i {border:0}.actions {gap:10px 20px}
+.hero-copy>p,.rowbody small,.bottomlinks p,.shelfcap p,.asidecard p,.sharecap p,.resourcebody p,.lessonpart p,.howshare p,.lesson-intro .lead {color:#45413f}
+.hero-print {max-width:540px;border:0;box-shadow:none;background:transparent;transform:none}
+.hero-print .printbar {display:none}
+.print-art {background:#f1e9d8;border-radius:2px}
+.print-art img {width:100%;height:auto;max-height:none;display:block}
+.hero-print figcaption {background:transparent;border:0;padding:.45rem 0;font-size:.77rem;gap:8px}
+.hero-print figcaption b {display:none}
+.hero-print figcaption::after {content:'';height:1px;flex:1;background:var(--line);margin-inline-start:.4rem}
+.catalog {background:linear-gradient(165deg,#fbf7ee,#f4f5ee 68%,#f9f5ef);border-block:1px solid var(--line)}
+.shelf,.bottomlinks a,.more,.paging,.resourcebody>section {border-top:1px solid var(--line)}
+.row {border-color:var(--line)}.row:hover,.pathlist>a:hover {background:#fffaf3}
+.row-go,.rownum,.kicker {color:var(--blue)}
+.tag {border:0;border-radius:1em;padding:.12em .7em}.sun {background:#dfeae0;color:#254a3d}.peach {background:#f0ded4;color:#653f35}
+.movie,.trybox,.asidecard,.checkcard,.howshare,.sharegrid article,.assetprev {border:1px solid var(--edge);box-shadow:none}
+.trybox,.asidecard,.checkcard,.howshare,.sharegrid article {border-radius:.55rem}
+.playcap {background:#e3ebe2;color:var(--ink);border:0}
+.asidecard {background:linear-gradient(150deg,#f2efe2,#f5f1e8)}
+.trybox {background:#edf3ef}.checkcard {background:#f6eae2}.howshare {background:#f4f1e9}
+.trybox input,.shareinput input {border:1px solid var(--ui);color:var(--ink);border-radius:.35rem}
+body .large-captions {background:#203a38;border:0;color:#fff; border-radius:.4rem}
+body .caption-tools button,body .caption-tools a {border:1px solid #d1ded8;background:#f4f6f0;color:#1c4541;border-radius:.35rem}
+body .large-transcript.more summary {background:#e8ece0;color:var(--ink);border-radius:.25rem;padding-inline:.55rem}
+@media(max-width:700px){.hero {grid-template-columns:minmax(0,1fr);gap:18px;padding-block:24px}.hero-print {width:100%;max-width:440px;justify-self:start}.actions {gap:4px 16px}.hero h1{font-size:clamp(1.85rem,calc(10 * var(--reader-vw,1vw)),2.9rem)}}
+@media(forced-colors:active){.readchoices button[aria-pressed="true"]{outline:3px double ButtonText;outline-offset:-5px}.tag,.btn.blue,.btn.ink{border:1px solid ButtonText}}
