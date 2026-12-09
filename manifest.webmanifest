@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "雲端搭檔｜三件套入門・Cloud Trio Lab",
+  "name": "雲端搭檔｜零基礎軟件實作課",
   "short_name": "雲端搭檔",
-  "description": "用生活例子認識網頁、Worker、D1 與 FCM 的入門教學。",
+  "description": "由第一個計算機到公開網址，十課香港廣東話影片同跟做練習。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#f5f7f4",
-  "background_color": "#f4f7ff",
+  "theme_color": "#fffdf5",
+  "background_color": "#fffdf5",
   "prefer_related_applications": false,
   "icons": [
     {

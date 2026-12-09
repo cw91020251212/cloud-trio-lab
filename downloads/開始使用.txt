@@ -1,0 +1,39 @@
+雲端搭檔｜開始使用
+
+先將整個教材 ZIP 解壓縮。Windows 右鍵 ZIP 揀「全部解壓縮」；Mac 雙擊 ZIP。唔好喺壓縮檔預覽入面開網站或改程式。
+
+離線睇課程
+打開解壓後嘅 course/index.html，用 Chrome、Edge、Safari 或 Firefox 開啟。保留 course 內所有資料夾同原本名稱，影片、字幕、圖片同練習下載先會搵到。手機可以睇課程；改程式同終端練習建議用電腦。
+
+「學習」係睇課程頁、影片、字幕同示範。呢部分可以由本機檔案開始。
+「實作」係下載各課 practice/NN.zip，另外解壓縮，先睇包內「由呢度開始.txt」。starter 係起步素材，finished 係完成例或對照。跟課程指定嘅 README 同步驟做，唔好直接改教材原檔。
+
+第 01 課可離線打開 HTML。其他課如寫明 npm、Python 或 localhost，要用本機伺服器，唔好以雙擊網頁代替。需要安裝依賴嘅課，練習包冇附 node_modules；請照指引自行安裝。第一次安裝或雲端服務要有網絡。
+
+verify.txt 記低製作時實際做過嘅測試。自己帳戶登入、部署、第二部裝置同步同真機通知，要由你親手驗收。頁內提示、本機模擬、服務接受同手機顯示係唔同結果，未測請寫「未測」。教材唔附密碼、私鑰或私人帳戶。只用假資料，唔用做煮食安全警報。
+
+放入現有 GitHub Pages，保留舊網站
+1. 先備份原網站。打開你現有 Pages 使用嘅 publishing source，核對係邊個分支及邊個資料夾。如設定係 /docs，就放入 docs；如係分支根目錄，就放喺根目錄。
+2. 將成個 course/ 資料夾複製到 publishing source 內。保持 index.html 喺 course/ 入面。唔好把 course 內檔案搬出嚟覆蓋舊網站首頁。若原本已有 course/，先改名或備份，唔好直接覆蓋。
+3. 如果 Pages 係由 GitHub Actions 自建，將 course/ 加入實際輸出／上傳嘅網站產物，單放喺原始碼未必會被發布。唔需要改成另一個 publishing source。
+4. 提交同推送，等 Pages 部署完成。教材預設嘅 HTTPS 網址係：
+   https://cw91020251212.github.io/cloud-trio-lab/course/
+   呢個係預定發布位置。要等擁有該倉庫嘅人完成部署，公開網址先有教材。其他帳戶或倉庫會有另一條網址。
+5. 用公開 HTTPS 網址測首頁、影片同一個練習 ZIP。再直接打開 assets/whatsapp-course.jpg，確認係圖片而唔係錯誤頁。
+
+WhatsApp 分享預覽
+分享公開 HTTPS 課程網址。貼入 WhatsApp 草稿後等約 10 秒，等標題同圖片出現，再決定發送。等待時間唔保證每次都有預覽；如冇出現，先查 Pages 部署、公開圖片網址同頁面 metadata。file:/// 或 localhost 唔係朋友可以開嘅公開網址。WhatsApp 可能保留舊預覽，重發唔一定即時更新。
+
+用另一個網址寄存：可選工具 set-public-url.py
+網站內部連結用原有相對路徑。換寄存位置時，亦要改絕對 canonical、og:url 同分享圖片網址，先部署。
+先保留 course/ 副本。你部電腦要有 Python 3.9 或以上；呢個工具只用 Python 標準函式庫，唔需要另裝套件。
+
+喺 course/downloads 開終端機，將下面例子換成自己完整 HTTPS 網址。網址要指向 course/，尾部保留 /。
+Windows：
+  py set-public-url.py https://example.com/course/ --dry-run
+Mac／Linux：
+  python3 set-public-url.py https://example.com/course/ --dry-run
+
+--dry-run 只預覽，唔改檔。確認網址正確後，移除 --dry-run 再執行一次。工具會處理 course/ 內每個 HTML，令首頁同各課各有自己嘅 canonical／og:url，並共用新網址下嘅 assets/whatsapp-course.jpg。已有 twitter 圖片／網址亦會一齊更新。practice ZIP 唔會被打開或修改。
+如工具放咗另一個位置，加 --root 指定 course 資料夾。如圖片位置唔同，加 --image assets/你嘅圖片.jpg。工具報錯會寫出檔案或路徑，先修正再重試。
+改好後重新部署，開公開網址再測分享。呢個工具唔會登入 GitHub、唔會部署、唔會修改練習包內嘅程式。

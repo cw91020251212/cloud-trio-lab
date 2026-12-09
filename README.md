@@ -16,3 +16,8 @@ https://cw91020251212.github.io/cloud-trio-lab/
 - 彩色 icon 與官方文件連結
 
 圖片資產 `icon.png` 為此教材設計的品牌圖示。
+
+
+## 十課廣東話實作版
+
+原有公開網址現為十課實作首頁；七課概念教室保留喺 [classic/](classic/)。[網站首頁](https://cw91020251212.github.io/cloud-trio-lab/)、[下載同分享](https://cw91020251212.github.io/cloud-trio-lab/share.html)。本教材係靜態檔案；發布唔會部署或開通練習程式所介紹嘅雲端服務。
