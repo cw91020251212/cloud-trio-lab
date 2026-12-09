@@ -56,3 +56,8 @@ body[data-page^="lessons/"] .study > aside { grid-row: auto; }
   .caption-tools { align-items: stretch; }
   .large-captions { padding: .6rem; }
 }
+
+.lesson-primer { margin: 0 0 1.4rem; }
+.lesson-primer dl { margin: 0; }
+.lesson-primer dt { font-weight: 750; margin: .9em 0 .25em; }
+.lesson-primer dd { margin: 0; max-width: 43em; line-height: 1.75; overflow-wrap: anywhere; }
