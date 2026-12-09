@@ -1,8 +1,8 @@
 /* Relative type scale. Storage is optional; offline lesson links carry the preference. */
 (() => {
   'use strict';
-  const root = document.documentElement, key = 'cloud-trio-lab.reader-size.v2';
-  const valid = size => ['comfortable','large','extra'].includes(size);
+  const root = document.documentElement, key = 'cloud-trio-lab.reader-size.v3';
+  const valid = size => ['small','medium','large'].includes(size);
   const isFile = location.protocol === 'file:';
   let current;
   function stored() {
@@ -13,11 +13,11 @@
   }
   function initial() {
     const pref = stored(), url = new URL(location.href);
-    const incoming = isFile && valid(url.searchParams.get('read')) ? {size:url.searchParams.get('read'),at:Number(url.searchParams.get('readAt')) || 0} : null;
-    return [pref, incoming, current].filter(Boolean).sort((a,b) => b.at-a.at)[0] || {size:'comfortable',at:0};
+    const incoming = isFile && valid(url.searchParams.get('read3')) ? {size:url.searchParams.get('read3'),at:Number(url.searchParams.get('readAt')) || 0} : null;
+    return [pref, incoming, current].filter(Boolean).sort((a,b) => b.at-a.at)[0] || {size:'medium',at:0};
   }
   function remember(pref) { try { localStorage.setItem(key, JSON.stringify(pref)); } catch { /* Browser may block file storage. */ } }
-  function markURL(url,pref) { url.searchParams.set('read',pref.size);url.searchParams.set('readAt',String(pref.at));return url.href; }
+  function markURL(url,pref) { url.searchParams.set('read3',pref.size);url.searchParams.set('readAt',String(pref.at));return url.href; }
   function apply(pref) {
     current=pref;root.dataset.reading=pref.size;
     document.querySelectorAll('[data-reader-size]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.readerSize===pref.size)));
@@ -41,6 +41,6 @@
     });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire,{once:true});else wire();
-  window.addEventListener('storage',event=>{if(event.key===key)apply(stored()||{size:'comfortable',at:0});});
+  window.addEventListener('storage',event=>{if(event.key===key)apply(stored()||{size:'medium',at:0});});
   window.addEventListener('pageshow',event=>{if(event.persisted)apply(initial());});
 })();
