@@ -61,3 +61,53 @@ body[data-page^="lessons/"] .study > aside { grid-row: auto; }
 .lesson-primer dl { margin: 0; }
 .lesson-primer dt { font-weight: 750; margin: .9em 0 .25em; }
 .lesson-primer dd { margin: 0; max-width: 43em; line-height: 1.75; overflow-wrap: anywhere; }
+
+/* Native pace controls: quiet paper surfaces match the ceramic lesson theme. */
+.lesson-pace {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .65rem;
+  padding: .7rem;
+  color: var(--ink, #302d36);
+  background: var(--paper, #fbf8ef);
+  border-top: 1px solid var(--edge, #cfcbbf);
+  border-radius: 0 0 var(--radius, .68rem) var(--radius, .68rem);
+  font-size: max(.9rem, 15px);
+  line-height: 1.6;
+}
+.lesson-pace label { font-weight: 650; }
+.lesson-pace select, .lesson-pace button {
+  font: inherit;
+  color: var(--ink, #302d36);
+  background: #fffdf8;
+  border: 1px solid var(--ui, #858981);
+  border-radius: .4rem;
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  padding: .35rem .65rem;
+}
+.lesson-pace button { cursor: pointer; }
+.lesson-pace button:hover:not(:disabled) { border-color: var(--blue, #205653); }
+.lesson-pace button:disabled { opacity: .6; cursor: default; }
+.lesson-pace select:focus-visible, .lesson-pace button:focus-visible {
+  outline: 3px solid #9a4a31;
+  outline-offset: 3px;
+}
+.lesson-pace p {
+  flex-basis: 100%;
+  margin: .1rem 0 0;
+  color: var(--quiet, #625e59);
+  font-size: max(.82rem, 14px);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .lesson-pace label { flex-basis: 100%; }
+  .lesson-pace select { flex: 1 1 11rem; min-width: 0; }
+  .lesson-pace button { flex: 1 1 8rem; }
+}
+@media (forced-colors: active) {
+  .lesson-pace select:focus-visible, .lesson-pace button:focus-visible { outline-color: Highlight; }
+  .lesson-pace button:disabled { color: GrayText; opacity: 1; }
+}
