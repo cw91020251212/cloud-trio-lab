@@ -111,3 +111,118 @@ body[data-page^="lessons/"] .study > aside { grid-row: auto; }
   .lesson-pace select:focus-visible, .lesson-pace button:focus-visible { outline-color: Highlight; }
   .lesson-pace button:disabled { color: GrayText; opacity: 1; }
 }
+
+/* Real MP4 practice windows: no motion, no speed tricks, no colour-only mode. */
+.lesson-wait-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .65rem;
+  flex-basis: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.lesson-wait-modes legend { margin-bottom: .3rem; font-weight: 650; }
+.lesson-wait-modes label {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .35rem .65rem;
+  border: 1px solid var(--edge, #cfcbbf);
+  border-radius: .4rem;
+  background: #fffdf8;
+  cursor: pointer;
+}
+.lesson-wait-modes label:has(input:checked) {
+  outline: 2px solid var(--ink, #302d36);
+  outline-offset: -2px;
+}
+.lesson-wait-modes input { margin: 0; width: 1.1em; height: 1.1em; accent-color: #302d36; }
+.lesson-wait-modes input:focus-visible { outline: 3px solid #9a4a31; outline-offset: 4px; }
+.lesson-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+  flex-basis: 100%;
+  min-width: 0;
+  padding: .65rem;
+  border: 1px solid var(--edge, #cfcbbf);
+  border-radius: .4rem;
+  background: #fffdf8;
+}
+.lesson-pace .lesson-action-task {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--ink, #302d36);
+  font-size: max(1.05rem, 18px);
+  font-weight: 700;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.lesson-action-countdown { font-variant-numeric: tabular-nums; }
+.lesson-action progress {
+  flex: 1 1 5rem;
+  width: 5rem;
+  min-width: 0;
+  height: 5px;
+  border: 0;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #e6e2d9;
+  accent-color: #62685e;
+}
+.lesson-action progress::-webkit-progress-bar { background: #e6e2d9; }
+.lesson-action progress::-webkit-progress-value { background: #62685e; }
+.lesson-action progress::-moz-progress-bar { background: #62685e; }
+.lesson-video-region { position: relative; isolation: isolate; }
+.lesson-video-region video { display: block; width: 100%; }
+.lesson-action-overlay {
+  position: absolute;
+  z-index: 1;
+  top: max(1.4rem, 24px);
+  left: 2%;
+  width: max-content;
+  max-width: 68%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: .5em;
+  padding: .35em .55em;
+  border-radius: .3rem;
+  color: #fff;
+  background: rgb(16 22 37 / 84%);
+  font-size: clamp(13px, 1.7vw, 18px);
+  line-height: 1.45;
+  pointer-events: none;
+}
+.lesson-action-overlay > :first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.lesson-action-overlay > :last-child {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  color: #e7e9e3;
+}
+.lesson-action-overlay[hidden], .lesson-action progress[hidden] { display: none; }
+@media (max-width: 480px) {
+  .lesson-wait-modes label { flex-basis: auto; flex-grow: 1; }
+  .lesson-action { padding: .5rem; }
+  .lesson-action-countdown { flex-basis: 100%; }
+  .lesson-action progress { flex-basis: 100%; width: 100%; }
+  .lesson-action button { flex: 1 1 8rem; }
+}
+@media (forced-colors: active) {
+  .lesson-wait-modes label:has(input:checked) { outline-color: Highlight; }
+  .lesson-wait-modes input:focus-visible { outline-color: Highlight; }
+  .lesson-action-overlay { background: Canvas; color: CanvasText; border: 1px solid CanvasText; }
+  .lesson-action-overlay > :last-child { color: CanvasText; }
+}
