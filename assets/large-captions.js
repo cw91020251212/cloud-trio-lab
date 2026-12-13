@@ -79,7 +79,11 @@
   paceSummary.textContent = '更多播放選項';
   paceDetails.append(paceSummary, panel);
   if (reviewOnly) paceDetails.open = true;
-  video.insertAdjacentElement('afterend', paceDetails);
+  const extras = document.getElementById('watch-extras');
+  if (extras) {
+    extras.append(paceDetails);
+    if (reviewOnly) extras.open = true;
+  } else video.insertAdjacentElement('afterend', paceDetails);
 
   let task, countdown, progress, done, hold, overlay, overlayText, overlaySeconds;
   let heldForCompletion = false;
