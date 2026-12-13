@@ -73,7 +73,13 @@
   help.id = 'lesson-pace-help';
   help.textContent = '用「適中」播放，重點之後會停一停再講。想再聽就撳「重聽呢句」；原本暫停嘅話，會保持暫停。';
   panel.append(speedLabel, speed, repeat, help);
-  video.insertAdjacentElement('afterend', panel);
+  const paceDetails = document.createElement('details');
+  paceDetails.className = 'lesson-pace-details';
+  const paceSummary = document.createElement('summary');
+  paceSummary.textContent = '更多播放選項';
+  paceDetails.append(paceSummary, panel);
+  if (reviewOnly) paceDetails.open = true;
+  video.insertAdjacentElement('afterend', paceDetails);
 
   let task, countdown, progress, done, hold, overlay, overlayText, overlaySeconds;
   let heldForCompletion = false;

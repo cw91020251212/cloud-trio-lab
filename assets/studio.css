@@ -100,7 +100,12 @@ header {background:linear-gradient(103deg,#f9eddf,#faf5e9 52%,#e8efe4);border-bo
 .row-go {font-size:1rem;color:#677a6b}.bottomlinks {gap:1rem}.bottomlinks a{padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--radius);background:#faf8f0}.bottomlinks a:nth-child(2){background:#f5f5eb}
 .intitle,.lesson-intro{padding-block:clamp(1.1rem,2.9vw,2.2rem) 1.25rem}.crumb{font-size:max(.8rem,14px);line-height:1.55;margin-bottom:.7rem}.crumb a{text-decoration-thickness:1px;text-decoration-color:#9a9d8c}
 .intitle h1,.lesson-intro h1 {margin:.2em 0 .22em}.lessonpart h2,.asidecard h2,.checkcard h2,.howshare h2,.resourcebody h2,.sharecap h2{font-family:var(--serif);font-weight:650;letter-spacing:-.018em}
-body .lesson-primer{padding:1.05rem 1.15rem 1.15rem;background:#fbf9f2;border:1px solid #e4dfcf;border-radius:var(--radius);margin-bottom:1.15rem}.lesson-primer dd{color:var(--ink-soft)}
+body .lesson-primer{padding:0;background:#fbf9f2;border:1px solid #e4dfcf;border-radius:var(--radius);margin:0 0 1rem}.lesson-primer summary{display:flex;align-items:center;min-height:48px;padding:.85rem 1.05rem;cursor:pointer;font-weight:700}.lesson-primer dl{margin:0;padding:0 1.05rem 1rem}.lesson-primer dd{color:var(--ink-soft)}
+.prepnote{margin:.85rem 0 0;max-width:36em;padding:.75rem .9rem;background:#fffdf8;border:1px solid #e4dfcf;border-radius:.55rem;line-height:1.7}
+.lesson-path{display:flex;flex-wrap:wrap;gap:.4rem;margin:.85rem 0 0;padding:0;list-style:none}.lesson-path a{display:inline-flex;align-items:center;min-height:44px;padding:.15rem .75rem;border:1px solid #e4dfcf;border-radius:999px;background:#fffdf8;color:var(--ink);text-decoration:none;font-weight:650}
+.terminal-primer{padding:1rem 1.1rem .2rem;background:#fbf9f2;border:1px solid #e4dfcf;border-radius:var(--radius);margin:0 0 1rem}.terminal-primer p{margin:0 0 .75rem}.terminal-primer code{font-family:var(--mono,ui-monospace,monospace);font-size:.92em;background:#fff;border:1px solid #e4dfcf;border-radius:.25rem;padding:.05em .32em}
+.step-more{margin-top:.35rem}.step-more summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-weight:650}.step-more p{margin:.2rem 0 .4rem}
+.row.finished{background:#e8f3e6;border-radius:.4rem}.row.finished .rownum::after{content:none}.row.finished .rowbody strong::after{content:"已完成";display:inline-block;margin-left:.45rem;padding:.04em .48em;border-radius:1em;background:#d5ead6;color:#1c5c38;font-size:.72em;font-weight:750;letter-spacing:.02em;vertical-align:.12em}
 .asidecard {background:linear-gradient(150deg,#eaf1e7,#f9f6eb 82%)}.trybox{background:linear-gradient(125deg,#edf4ef,#f7f6ed)}.checkcard{background:linear-gradient(130deg,#f7e7dc,#faf2e9)}
 .movie,.sharegrid article,.trybox,.checkcard,.asidecard,.howshare {border-radius:var(--radius)}.movie .playcap,.sharegrid .assetprev {border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0}.movie video {border-radius:0 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px)}
 .playcap{padding:.38rem .7rem;font-size:max(.81rem,14px);letter-spacing:.025em;font-weight:600}.sharegrid .assetprev{overflow:hidden;border:0;border-bottom:1px solid var(--line)}.sharegrid .assetprev img{border-radius:0}
@@ -114,7 +119,7 @@ body .lesson-primer{padding:1.05rem 1.15rem 1.15rem;background:#fbf9f2;border:1p
   .lessonpart,.sharecap{padding-block:.95rem}.shelf+.shelf{margin-top:.7rem}.bottomlinks{gap:.65rem}.hero-copy>p{line-height:1.7}
 }
 @media(max-width:360px){header{gap:0 .15rem;padding-inline:12px}.mast .brand{gap:.18rem}.mast .brand img{width:26px;height:26px}.brand small{letter-spacing:.04em}.readchoices button{padding-inline:.15em;min-width:41px}.mast nav{gap:.7rem}.actions{display:flex;flex-wrap:wrap}.actions .btn{margin-inline-end:30%}}
-@media(forced-colors:active){.readchoices button[aria-pressed="true"],.checkcard button[data-complete][aria-pressed="true"]{outline:2px solid ButtonText;outline-offset:-3px}.rownum,.tag {border:1px solid CanvasText}}
+@media(forced-colors:active){.readchoices button[aria-pressed="true"],.checkcard button[data-complete][aria-pressed="true"]{outline:2px solid ButtonText;outline-offset:-3px}.rownum,.tag,.row.finished .rowbody strong::after {border:1px solid ButtonText}}
 @media print{main,.catalog,.shelf{background:white}.hero::before,.lesson-intro::before,.intitle::before{display:none}.readbar{display:none}.mast{display:block}}
 
 /* Cloud Trio glaze: transparent navigation brand. */
