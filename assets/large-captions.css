@@ -9,6 +9,16 @@ body[data-page^="lessons/"] { font-size: 1rem; }
   border-radius: .25rem;
 }
 .large-captions h2 { font-size: 1.15rem; line-height: 1.4; margin-bottom: .35rem; }
+.large-captions summary {
+  cursor: pointer;
+  font-size: 1.05rem;
+  font-weight: 700;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+.large-captions summary:focus-visible { outline: 3px solid #ffda42; outline-offset: 3px; }
 .large-captions #caption-help, .caption-fallback { font-size: .85rem; line-height: 1.65; }
 .caption-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: .7rem; }
 .caption-tools a, .caption-tools button { font: inherit; font-size: .9rem; }
@@ -51,7 +61,12 @@ body[data-page^="lessons/"] .checkcard h2,
 body[data-page^="lessons/"] .asidecard h2 { font-size: 1.25rem; }
 body[data-page^="lessons/"] .asidecard h3,
 body[data-page^="lessons/"] .more h3 { font-size: 1.05rem; }
-body[data-page^="lessons/"] .study > aside { grid-row: auto; }
+@media (max-width: 960px) {
+  body[data-page^="lessons/"] .study > aside { grid-row: 1; margin-bottom: .35rem; }
+}
+@media (min-width: 961px) {
+  body[data-page^="lessons/"] .study > aside { position: sticky; top: .75rem; align-self: start; }
+}
 @media (max-width: 800px) {
   .caption-tools { align-items: stretch; }
   .large-captions { padding: .6rem; }
@@ -63,6 +78,21 @@ body[data-page^="lessons/"] .study > aside { grid-row: auto; }
 .lesson-primer dd { margin: 0; max-width: 43em; line-height: 1.75; overflow-wrap: anywhere; }
 
 /* Native pace controls: quiet paper surfaces match the ceramic lesson theme. */
+.lesson-pace-details {
+  background: var(--paper, #fbf8ef);
+  border-radius: 0 0 calc(var(--radius, .68rem) - 1px) calc(var(--radius, .68rem) - 1px);
+}
+.lesson-pace-details > summary {
+  cursor: pointer;
+  font-weight: 650;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  padding: .35rem .85rem;
+}
+.lesson-pace-details > summary:focus-visible { outline: 3px solid #9a4a31; outline-offset: 3px; }
+.movie .lesson-video-region video,
+.movie > video { border-radius: 0; }
 .lesson-pace {
   display: flex;
   flex-wrap: wrap;
