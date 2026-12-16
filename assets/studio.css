@@ -128,7 +128,7 @@ body .lesson-primer{padding:0;background:#fbf9f2;border:1px solid #e4dfcf;border
 
 /* Second pass: one current step, and the hands-on work sits in a quiet card. */
 .nowline{position:sticky;top:0;z-index:4;margin:0 0 .85rem;padding:.7rem .9rem;background:#fffdf8;border:1px solid #e4dfcf;border-radius:.7rem;box-shadow:0 1px 0 #e4dfcf}
-html{scroll-padding-top:7.5rem}#lab-kit,#terminal-primer,#watch,#steps,#check,#next{scroll-margin-top:7.5rem}
+#lab-kit,#terminal-primer,#watch,#steps,#check,#next{scroll-margin-top:4.6rem}
 .nowtag{display:inline-block;margin-right:.35rem;padding:.04em .5em;border-radius:1em;background:#e5efe6;color:#224b44;font-weight:750;font-size:.84em}
 .lesson-path a[aria-current="step"]{background:#224b44;border-color:#224b44;color:#fff}
 .afterwatch{margin:.8rem 0 .45rem}
