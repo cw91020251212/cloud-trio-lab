@@ -8,8 +8,9 @@
   const noteSave = (ok) => { if (!ok && by('offlineNote')) by('offlineNote').hidden = false; };
   const setup = () => { if (!complete) return;const n=complete.dataset.complete, yes=data.done.includes(n); complete.textContent=yes?'已完成本課 ✓（撤銷）':'標記本課已完成';complete.setAttribute('aria-pressed', String(yes)); };
   if(complete){ data.last=complete.dataset.complete;noteSave(store());setup();complete.addEventListener('click', () => {const n=complete.dataset.complete;data.done=data.done.includes(n)?data.done.filter(x=>x!==n):[...data.done,n];const ok=store();setup();noteSave(ok);by('saveNote').textContent=ok?'已更新呢個瀏覽器嘅進度。':'今頁已標記。瀏覽器未能記住，記低課號就得。';}); }
-  if(by('resume') && data.last){const next=data.done.includes(data.last)?Array.from({length:10},(_,i)=>String(i+1).padStart(2,'0')).find(t=>!data.done.includes(t)):data.last;const target=next||data.last;by('resume').href='lessons/'+target+'.html';by('resume').querySelector('span').textContent=(next?'繼續學習 · 第':'重溫 · 第')+target+'課';}
+  if(by('resume') && data.done.length){const next=Array.from({length:10},(_,i)=>String(i+1).padStart(2,'0')).find(t=>!data.done.includes(t));const target=next||data.last||'01';by('resume').href='lessons/'+target+'.html';by('resume').querySelector('span').textContent=(next?'繼續學習 · 第':'重溫 · 第')+target+'課';}
   if(by('tally')&&data.done.length) by('tally').textContent='呢個瀏覽器已完成 '+data.done.length+' / 10 課。有「已完成」嘅就係做過嘅課。';
+  else if(by('tally')&&data.last&&data.last!=='01') by('tally').textContent='你最近睇過第'+data.last+'課，嗰課未標記完成。未做過就由第一課開始，做完一課再去下一課。';
   document.querySelectorAll('.row[data-num]').forEach(a=>{if(data.done.includes(a.dataset.num))a.classList.add('finished');});
   by('soupForm')?.addEventListener('submit',e=>{e.preventDefault();const n=by('people').valueAsNumber;if(!Number.isInteger(n)||n<1||n>10000)return;by('soupResult').textContent=n+' 人 × 250 毫升 ＝ '+(n*250)+' 毫升';});
   let timer=null;by('timerStart')?.addEventListener('click',()=>{clearTimeout(timer);by('timerStart').disabled=true;by('timerOut').textContent='計時中，等 5 秒。';timer=setTimeout(()=>{by('timerOut').textContent='時間到！';by('timerStart').disabled=false;},5000);});by('timerReset')?.addEventListener('click',()=>{clearTimeout(timer);timer=null;by('timerStart').disabled=false;by('timerOut').textContent='已重設，舊提示已取消。';});
@@ -19,8 +20,9 @@
     const beats = [['lab-kit', 0, '練習包解壓咗，見到「由呢度開始.txt」。'], ['watch', 1, '你知道今課要你做咩。'], ['steps', 2, '你部電腦嘅結果同課文寫嘅一樣。'], ['check', 3, '你唔使睇住條片，自己都做到。'], ['next', 4, nextDone]];
     const paint = () => {
       let pick = beats[0];
-      for (const beat of beats) { const el = by(beat[0]); if (el && el.getBoundingClientRect().top <= 140) pick = beat; }
-      now.textContent = '先做 ' + chips[pick[1]].textContent.trim() + '。做完：' + pick[2];
+      const line = Math.max(180, window.innerHeight * 0.45);
+      for (const beat of beats) { const el = by(beat[0]); if (el && el.getBoundingClientRect().top <= line) pick = beat; }
+      now.textContent = '你而家喺 ' + chips[pick[1]].textContent.trim() + '。做完：' + pick[2];
       chips.forEach((chip, i) => { if (i === pick[1]) chip.setAttribute('aria-current', 'step'); else chip.removeAttribute('aria-current'); });
     };
     paint();
