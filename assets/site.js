@@ -12,7 +12,7 @@
   if(by('tally')&&data.done.length) by('tally').textContent='呢個瀏覽器已完成 '+data.done.length+' / 10 課。有「已完成」嘅就係做過嘅課。';
   document.querySelectorAll('.row[data-num]').forEach(a=>{if(data.done.includes(a.dataset.num))a.classList.add('finished');});
   by('soupForm')?.addEventListener('submit',e=>{e.preventDefault();const n=by('people').valueAsNumber;if(!Number.isInteger(n)||n<1||n>10000)return;by('soupResult').textContent=n+' 人 × 250 毫升 ＝ '+(n*250)+' 毫升';});
-  let timer=null;by('timerStart')?.addEventListener('click',()=>{clearTimeout(timer);by('timerStart').disabled=true;by('timerOut').textContent='計時中，等 5 秒。';timer=setTimeout(()=>{by('timerOut').textContent='時間到！';by('timerStart').disabled=false;},5000);});by('timerReset')?.addEventListener('click',()=>{clearTimeout(timer);timer=null;by('timerStart').disabled=false;by('timerOut').textContent='已重設，舊提示已取消。';});
+  let timer=null;by('timerStart')?.addEventListener('click',()=>{clearTimeout(timer);by('timerStart').disabled=true;by('timerOut').textContent='計時中，等 5 秒。';timer=setTimeout(()=>{by('timerOut').textContent='時間到！';by('timerStart').disabled=false;},5000);});by('timerReset')?.addEventListener('click',()=>{clearTimeout(timer);timer=null;by('timerStart').disabled=false;by('timerOut').textContent='未開始。';});
   const now = by('nowtext'), chips = [...document.querySelectorAll('.lesson-path a')];
   if (now && chips.length >= 5) {
     const nextDone = chips[4].textContent.includes('完成') ? '你去工具手冊，整理做過嘅嘢。' : '你去下一課。';
