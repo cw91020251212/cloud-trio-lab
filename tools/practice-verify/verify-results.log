@@ -1,0 +1,8 @@
+PASS starter: completed; observation after 5201 ms
+PASS starter: reset; no old message after 6 seconds
+PASS starter: restart after reset
+PASS finished: completed; observation after 3200 ms
+PASS finished: reset; no old message after 4 seconds
+PASS finished: restart after reset
+全部通過。
+（2026-12-16 補回 verify-timer.cjs 後重跑嘅實際輸出；毫秒係等待後檢查時刻。）
