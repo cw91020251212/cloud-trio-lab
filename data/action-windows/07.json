@@ -1,0 +1,345 @@
+[
+  {
+    "after": 4,
+    "start": 14.72,
+    "end": 49.756667,
+    "label": "解壓練習 ZIP，全部檔案放入資料夾"
+  },
+  {
+    "after": 5,
+    "start": 51.291667,
+    "end": 65.308333,
+    "label": "喺自己嘅 starter 資料夾開終端"
+  },
+  {
+    "after": 7,
+    "start": 70.323333,
+    "end": 112.483333,
+    "label": "執行npm install，等安裝完成",
+    "caption": "跟住畫面兩行指令，先安裝，"
+  },
+  {
+    "after": 7,
+    "start": 113.073333,
+    "end": 131.083333,
+    "label": "執行npm run dev，等本機網址",
+    "caption": "跟住畫面兩行指令，先安裝，再啟動。"
+  },
+  {
+    "after": 8,
+    "start": 133.143333,
+    "end": 149.176667,
+    "label": "留住終端，喺瀏覽器開顯示嘅本機網址"
+  },
+  {
+    "after": 11,
+    "start": 153.751667,
+    "end": 157.77,
+    "label": "撳「讀狀態」"
+  },
+  {
+    "after": 12,
+    "start": 159.17,
+    "end": 165.201667,
+    "label": "核對起步版顯示 HTTP 404"
+  },
+  {
+    "after": 14,
+    "start": 168.786667,
+    "end": 176.808333,
+    "label": "返文字編輯器"
+  },
+  {
+    "after": 15,
+    "start": 179.393333,
+    "end": 209.405,
+    "label": "開 src/worker.js，/api/state 改 /api/status",
+    "steps": [
+      {
+        "start": 179.393333,
+        "end": 191.393333,
+        "label": "開src/worker.js"
+      },
+      {
+        "start": 191.393333,
+        "end": 209.405,
+        "label": "將/api/state改成/api/status"
+      }
+    ]
+  },
+  {
+    "after": 17,
+    "start": 215.135,
+    "end": 219.145,
+    "label": "儲存 worker.js"
+  },
+  {
+    "after": 18,
+    "start": 220.16,
+    "end": 230.166667,
+    "label": "返瀏覽器，再撳「讀狀態」",
+    "steps": [
+      {
+        "start": 220.16,
+        "end": 226.16,
+        "label": "返瀏覽器"
+      },
+      {
+        "start": 226.16,
+        "end": 230.166667,
+        "label": "撳「讀狀態」"
+      }
+    ]
+  },
+  {
+    "after": 21,
+    "start": 236.841667,
+    "end": 243.85,
+    "label": "核對 HTTP 200、後台正常／版本1"
+  },
+  {
+    "after": 22,
+    "start": 245.54,
+    "end": 269.575,
+    "label": "開開發者工具揀 Network，再撳「讀狀態」",
+    "steps": [
+      {
+        "start": 245.54,
+        "end": 261.54,
+        "label": "開開發者工具，揀Network"
+      },
+      {
+        "start": 261.54,
+        "end": 269.575,
+        "label": "撳「讀狀態」"
+      }
+    ]
+  },
+  {
+    "after": 23,
+    "start": 270.845,
+    "end": 284.858333,
+    "label": "揀 status，喺 Headers 核對 GET 同200",
+    "steps": [
+      {
+        "start": 270.845,
+        "end": 276.845,
+        "label": "揀status請求"
+      },
+      {
+        "start": 276.845,
+        "end": 284.858333,
+        "label": "喺Headers核對GET同200"
+      }
+    ]
+  },
+  {
+    "after": 24,
+    "start": 286.198333,
+    "end": 298.208333,
+    "label": "揀 Response，核對 ok:true 同 version:1",
+    "steps": [
+      {
+        "start": 286.198333,
+        "end": 290.198333,
+        "label": "揀Response"
+      },
+      {
+        "start": 290.198333,
+        "end": 298.208333,
+        "label": "核對ok:true同version:1"
+      }
+    ]
+  },
+  {
+    "after": 25,
+    "start": 300.088333,
+    "end": 320.101667,
+    "label": "「請求路徑」改 /api/missing，再撳「讀狀態」",
+    "steps": [
+      {
+        "start": 300.088333,
+        "end": 314.088333,
+        "label": "「請求路徑」改/api/missing"
+      },
+      {
+        "start": 314.088333,
+        "end": 320.101667,
+        "label": "撳「讀狀態」"
+      }
+    ]
+  },
+  {
+    "after": 26,
+    "start": 321.801667,
+    "end": 337.801667,
+    "label": "核對 HTTP404；揀 missing 嘅 Response 睇 Not found",
+    "steps": [
+      {
+        "start": 321.801667,
+        "end": 327.801667,
+        "label": "核對HTTP404"
+      },
+      {
+        "start": 327.801667,
+        "end": 337.801667,
+        "label": "揀missing嘅Response，睇Not found"
+      }
+    ]
+  },
+  {
+    "after": 27,
+    "start": 338.986667,
+    "end": 347.003333,
+    "label": "切返開發終端睇日誌"
+  },
+  {
+    "after": 29,
+    "start": 350.668333,
+    "end": 358.7,
+    "label": "搵 GET /api/missing 404 記錄"
+  },
+  {
+    "after": 32,
+    "start": 364.185,
+    "end": 388.19,
+    "label": "返網頁改 /api/status，再讀核對200",
+    "steps": [
+      {
+        "start": 364.185,
+        "end": 370.185,
+        "label": "返網頁"
+      },
+      {
+        "start": 370.185,
+        "end": 380.185,
+        "label": "「請求路徑」改/api/status"
+      },
+      {
+        "start": 380.185,
+        "end": 384.185,
+        "label": "撳「讀狀態」"
+      },
+      {
+        "start": 384.185,
+        "end": 388.19,
+        "label": "核對HTTP200"
+      }
+    ]
+  },
+  {
+    "after": 33,
+    "start": 390.35,
+    "end": 400.39,
+    "label": "若連唔到，返終端睇有冇停"
+  },
+  {
+    "after": 36,
+    "start": 405.825,
+    "end": 585.838333,
+    "label": "選修：改 wrangler.json 嘅 name 為獨立名稱；npx wrangler login 登入授權，再 npx wrangler deploy，等部署完成",
+    "steps": [
+      {
+        "start": 405.825,
+        "end": 435.825,
+        "label": "選修：改wrangler.json嘅name為獨立名稱"
+      },
+      {
+        "start": 435.825,
+        "end": 445.825,
+        "label": "選修：輸入npx wrangler login"
+      },
+      {
+        "start": 445.825,
+        "end": 505.825,
+        "label": "選修：完成登入授權"
+      },
+      {
+        "start": 505.825,
+        "end": 515.825,
+        "label": "選修：輸入npx wrangler deploy"
+      },
+      {
+        "start": 515.825,
+        "end": 585.838333,
+        "label": "選修：等部署完成"
+      }
+    ]
+  },
+  {
+    "after": 37,
+    "start": 587.188333,
+    "end": 642.225,
+    "label": "選修：開輸出嘅公開網址，重試 /api/status 200 同 /api/missing 404",
+    "steps": [
+      {
+        "start": 587.188333,
+        "end": 602.188333,
+        "label": "選修：開輸出嘅公開網址"
+      },
+      {
+        "start": 602.188333,
+        "end": 610.188333,
+        "label": "選修：「請求路徑」填/api/status"
+      },
+      {
+        "start": 610.188333,
+        "end": 614.188333,
+        "label": "選修：撳「讀狀態」"
+      },
+      {
+        "start": 614.188333,
+        "end": 622.188333,
+        "label": "選修：核對HTTP200"
+      },
+      {
+        "start": 622.188333,
+        "end": 630.188333,
+        "label": "選修：「請求路徑」改/api/missing"
+      },
+      {
+        "start": 630.188333,
+        "end": 634.188333,
+        "label": "選修：撳「讀狀態」"
+      },
+      {
+        "start": 634.188333,
+        "end": 642.225,
+        "label": "選修：核對HTTP404"
+      }
+    ]
+  },
+  {
+    "after": 38,
+    "start": 643.93,
+    "end": 708.948333,
+    "label": "選修：另開終端執行 npx wrangler tail，等連接，再撳「讀狀態」核對遠端日誌",
+    "steps": [
+      {
+        "start": 643.93,
+        "end": 653.93,
+        "label": "選修：另開終端"
+      },
+      {
+        "start": 653.93,
+        "end": 663.93,
+        "label": "選修：輸入npx wrangler tail"
+      },
+      {
+        "start": 663.93,
+        "end": 688.93,
+        "label": "選修：等連接完成"
+      },
+      {
+        "start": 688.93,
+        "end": 696.93,
+        "label": "選修：返公開頁撳「讀狀態」"
+      },
+      {
+        "start": 696.93,
+        "end": 708.948333,
+        "label": "選修：返終端核對遠端日誌"
+      }
+    ]
+  }
+]

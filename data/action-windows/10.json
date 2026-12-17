@@ -1,0 +1,266 @@
+[
+  {
+    "after": 1,
+    "start": 2.345,
+    "end": 37.345,
+    "label": "開settings.json，delay_seconds改120並儲存",
+    "steps": [
+      {
+        "start": 2.345,
+        "end": 12.345,
+        "label": "開settings.json"
+      },
+      {
+        "start": 12.345,
+        "end": 30.345,
+        "label": "delay_seconds改120"
+      },
+      {
+        "start": 30.345,
+        "end": 37.345,
+        "label": "儲存settings.json"
+      }
+    ]
+  },
+  {
+    "after": 2,
+    "start": 38.41,
+    "end": 78.41,
+    "label": "終端入starter，跑python3 lab.py init",
+    "steps": [
+      {
+        "start": 38.41,
+        "end": 58.41,
+        "label": "終端入starter資料夾"
+      },
+      {
+        "start": 58.41,
+        "end": 78.41,
+        "label": "輸入python3 lab.py init"
+      }
+    ]
+  },
+  {
+    "after": 4,
+    "start": 83.035,
+    "end": 95.053333,
+    "label": "核對香港時間比UTC快8小時"
+  },
+  {
+    "after": 7,
+    "start": 102.793333,
+    "end": 118.816667,
+    "label": "跑python3 lab.py tick"
+  },
+  {
+    "after": 8,
+    "start": 120.046667,
+    "end": 126.086667,
+    "label": "核對accepted=0"
+  },
+  {
+    "after": 9,
+    "start": 126.906667,
+    "end": 264.94,
+    "label": "等兩分鐘，再跑python3 lab.py tick",
+    "steps": [
+      {
+        "start": 126.906667,
+        "end": 246.906667,
+        "label": "保持練習開住，等兩分鐘"
+      },
+      {
+        "start": 246.906667,
+        "end": 264.94,
+        "label": "再輸入python3 lab.py tick"
+      }
+    ]
+  },
+  {
+    "after": 10,
+    "start": 265.605,
+    "end": 271.605,
+    "label": "核對accepted=1；只係假收件"
+  },
+  {
+    "after": 13,
+    "start": 276.855,
+    "end": 366.858333,
+    "label": "真機選修：先驗第9課即時通知，等實收",
+    "steps": [
+      {
+        "start": 276.855,
+        "end": 321.855,
+        "label": "真機選修：先做第9課即時通知驗證"
+      },
+      {
+        "start": 321.855,
+        "end": 366.858333,
+        "label": "真機選修：等真機實收通知"
+      }
+    ]
+  },
+  {
+    "after": 15,
+    "start": 370.673333,
+    "end": 550.698333,
+    "label": "真機選修：等兩分鐘，記到期／接受／手機時間；未收到照填",
+    "steps": [
+      {
+        "start": 370.673333,
+        "end": 490.673333,
+        "label": "真機選修：等兩分鐘"
+      },
+      {
+        "start": 490.673333,
+        "end": 505.673333,
+        "label": "記到期時間"
+      },
+      {
+        "start": 505.673333,
+        "end": 520.673333,
+        "label": "記服務接受時間"
+      },
+      {
+        "start": 520.673333,
+        "end": 550.698333,
+        "label": "記手機實收時間；未收到照填"
+      }
+    ]
+  },
+  {
+    "after": 16,
+    "start": 552.558333,
+    "end": 575.57,
+    "label": "再跑python3 lab.py tick，核對accepted=0",
+    "steps": [
+      {
+        "start": 552.558333,
+        "end": 567.558333,
+        "label": "再輸入python3 lab.py tick"
+      },
+      {
+        "start": 567.558333,
+        "end": 575.57,
+        "label": "核對accepted=0"
+      }
+    ]
+  },
+  {
+    "after": 17,
+    "start": 576.475,
+    "end": 592.48,
+    "label": "跑python3 lab.py test"
+  },
+  {
+    "after": 18,
+    "start": 595.655,
+    "end": 610.661667,
+    "label": "核對取消／逾期／重試／重複／邊界五項PASS"
+  },
+  {
+    "after": 25,
+    "start": 628.126667,
+    "end": 673.166667,
+    "label": "冇結果先查時區、到期同狀態；分清本機／遠端庫",
+    "steps": [
+      {
+        "start": 628.126667,
+        "end": 638.126667,
+        "label": "冇結果先查：時區"
+      },
+      {
+        "start": 638.126667,
+        "end": 650.126667,
+        "label": "冇結果先查：到期時間"
+      },
+      {
+        "start": 650.126667,
+        "end": 660.126667,
+        "label": "冇結果先查：狀態"
+      },
+      {
+        "start": 660.126667,
+        "end": 673.166667,
+        "label": "核對查緊本機定遠端庫"
+      }
+    ]
+  },
+  {
+    "after": 29,
+    "start": 681.116667,
+    "end": 766.136667,
+    "label": "雲端選修：D1→測試庫→Metrics→Row Metrics，再睇Workers用量",
+    "steps": [
+      {
+        "start": 681.116667,
+        "end": 726.116667,
+        "label": "雲端選修：D1→測試庫→Metrics→Row Metrics"
+      },
+      {
+        "start": 726.116667,
+        "end": 766.136667,
+        "label": "雲端選修：再睇Workers用量"
+      }
+    ]
+  },
+  {
+    "after": 30,
+    "start": 767.126667,
+    "end": 802.16,
+    "label": "雲端選修：wrangler.json嘅crons改[]並儲存",
+    "steps": [
+      {
+        "start": 767.126667,
+        "end": 777.126667,
+        "label": "雲端選修：開wrangler.json"
+      },
+      {
+        "start": 777.126667,
+        "end": 795.126667,
+        "label": "雲端選修：crons改[]"
+      },
+      {
+        "start": 795.126667,
+        "end": 802.16,
+        "label": "雲端選修：儲存wrangler.json"
+      }
+    ]
+  },
+  {
+    "after": 31,
+    "start": 803.025,
+    "end": 863.035,
+    "label": "雲端選修：跑npx wrangler deploy，等部署完成",
+    "steps": [
+      {
+        "start": 803.025,
+        "end": 813.025,
+        "label": "雲端選修：輸入npx wrangler deploy"
+      },
+      {
+        "start": 813.025,
+        "end": 863.035,
+        "label": "雲端選修：等部署完成"
+      }
+    ]
+  },
+  {
+    "after": 32,
+    "start": 863.915,
+    "end": 898.915,
+    "label": "選修：查最近嘅排程事件。設定可能要約15分鐘先生效；未生效可撳「等我做完」。",
+    "steps": [
+      {
+        "start": 863.915,
+        "end": 888.915,
+        "label": "選修：查最近嘅排程事件"
+      },
+      {
+        "start": 888.915,
+        "end": 898.915,
+        "label": "設定可能約15分鐘先生效；未生效可撳「等我做完」"
+      }
+    ]
+  }
+]

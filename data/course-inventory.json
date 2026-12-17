@@ -1,0 +1,562 @@
+[
+  {
+    "lesson": "01",
+    "title": "整第一個識計數嘅掣",
+    "one_line_summary": "由練習包複製現成程式到純文字編輯器，另存為本機 HTML 網頁；用瀏覽器測試按人數計水量，再把每人 250 毫升改成 300 毫升並驗證新結果。",
+    "beginner_goal": "能由文字檔建立並打開一個本機煲湯份量計算機，確認原公式的結果，親手修改公式及工具名稱，並用測試答案檢查修改是否生效。",
+    "steps": [
+      "下載第 1 課練習包並解壓；閱讀「由呢度開始.txt」，不要直接在 ZIP 預覽內改檔案。starter 是自己跟做的起步檔，finished 只供完成後對照，不要一開始抄完成檔。",
+      "在文件或桌面建立 soup-lab 資料夾；Windows 用記事本，Mac 用文字編輯並選「格式 → 製作純文字」，不要用 Word。",
+      "開解壓後的 01-source.txt，全選複製到新文字文件；另存至 soup-lab，檔名為 index.html。Windows 編碼選 UTF-8；檢查檔名沒有多出 .txt。",
+      "用瀏覽器打開 soup-lab/index.html；輸入 2 人並按「計算」，應得 500 毫升；改輸入 4 人再計算，應得 1,000 毫升。",
+      "回到編輯器找 Number(people) * 250，只把 250 改成 300，儲存後回瀏覽器重新整理；輸入 2 人並計算，應得 600 毫升。",
+      "關掉影片，獨立輸入 3 人，確認修改後的工具算出 900 毫升；再把 HTML 的 <title> 和 <h1> 兩處「煲湯份量計算機」改成「聚會果汁計算機」，儲存並重新整理，確認大標題已改。",
+      "如結果不對，按頁面指引檢查是否用瀏覽器開檔、檔名是否為 index.html 而非 index.html.txt、是否用純文字及 UTF-8、是否儲存並重新整理了同一份檔案。完成後可按「標記本課已完成」。"
+    ],
+    "terms_plain_language": [
+      "HTML（網頁檔案）：以文字寫出網頁內容和互動的檔案；本課用 index.html 存放小工具。",
+      "純文字編輯器：只編輯文字內容、不額外加入文件排版格式的工具；本課用 Windows 記事本或 Mac 文字編輯的純文字模式。",
+      "UTF-8：一種文字編碼設定，讓檔案中的中文字能正確顯示，避免亂碼。",
+      "副檔名：檔名最後用來表示檔案類型的部分；本課要以 .html 結尾，不能多出 .txt。",
+      "ZIP／解壓縮：ZIP 是打包檔案的壓縮包；先解壓，才在解壓後的檔案副本中操作。",
+      "毫升（mL）：量水的單位；原本每人 250 毫升，改公式後每人 300 毫升。",
+      "本機檔案：存放並在自己電腦瀏覽器開啟的檔案；頁面提醒這種本機網址不能直接分享給朋友使用。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/01.zip",
+      "../media/01.mp4?pace=5cb2d569a3",
+      "../media/01.vtt?pace=5cb2d569a3",
+      "../media/01.jpg",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+      "https://support.apple.com/guide/textedit/work-with-html-documents-txted0b6cd61/mac"
+    ],
+    "interactions_and_logic": [
+      "頁內「試一試」表單初始人數為 2，允許輸入 1 至 10,000 的整數；改動人數後會提示重新按「計算」，提交後顯示人數 × 固定 250 毫升的結果。這個嵌入頁面的試算仍用 250，並不隨學員另存及修改的本機 HTML 一同改成 300。",
+      "影片提供原生播放控制及繁體中文 VTT 字幕軌；另有大字字幕、完整大字講稿和字幕檔下載。大字字幕依影片時間更新；「由頭睇（暫停）」會暫停並回到影片開頭。",
+      "影片腳本按時間顯示跟做提示及倒數。播放選項可切換「跟住做」或「只想重溫」：跟做模式留出操作時間，可按「等我做完」暫停，再按「做完，繼續」跳過該段並繼續；重溫模式略過操作等待而不加速影片。另可選 1.0 或 0.95 倍速，並重聽當前句子。",
+      "「標記本課已完成」會切換完成狀態，並嘗試把進度存入此瀏覽器；若瀏覽器不允許儲存，頁面會提示無法記住進度，建議自行記下課號。",
+      "頂部「而家」提示會隨頁面閱讀位置更新目前應做的課程部分及完成目標。"
+    ],
+    "must_preserve": [
+      "課程目標是建立本機、離線可練習的 HTML 工具；頁面說明毋須戶口、域名、雲端服務或付費，也不涉及公開部署。",
+      "修改的是另存的本機工具中的 Number(people) * 250；只將常數 250 改成 300。頁內示範表單仍按固定 250 計算，特別提醒它只供對照，避免與已修改的本機版本混淆。",
+      "驗收答案須按修改狀態區分：原公式 2 人為 500、4 人為 1,000；改成 300 後 2 人為 600、自測 3 人為 900 毫升。",
+      "保留檔案操作限制：先解壓再修改，不在 ZIP 內改；不以 finished 代替親手練習；不用 Word；Mac 使用純文字模式；Windows 存成 UTF-8；檔名必須為 index.html 而非 index.html.txt。",
+      "課文與 ZIP 說明若有出入，以本頁步驟為準；影片示範次序或跟做步驟不同時，以驗收結果為準。",
+      "命名驗收只修改 HTML 的 <title> 和 <h1> 文字為「聚會果汁計算機」，不改檔名。",
+      "保留字幕、逐字稿、影片下載及依影片時間提示跟做／重溫的行為；完成狀態儲存失敗時，頁面需提供記錄課號的替代提示。"
+    ]
+  },
+  {
+    "lesson": "02",
+    "title": "五秒計時，點樣取消？",
+    "one_line_summary": "用練習檔做一個延時頁內提示，把五秒改成三秒，再以重設取消計時並驗證舊提示不會出現。",
+    "beginner_goal": "能在 starter/index.html 找到計時程式，把 const seconds 從 5 改成 3，理解秒轉毫秒，並用 clearTimeout(timer) 取消已排定的提示；能自行驗收重設有效。",
+    "steps": [
+      "下載 practice/02.zip 並解壓；複製 starter 資料夾作自己的練習，保留 starter 和 finished 作對照，使用電腦、瀏覽器及純文字編輯器。",
+      "用瀏覽器開自己那份 index.html，按「開始測試」，觀察「計時中，等 5 秒。」及約五秒後的頁內「時間到」提示。",
+      "在同一份檔案找 start.onclick、seconds * 1000 和 timer，理解開始按鈕觸發計時及以毫秒計時；先按開始，約一秒後按「重設」，至少等六秒，確認畫面維持「未開始」且舊提示沒有出現。",
+      "把 const seconds = 5; 改成 const seconds = 3;，儲存並重新整理；按開始後確認顯示等三秒，約三秒後出現「時間到！呢個係頁內提示。」。",
+      "在三秒版按開始後立即按重設，等四秒確認仍是「未開始」；再開始並等到完成，確認重設後可以再次使用。",
+      "開始後關閉分頁，再開同一檔案，確認回到「未開始」；本課不設定手機推播。",
+      "關掉影片後自行驗收，保留三秒版檔案作自己的證據，不需提交；頁面內的試一試是固定五秒版本，與修改後的三秒檔案不同。"
+    ],
+    "terms_plain_language": [
+      "計時器／setTimeout：叫瀏覽器等一段時間後再執行一段程式。",
+      "重設／clearTimeout(timer)：用已記下的計時編號取消尚未執行的計時。",
+      "timer：記錄這次計時的編號，之後可用它取消計時。",
+      "毫秒：計時的時間單位；1 秒等於 1000 毫秒，因此 3 秒要乘 1000。",
+      "start.onclick／事件：使用者按開始按鈕時，程式要執行的動作。",
+      "頁內提示：由目前網頁顯示的文字，不等於送到手機的推播通知。",
+      "手機推播通知：由服務透過網絡送到已登記裝置的通知；本課沒有設定。",
+      "starter／finished：分別是供學員修改的起步檔及作比較的完成檔。",
+      "ZIP／解壓：ZIP 是壓縮練習包；先解壓縮，再修改解壓後的檔案。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/02.zip",
+      "../media/02.jpg",
+      "../media/02.mp4?pace=5cb2d569a3",
+      "../media/02.vtt?pace=5cb2d569a3",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/clearTimeout",
+      "https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onclick",
+      "https://support.apple.com/guide/textedit/work-with-html-documents-txted0b6cd61/mac"
+    ],
+    "interactions_and_logic": [
+      "頁面內試一試包含「開始測試」、「重設」及狀態輸出。引用的 assets/site.js 在開始時清除先前 timer、停用開始按鈕並以 setTimeout 排定五秒提示；完成後恢復按鈕。重設會 clearTimeout(timer)、清空 timer、恢復按鈕並顯示「未開始。」。",
+      "練習 starter 以 const seconds = 5 和 setTimeout 顯示頁內提示；finished 對照版將秒數設為 3，並以 clearTimeout(timer) 取消已排定的計時。取消計時不只是改畫面文字。",
+      "課程影片有繁體中文字幕軌及大字講稿；頁面內嵌字幕 cue，assets/large-captions.js 依影片時間更新大字字幕，並提供字幕重設、播放速度與重聽句子控制；影片另有「跟住做／只想重溫」模式及按影片時間顯示的操作提示／等待控制。",
+      "「標記本課已完成」會切換完成狀態並嘗試把課程進度存於此瀏覽器的 localStorage；儲存失敗時顯示不能記住進度的提示。",
+      "練習驗收是人工在本機檔案與瀏覽器操作；關閉分頁再開應回到未開始。頁面明確說明本課是頁內提示，不會在關頁後發送手機推播；背景分頁計時可能延遲，無須精準到鐘。"
+    ],
+    "must_preserve": [
+      "課程核心順序是先試五秒、驗證取消、把秒數改成三秒，再於三秒版再次驗證取消；取消後要等超過原本計時時間，才能證明舊提示沒有彈出。",
+      "秒數由 const seconds 控制；seconds * 1000 的 1000 不應修改。取消須用 clearTimeout(timer)，不能只把畫面文字改回未開始。",
+      "starter 和 finished 必須作不同用途：學員複製 starter 修改，finished 留作對照，不可叫學員直接以完成檔取代練習。頁面步驟優先於 ZIP 內可能不同的說明。",
+      "課程只示範本頁顯示的提示；不是手機推播、雲端排程或關頁後通知。煲湯等安全用途應使用廚房或手機系統計時器。",
+      "本機練習毋須帳戶或付款資料；驗收檔案自行保留，毋須提交。背景分頁可能令提示稍遲，驗收不要求準確到鐘。",
+      "頁內試一試始終是五秒，不能讓學員誤認為已修改的三秒練習檔。",
+      "保留開始計時期間開始按鈕停用、防止重複啟動計時，以及完成或取消後恢復可按的行為。"
+    ]
+  },
+  {
+    "lesson": "03",
+    "title": "儲存咗，點解 GitHub 冇變？",
+    "one_line_summary": "用 GitHub Desktop 練習從本機建立儲存庫、Save、Commit，再選擇性 Publish／Push 到 GitHub，並逐步核對差異、版本記錄與網上結果。",
+    "beginner_goal": "能分辨儲存檔案、記錄版本和推送到網上的分別；在本機完成 v1→v2→v3 的筆記版本練習，並在有登入帳戶時核實網上版本確實更新。",
+    "steps": [
+      "下載並解壓本課練習包，打開「由呢度開始.txt」；使用解壓後的檔案，不直接在 ZIP 內改檔，也不把完成檔當作自己做好的結果。",
+      "在 GitHub Desktop 建立名為 my-version-lab 的新儲存庫，初始化 README，選擇並記下 Local path；如名稱已存在，可改用 my-version-lab-2。",
+      "透過 Repository → Show in Explorer／Finder 開啟該儲存庫，只複製 starter/note.txt 入去；在 Changes 核對並選取 note.txt，以 Summary「加入練習筆記」作第一次 Commit，然後在 History 確認。",
+      "編輯儲存庫內的 note.txt，將「版本：v1」改為「版本：v2」並 Save；在 Changes 核對紅色刪除與綠色新增，再以「更新筆記到 v2」Commit，並在 History 核對新記錄及差異。",
+      "如要把練習送上網，先登入自己的 GitHub 帳戶並檢查沒有密碼、私鑰或私人資料；如要跟第 4 課用 GitHub Pages，發佈時須保留 Public，不能勾選 Keep this code private。Publish repository 後，在 GitHub 專案頁核對 v2 和提交訊息。沒有帳戶可先只完成本機部分。",
+      "把 note.txt 改為 v3，依序 Save、以「更新筆記到 v3」Commit，再按 Push origin；到 GitHub 專案頁重新整理，核對 v3 和提交訊息。若按鈕顯示 Fetch origin，先檢查是否已 Commit。Push 不會啟用 Pages 網站。",
+      "閂片後自行改一條學習目標並使用未用過的 Summary；提交前檢查 Changes 有差異而 History 未有新訊息，提交後檢查 History。已完成上網的人記下專案網址和提交訊息；只做本機的人如實記作「只完成本機」。"
+    ],
+    "terms_plain_language": [
+      "Save／儲存檔案：把編輯器中的文字寫進電腦上的檔案；此時網上的版本不會因此改變。",
+      "儲存庫（repository）：專案存放檔案及版本記錄的地方；本課先建立在自己的電腦上。",
+      "Commit／記錄版本：為目前選取的改動留下一筆有說明的版本記錄，方便日後查看。",
+      "Push／Push origin：把已 Commit 的版本記錄送到網上的 GitHub 儲存庫；不是手機通知。",
+      "Summary：用一句話說明這次改了甚麼，會成為提交訊息。",
+      "Local path：儲存庫在自己電腦上的資料夾位置。",
+      "Changes／History：Changes 顯示尚未提交的變更；History 顯示已提交的版本記錄。",
+      "main：本練習儲存庫的主線分支名稱；課文說明初學者此課照用即可。",
+      "origin：指向網上那份儲存庫的遠端位置。",
+      "Publish repository：首次把本機練習庫發佈到 GitHub。",
+      "Fetch origin：畫面上的按鈕名稱；課文用它提醒目前可能沒有待推送的變更，先核對是否已 Commit。",
+      "Public／公開與 Private／私人：公開的儲存庫任何人都可查看；若要跟第 4 課使用免費 GitHub Pages，課文要求本練習庫設為公開，因此不可放入密碼、私鑰或私人資料。",
+      "Git ignore、License：建立練習庫時出現的兩個選項，課文指示留空、不用選。"
+    ],
+    "media_caption_download_paths": [
+      "../media/03.mp4?pace=5cb2d569a3",
+      "../media/03.vtt?pace=5cb2d569a3",
+      "../media/03.jpg",
+      "../practice/03.zip",
+      "https://docs.github.com/en/desktop/overview/creating-your-first-repository-using-github-desktop",
+      "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+    ],
+    "interactions_and_logic": [
+      "課頁提供準備、影片、跟住做、驗收及下一課的頁內導覽；多處提供本課練習 ZIP 下載。",
+      "影片有繁體字幕軌與完整大字講稿。大字字幕按影片播放時間及內嵌字幕 cues 更新；「由頭睇」會暫停影片並跳回開頭。",
+      "large-captions.js 在字幕 cues 有效時加入播放速度選擇（1.0 倍、0.95 倍）、重聽呢句及更多播放選項；亦可切換「跟住做」和「只想重溫」。跟住做模式按影片時間顯示分段操作提示、倒數與進度，可按「等我做完」暫停，完成後按「做完，繼續」；重溫模式跳過實作等待。",
+      "完成按鈕會切換本課完成狀態，並透過瀏覽器 localStorage 記錄進度；如瀏覽器不能儲存，頁面顯示未能記住進度的提示，要求自行記下課號。",
+      "頁面明確區分本機完成與遠端完成：本機 Commit 不會更新網上 GitHub；首次遠端操作是 Publish repository，之後提交新版本需 Push origin，並到專案頁重新整理核對。"
+    ],
+    "must_preserve": [
+      "教學核心必須保留 Save、Commit、Push 三者的先後及不同效果；尤其 Save 後網上不變、Commit 後仍只在本機，不能混為一談。",
+      "只將 starter/note.txt 複製到新練習庫，不複製整個 starter 資料夾或整個練習包；操作的是儲存庫內的副本，不是下載資料夾中的原檔。",
+      "教學需保留兩次可核對的本機版本變化：v1 改 v2 後觀察 Changes 並 Commit，再改 v3、Commit、Push；Summary 訊息及 History 的核對是練習結果的一部分。",
+      "遠端發佈是可選步驟；沒有帳戶或未登入仍可完成本機部分，必須明確標示「只完成本機」，不可說成已上網，也不可跳過第 4 課所需的遠端步驟。",
+      "若要接續第 4 課免費使用 GitHub Pages，儲存庫必須 Public；公開前要檢查敏感資料。頁面特別指出影片中的舊說法「保留 Keep this code private」不適用於此情境，以課文為準。",
+      "Push 不會啟用 Pages 網站；確認上網成功須開啟 GitHub 專案頁、重新整理並核對 note.txt 內容及提交訊息。",
+      "錯誤排查須保留：Changes 沒檔先 Save 並確認改的是儲存庫副本；History 有而 GitHub 沒變則檢查帳戶、專案、首次 Publish 或後續 Push，並先讀錯誤訊息。未提交改錯可手動改回再 Save；已提交改錯可新增修正提交。不要盲目 Discard；若密鑰已送出，須到原服務停用或更換，單刪檔不能清除舊歷史。",
+      "練習包指示若與課頁步驟不同，以課頁為準；影片不必一次看完，可分段暫停跟做，示範次序不同不代表做錯，驗收結果相同即可。",
+      "保留字幕與練習影片的同步操作提示、跟做／重溫模式及本課完成狀態的瀏覽器儲存失敗提示；不把本課延伸成雲端控制台、手機通知或網站寄存教學。",
+      "課頁說明本機 Git 和 GitHub Desktop 免費，本課使用 GitHub Free 練習儲存庫；毋須購買域名或開付款，且本課未設定網站寄存。"
+    ]
+  },
+  {
+    "lesson": "04",
+    "title": "畀朋友開到你個網頁",
+    "one_line_summary": "沿用第 3 課嘅公開練習庫，用 GitHub Pages 發布計算機 v1，再推送標題 v2，最後用同一條網址及另一部裝置驗證朋友能否打開新版。",
+    "beginner_goal": "將自己改好嘅網頁發布成公開 HTTPS 網頁，並證實同一條網址在另一部裝置能顯示 v2；輸入 3 人時計算結果應為 900 毫升。",
+    "steps": [
+      "先下載並解壓本課練習 ZIP，開「由呢度開始.txt」；用第 3 課已有、自己實際使用嘅公開練習庫，不要改教學站。確認庫內沒有私人資料、密碼或私鑰；以 GitHub Desktop 確認 main 分支，只複製 starter/index.html 到儲存庫頂層（不要連 starter 資料夾一併放入），Commit 並 Push，建立 v1。",
+      "在 GitHub 網頁的 Settings → Pages → Build and deployment，將 Source 設為 Deploy from a branch、Branch 設為 main、目錄設為 /(root)，然後 Save。到 Actions 等 Pages 部署成功，再由 Settings → Pages 按 Visit site，確認看到「份量計算機 v1」，並記下該 HTTPS 網址。",
+      "編輯儲存庫頂層 index.html，只把 title 和 h1 的 v1 改成 v2，不改公式；儲存後在 GitHub Desktop Commit、Push。先確認 GitHub 專案頁已是 v2，再等這次 Pages 部署成功。",
+      "用原本同一條 Visit site HTTPS 網址確認 v2；輸入 3 並按計算，應得到 900 毫升。",
+      "用另一部裝置開同一網址驗收；Wi-Fi 已足夠，流動數據只是額外確認。若沒有第二部裝置，可請朋友代開並回報版本；若兩者都沒有，就用自己的手機測試並如實記錄限制。在 starter/驗收記錄.txt 記下裝置、時間、版本及答案。",
+      "若首頁 404，核對網址、main、/(root) 及頂層小寫 index.html；若仍是舊版，核對 Push 和相應的 Pages 部署成功狀態後再重新整理，不要盲目重複 Push。部署失敗就查看 Actions 錯誤。"
+    ],
+    "terms_plain_language": [
+      "發布網站／部署（Deploy）：把改好的檔案交給 GitHub Pages 處理，等部署完成後，其他人才能從網頁打開新版。",
+      "網站地址／URL：可複製給朋友打開的完整網頁地址；不是電腦內的檔案位置，也不是 GitHub 程式碼檔案列表。",
+      "GitHub Pages：把儲存庫中的網站檔案發布成可由瀏覽器開啟的網站服務。",
+      "Public／Private：公開／私人儲存庫；本課指出免費 GitHub Pages 要用公開儲存庫，公開前要先移除私人資料。",
+      "分支 main、根目錄 /(root) 和 index.html：Pages 發布設定要指向 main 分支根目錄；首頁檔需是根目錄中的小寫 index.html。",
+      "Commit／Push：Commit 是在 GitHub Desktop 記錄一次版本；Push 是把該版本推送到 GitHub。",
+      "Actions／部署記錄：查看網站建置與發布是否仍在處理，或已成功／失敗的地方。",
+      "HTTPS：以 https:// 開頭的公開網站地址；本機 file: 或 localhost 地址不能代替朋友可開啟的作品網址。",
+      "404：表示網站找不到要求的頁面。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/04.zip（本課練習下載；頁面多處連結均指向此檔）",
+      "../media/04.jpg（影片 poster）",
+      "../media/04.mp4?pace=5cb2d569a3（影片 source 及「下載影片」連結）",
+      "../media/04.vtt?pace=5cb2d569a3（繁體中文字幕軌及「字幕檔」下載連結）",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites",
+      "https://docs.github.com/en/desktop/overview/creating-your-first-repository-using-github-desktop",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+    ],
+    "interactions_and_logic": [
+      "頁面次序錨點連到準備、影片、跟做、驗收和下一課；「而家」提示會隨捲動更新目前步驟。",
+      "影片使用原生播放控制及繁體中文字幕軌；另有可展開的大字同步字幕和完整講稿。字幕腳本按影片時間更新大字字幕，並提供 1.0／0.95 倍播放速度、重聽字幕句及「由頭睇（暫停）」。",
+      "影片有對應實作操作的時間窗：「跟住做」模式顯示操作提示及倒數；可按「等我做完」暫停，再按「做完，繼續」跳過該操作段。可切換「只想重溫」跳過操作等待，不會因此加速；播放模式偏好會嘗試儲存在瀏覽器。",
+      "按「標記本課已完成」會切換已完成／撤銷狀態，並嘗試把課程進度存於本瀏覽器；若瀏覽器不能儲存，頁面提示自行記低進度。"
+    ],
+    "must_preserve": [
+      "第 4 課應沿用第 3 課同一個公開練習庫（my-version-lab；若學員實際改過名稱則用其實際名稱），不要另開新庫，也不要改教學站。影片出現的舊名 my-soup-lab 明確標為舊名，不可照影片改名；以課文為準。",
+      "公開儲存庫前先檢查並刪除私人資料、密碼及私鑰；課文說明 GitHub Free 的公開儲存庫可用 Pages，使用平台網址，不需買域名或付費方案。",
+      "必須把 starter/index.html 放到儲存庫頂層而非留下在 starter 子資料夾；Pages 設為 main 與 /(root)，首頁檔名為小寫 index.html。",
+      "先發布並驗收 v1，再只改 title、h1 的 v1 為 v2；不要改計算公式。Push 完成不代表 Pages 已更新，還要確認遠端版本及本次部署成功後才驗收。",
+      "驗收須使用 Visit site 提供的同一條 HTTPS 網址；不能用 file:、localhost 或 GitHub 專案頁代替。另一裝置要見到 v2 並以 3 得到 900 毫升。Wi-Fi 已可驗收，流動數據不是必要條件；沒有第二部裝置／朋友協助時，須如實記錄限制，不得假稱完成。",
+      "真實結果記在練習包 starter/驗收記錄.txt，毋須交給任何人；未設定 Pages 就記未設定，不可填成功。出錯時依序查設定、Push、部署及重新整理，避免盲目重複推送。",
+      "ZIP 說明與頁面步驟有出入時，以課程頁為準；不要直接在 ZIP 內改檔，也不要一開始抄 finished 完成檔當作已完成練習。"
+    ]
+  },
+  {
+    "lesson": "05",
+    "title": "推錯版，救返張圖",
+    "one_line_summary": "先用 GitHub Desktop 做出錯標題及錯誤圖片路徑，再以 Revert 保留歷史並還原標題，最後修正圖片檔名大小寫、部署及驗收。",
+    "beginner_goal": "能用獨立練習儲存庫重現並修復錯誤標題與圖片路徑；明白還原會新增記錄而非刪除歷史，並能以公開網址及圖片請求狀態核對結果。",
+    "steps": [
+      "下載並解壓本課練習包，開啟「由呢度開始.txt」；在 ZIP 以外改自己的副本，保留 finished 作對照。",
+      "在 GitHub Desktop 建立獨立儲存庫 lesson05-practice，勾 README，只把 starter/index.html 和整個 assets 資料夾放到根目錄。提交「好版標題」，確認本機頁面有「煲湯份量計算機」及湯碗圖。公開驗收須另行 Publish，並依第 4 課設定 Pages；未設定時可只做本機部分。",
+      "把 index.html 的 h1 改成「錯版：唔好用」，儲存並提交「故意改壞標題」。已設定 Pages 才 Push origin，等 Actions 部署後用同一公開網址核對；未上線只核對本機檔案。",
+      "先確認 Changes 沒有未提交改動；在 History 右擊錯標題提交，選 Revert Changes in Commit（Mac 可按住 Control 再點）。確認 History 新增還原提交、原錯版仍保留；已上線便推送並等部署，再用同一網址確認標題恢復。",
+      "將圖片 src 從 assets/Soup.svg 改成 assets/soup.svg，提交「故意改錯圖片大小寫」。已上線便推送、等部署，再查圖片請求；大小寫敏感的伺服器會對錯誤路徑回 404，但本機仍可能顯示圖片。",
+      "把 src 改回 assets/Soup.svg，提交「修正圖片大小寫」，已上線便推送並等部署。以 Visit site 或另一部裝置開同一公開網址，確認標題和圖片正確、圖片請求回 200；未設定 Pages 則記錄本機結果並註明尚未公開驗收。"
+    ],
+    "terms_plain_language": [
+      "獨立練習庫／repository：今課新建、與其他課作品分開的專案資料夾及其版本記錄。",
+      "Commit／提交：把目前修改存成一筆有摘要的版本記錄。",
+      "Push origin／推送：把本機提交送到遠端儲存庫。",
+      "Revert／還原：新增一筆相反修改來撤銷指定提交的效果；不會刪掉錯版提交或歷史。",
+      "History／歷史：儲存庫內按時間排列的提交記錄。",
+      "GitHub Pages：把設定好的儲存庫內容發佈成公開網站。",
+      "Actions／部署：GitHub 執行發佈流程；要等完成後再查公開頁面。",
+      "src：HTML 中指定圖片檔案位置的欄位。",
+      "大小寫敏感：檔名中的大寫、小寫必須與實際檔名完全相同，例如 Soup.svg 不等於 soup.svg。",
+      "Network：瀏覽器開發者工具中查看網頁請求及伺服器回應的面板。",
+      "404／200：404 表示請求的檔案找不到；200 表示請求成功取得檔案。",
+      "衝突：還原套用時與其他改動互相抵觸，需停止並求助，不應強行處理。",
+      "密鑰：服務用作登入或授權的秘密字串；本課不使用密碼或密鑰，僅說明若外洩須到發出它的服務撤銷或換新。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/05.zip（練習包下載；頁內多處連結）",
+      "../media/05.mp4?pace=5cb2d569a3（教學影片，亦有下載連結）",
+      "../media/05.vtt?pace=5cb2d569a3（繁體中文字幕 track，亦有字幕檔下載連結）",
+      "../media/05.jpg（影片 poster 封面）",
+      "https://docs.github.com/en/desktop/managing-commits/reverting-a-commit-in-github-desktop",
+      "https://git-scm.com/docs/git-revert",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+      "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+    ],
+    "interactions_and_logic": [
+      "課程頁的五段導覽會隨捲動更新目前步驟及 aria-current 標記。",
+      "「標記本課已完成」可切換完成／撤銷狀態；進度嘗試存於此瀏覽器的 localStorage。若瀏覽器不能儲存，頁面會提示無法記住進度，並建議自行記下課號。",
+      "影片有原生播放控制及繁體字幕 track；展開「字幕、講稿同下載條片」後可看隨播放時間更新的大字字幕、完整講稿及額外播放選項。大字字幕由頁內 cue 配合播放器時間更新；可由頭重看（會暫停）。",
+      "大字字幕腳本提供適中 1.0 倍及慢少少 0.95 倍播放速度，以及「重聽呢句」。課程影片可選「跟住做」或「只想重溫」：前者在標記的操作時段顯示步驟、倒數及影片覆層，可暫停等完成後跳至該時段結尾；後者跳過實作等待，不會加速影片。",
+      "驗收卡片可記錄本課完成狀態；頁面說明證據毋須提交給任何人，包括同一網址、標題與圖片、History 中錯版及還原兩筆記錄，以及圖片修正前 404、修正後 200。"
+    ],
+    "must_preserve": [
+      "標題復原必須以 Revert 新增反向提交；錯版提交及還原提交都要留在 History，不可描述成刪除或抹掉錯誤版本。",
+      "操作前如有未提交修改須先停下備份或提交；還原發生衝突要停下求助並保留檔案副本，不清除未提交改動、不用 reset --hard、不強制推送。命令列進階說明只指出可用 git revert --abort 中止未完成還原。",
+      "今課用新建的 lesson05-practice 獨立庫，不沿用第 4 課儲存庫；starter 與 finished 網頁本身相同是刻意設計，練習者要親自改錯再修復。",
+      "公開驗收有前置條件：Publish 公開儲存庫、具推送權限並設定 Pages；未設定時只可做本機檢查，不能稱為已上線。Push 後須等 Actions 部署完成，再用公開網址或另一裝置驗收；localhost／本機結果不等於公開結果。",
+      "圖像錯誤演示只把 src 改成 assets/soup.svg，實際檔案是 assets/Soup.svg；大小寫敏感伺服器預期 404。本機 Windows／Mac 可能仍顯示圖片，不能據此判斷公開版本正常。修正後用 assets/Soup.svg，公開請求預期 200。不要在路徑前自行加斜線。",
+      "若看到舊版，先查部署狀態及網址再重新整理；還原提交不會清除歷史內的密鑰。若密鑰真的外洩，須到發出密鑰的服務撤銷或輪換；本課沒有使用密碼或密鑰。",
+      "影片時長標示 15:37，旁白為粵語、字幕為繁體中文；頁面明言片內已有繁中字幕毋須另開 CC，片中是操作重點及預期結果，並非雲端控制台或手機的實際錄影。"
+    ]
+  },
+  {
+    "lesson": "06",
+    "title": "記低資料，自己備份",
+    "one_line_summary": "用瀏覽器本機儲存假資料，練習匯出未加密 JSON 備份、清空本課資料、再匯入還原，並比較另一個瀏覽器的保存狀態。",
+    "beginner_goal": "在固定的本機網址下，親手證明資料可在同一瀏覽器重新整理後保留；下載並核對自己的備份，再安全地清空與還原，並知道資料不是雲端同步、備份不加密。",
+    "steps": [
+      "下載並解壓本課練習 ZIP，開啟「由呢度開始.txt」，複製 starter 資料夾作自己的練習；準備電腦、文字編輯器及 Python 3。",
+      "按指引開終端機、進入自己的練習資料夾，確認見到 app.js；啟動綁定 127.0.0.1 的本機伺服器，以 http://localhost:8066 開啟頁面，確認顯示「未有資料」。不要直接雙擊 HTML 檔。",
+      "輸入假資料「試煲湯」，按「儲存」並重新整理，確認資料仍在；不可輸入密碼或私隱。",
+      "在 app.js 完成兩個 TODO：從 finished/app.js 複製 Blob 下載程式以完成匯出；把清空處的 throw 改為 localStorage.removeItem(KEY)。重新整理後再操作。",
+      "按「匯出備份」，在下載資料夾開啟 soup-backup.json，核對 version 為 1、note 為「試煲湯」；確認硬碟上有備份後才按「清空本課」，再整理並確認顯示「未有資料」。",
+      "選取有效 JSON 並按「匯入還原」、確認覆蓋；確認「試煲湯」恢復且重新整理後仍在。再試匯入 invalid-backup.json，確認遭拒絕而原資料保留。",
+      "伺服器保持開啟時，用另一個瀏覽器開相同網址，確認匯入前沒有資料、匯入備份後才出現資料；若沒有第二個瀏覽器可跳過並註明未試。最後在終端機按 Ctrl+C 停止伺服器。",
+      "自行按「標記本課已完成」作進度記錄；驗收可自行保留一份匯出的假資料 JSON，不必提交給任何人。"
+    ],
+    "terms_plain_language": [
+      "瀏覽器本機儲存（localStorage）：網頁把資料放在目前瀏覽器的儲存空間；不同瀏覽器或來源不會自動共用。",
+      "JSON（JavaScript Object Notation）：按固定格式排列的純文字資料；本課用它作可讀、可匯入的備份檔。",
+      "Blob：把程式中的資料包裝成可供瀏覽器下載的檔案內容；練習用它產生 JSON 備份。",
+      "本機伺服器／localhost：在自己電腦暫時提供練習網頁的服務；localhost 指正在使用的裝置，不代表網上雲端。",
+      "來源（origin）：由網址協定、主機名及連接埠組成的網站範圍；瀏覽器按來源分開保存資料。",
+      "TODO：練習程式中標示尚待完成的位置；本課只需按指示補上匯出及清空兩段程式。",
+      "未加密純文字：備份沒有保護或上鎖，取得檔案的人可直接閱讀，因此不能放密碼或私隱。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/06.zip",
+      "../media/06.jpg",
+      "../media/06.mp4?pace=5cb2d569a3",
+      "../media/06.vtt?pace=5cb2d569a3",
+      "https://www.python.org/downloads/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/set_up_a_local_testing_server",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Blob",
+      "https://developer.mozilla.org/en-US/docs/Web/API/File/text"
+    ],
+    "interactions_and_logic": [
+      "練習頁以 localStorage 保存一筆本課 note；同一瀏覽器及來源重新整理仍可讀取，換瀏覽器、設定檔或來源不會自動共享。程式使用本課專屬鍵 trio-lesson06-note-v1，清空只移除該鍵，不會清除同來源其他網站資料。",
+      "starter 起步版的儲存、讀取及匯入已可用；匯出和清空兩個 TODO 尚未完成時會顯示未完成錯誤，按課文修改後才可下載或清除。finished/app.js 提供對照。",
+      "匯出會把 version 1 及 note 打包為名為 soup-backup.json 的 JSON 文字檔下載；此檔案是另存於硬碟的本機備份，不會自動上傳或同步到雲端，且沒有加密。",
+      "匯入需先選檔，檔案上限 16 KB；只接受 version 為 1、note 為 1 至 500 字，且只含 version、note 欄位的格式。有效檔案須另行確認，並會覆蓋本課現有記錄而非合併；格式錯誤不會覆蓋原資料。",
+      "Python 3 在本課只用來啟動綁定 127.0.0.1 的臨時本機伺服器，不是要學 Python 語言。localhost 是當前裝置本身；手機的 localhost 不是電腦。須固定協定、主機名及連接埠，localhost 與 127.0.0.1 屬不同來源。",
+      "頁面影片使用原生播放控制及繁體中文字幕；另有可展開的大字字幕、跟隨影片時間更新的字幕文字、完整大字講稿及影片／字幕下載。",
+      "本課完成按鈕會切換已完成狀態並記錄課程進度；若瀏覽器不能保存進度，頁面提示學員自行記下進度。"
+    ],
+    "must_preserve": [
+      "本課示範的用途是瀏覽器本機保存及手動備份／還原，不能描述成雲端同步、自動備份或跨裝置自動恢復。",
+      "必須提醒只用假資料，不能把密碼或私隱放進本機紀錄或 JSON 備份；備份不加密，任何取得檔案的人都可讀取。",
+      "清空只移除本課專屬 localStorage 鍵，不可用 localStorage.clear() 清除同一來源的其他資料；執行前先確認備份已下載。",
+      "有效匯入會覆蓋本課單筆記錄而不合併；先驗證格式再寫入，錯格式須拒絕且保留既有資料。",
+      "練習需以固定網址 http://localhost:8066 經本機伺服器開啟，不應直接雙擊 file:；localhost 與 127.0.0.1、不同瀏覽器／設定檔都可能對應不同保存範圍。",
+      "若沒有有效備份而瀏覽器資料已刪除，本課沒有雲端副本可救回；無痕模式不適合作長期保存。",
+      "第二個瀏覽器驗收可因設備不足跳過並註明未試，不影響前面驗收；不要將練習 JSON 提交給任何人。",
+      "課程的原有標題、廣東話用語、粵語影片與繁體字幕、大字字幕／講稿、逐步操作和安全警告都屬本課內容。"
+    ]
+  },
+  {
+    "lesson": "07",
+    "title": "個掣點搵後台？",
+    "one_line_summary": "喺本機啟動 Cloudflare Worker 後台，令網頁透過 /api/status 讀取狀態，再以故意錯誤嘅 /api/missing 比較成功與找不到時嘅 HTTP 回應及日誌。",
+    "beginner_goal": "完成本機實作後，能令請求路徑吻合並看到 HTTP 200、畫面顯示「後台正常／版本 1」、Network 回應含 ok: true；亦能故意觸發 HTTP 404、喺回應及終端機日誌核對，然後修正。選修部署者再用公開網址重做測試。",
+    "steps": [
+      "下載並解壓本課練習 ZIP，複製 starter 作自己工作副本，先開「由呢度開始.txt」；finished 只供對照。需用電腦操作，手機主要用來睇片或最後驗收。",
+      "檢查 Node.js 版本至少 22，準備 npm；在練習資料夾終端機執行 npm install，再執行 npm run dev，開終端機提供嘅本機網址並保持終端機運行。",
+      "在練習頁撳「讀狀態」；起步版預期因後台路徑錯誤而回 HTTP 404。編輯 src/worker.js，將 /api/state 改為 /api/status，儲存後再讀取，預期 HTTP 200、顯示「後台正常」及版本 1。",
+      "用瀏覽器開發者工具 Network 面板核對 GET /api/status、狀態碼 200 及 Response/Preview 內 ok: true；同時在終端機核對類似 GET /api/status 200 嘅記錄。",
+      "將前台請求路徑改為 /api/missing 再讀取，預期 HTTP 404，回應含 error: Not found，終端機亦有該路徑及 404；改回 /api/status 後應恢復 200。",
+      "按 Ctrl+C 停止本機後台測試連線失敗，再 npm run dev 重啟並重新整理頁面。選修部署者按指示設定獨立 Worker 名稱、登入授權、部署並用公開 HTTPS 網址重測；要查看遠端日誌則另開終端機執行 npx wrangler tail。"
+    ],
+    "terms_plain_language": [
+      "前台／後台：前台係使用者看到及操作嘅網頁；後台係接收請求、處理後再回覆嘅程式。",
+      "API（程式接口）：兩個程式約定點樣提出問題及回覆嘅方式。",
+      "路徑（request path）：網址中用來指向某項功能嘅部分，例如 /api/status。",
+      "HTTP 200／404：200 代表請求成功；404 代表指定位置找不到。",
+      "Node.js／npm：Node.js 用來執行本課後台程式；npm 係隨 Node 安裝、用來安裝所需工具嘅程式。",
+      "Wrangler：用來本機測試及部署 Cloudflare Workers 嘅工具。",
+      "Worker／Cloudflare Workers：本課使用嘅 Cloudflare 後台程式服務。",
+      "localhost／本機網址：只在自己電腦上使用嘅測試網址，唔係朋友可直接開嘅公開網址。",
+      "Network／開發者工具：瀏覽器內查看網絡請求、狀態碼及回應內容嘅工具面板。",
+      "JSON：程式常用嘅結構化資料格式，本課會檢查 ok、version 或 error 等欄位。",
+      "日誌（logs）：記錄程式收到嘅請求及處理結果嘅資料。",
+      "no-cors：會令程式無法讀取回應內容嘅請求模式；課程提醒唔好用佢遮掩問題。",
+      "workers.dev：部署 Worker 時可用嘅 Cloudflare 子網域，不需要另買域名。"
+    ],
+    "media_caption_download_paths": [
+      "../media/07.mp4?pace=5cb2d569a3（影片 source 及「下載影片」連結）",
+      "../media/07.vtt?pace=5cb2d569a3（繁體中文字幕 track 及字幕檔下載）",
+      "../media/07.jpg（影片 poster）",
+      "../practice/07.zip（本課練習下載，頁面多處提供）",
+      "https://nodejs.org/en/download（Node.js LTS 下載）",
+      "https://developers.cloudflare.com/workers/local-development/（Cloudflare Workers 本機開發文件）",
+      "https://developers.cloudflare.com/workers/wrangler/commands/（Wrangler 指令文件）",
+      "https://developers.cloudflare.com/workers/observability/logs/real-time-logs/（即時日誌文件）",
+      "https://developers.cloudflare.com/workers/platform/pricing/（Workers 收費方案）",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch（MDN Fetch 請求、回應及錯誤）"
+    ],
+    "interactions_and_logic": [
+      "練習頁嘅「讀狀態」按鈕按目前請求路徑向後台提出請求；預期回應不只看 HTTP 狀態碼，亦要核對回應內容。/api/status 回 200 與 ok: true、version: 1；/api/missing 回 404 與 Not found。",
+      "本機終端機會顯示方法、路徑、狀態碼等請求記錄；本機伺服器停止時，前台會提示無法連線。重新啟動後須重新整理頁面。",
+      "課頁影片提供繁體字幕；大字字幕隨影片播放位置、暫停或拖動時間條同步更新，另有「由頭睇（暫停）」及可展開嘅完整大字講稿。停用 JavaScript 時字幕不會同步，但仍可讀完整講稿。",
+      "「標記本課已完成」會切換本課完成狀態並嘗試儲存瀏覽器進度；若瀏覽器無法儲存，頁面會提示記下課號。驗收要求學員自行保留三項證據，毋須提交任何人。",
+      "選修部署後，公開網址可重做正確路徑 200 及錯誤路徑 404；遠端日誌須另開 npx wrangler tail 監看，並在測試時保持連線。"
+    ],
+    "must_preserve": [
+      "題目故意令 starter 後台路徑係 /api/state，而前台約定路徑係 /api/status；學員應修正 src/worker.js 後才由 404 變為 200，唔應叫學員改前台輸入格遷就錯誤後台。",
+      "成功與失敗須同時以 HTTP 狀態碼和回應內容核實：成功係 200、ok: true、version: 1；錯誤路徑係 404、error: Not found。『有回覆』本身唔等於成功。",
+      "本機測試要保持 npm run dev 終端機開啟；按 Ctrl+C 後連線會失敗。重啟後須重新整理頁面；本機測試不會自動部署上網。",
+      "Node.js 需 22 或以上（清單列 22 或 24 LTS）。Windows/Mac 終端機操作有分別；如找不到 Network 面板，可用 Chrome 或 Edge。",
+      "本機部分毋須 Cloudflare 帳戶，完成本機即可合格；部署屬選修。部署須用自己帳戶、選獨立且未使用嘅 Worker 名稱，避免更新現有服務；多帳戶要確認登入正確，停用時只刪自己呢個練習 Worker。",
+      "本機網址不能作為公開測試證據；部署後須用公開 HTTPS 網址重做 200/404。遠端日誌要另開 npx wrangler tail。",
+      "前台和後台在同一網址，毋須另設來源權限；不要加入 no-cors 掩蓋問題。日誌只記方法、路徑及狀態，不應記密碼或私人資料。",
+      "練習 ZIP 如與課頁步驟有出入，以課頁為準；修改解壓後自己複製嘅檔案，不要直接在 ZIP 內改，finished 僅供對照。",
+      "頁面列明本機測試不使用雲端配額；選修部署可用 Workers Free（每日 100,000 次請求，另有 CPU 限制），毋須買域名或升級，Paid 每帳戶每月最低 US$5；頁面標示資料核對日期為 2026-12-09。"
+    ]
+  },
+  {
+    "lesson": "08",
+    "title": "手機電腦讀同一份資料",
+    "one_line_summary": "用虛構提醒先驗證本機讀寫及口令保護，再由學員自行建立 Cloudflare D1、部署 Worker，測試電腦與手機透過同一 HTTPS 網址讀寫同一筆資料；兩機不會自動同步。",
+    "beginner_goal": "完成本機的 401／200／201 讀寫驗收；如有 Cloudflare 帳戶並選擇上雲，讓電腦新增的同一個提醒可由手機讀取、更新完成狀態，再由電腦讀到 done=1，並確認清空口令後仍會回 401。",
+    "steps": [
+      "下載並解壓本課練習 ZIP；開「由呢度開始.txt」。課文跟做使用 finished 完成版；starter 是可選的寫程式挑戰，不必完成亦合格。",
+      "準備 Node.js 22 或以上、終端機和文字編輯器；確認進入含 package.json、schema.sql 的練習資料夾，安裝依賴。",
+      "複製 .dev.vars.example 為 .dev.vars，產生並填入本機隨機測試口令；不要用平時密碼，也不要提交或公開口令檔。",
+      "查看 schema.sql，執行 npm run db:local 建立本機 reminders 表，再執行 npm run dev，以瀏覽器開 http://localhost:8787。",
+      "先留空口令讀取，確認 401；填本機口令讀取，確認 200 及假資料「試煲湯」；新增「電腦測試」，記下新 id，更新完成狀態並讀回確認 done=1。",
+      "上雲是可選的獨立步驟：登入自己的 Cloudflare，建立 D1，將真實 database_id 填入 wrangler.jsonc 並保留 DB binding，對新資料庫執行遠端 schema，另設雲端 LAB_TOKEN Secret，再部署取得 HTTPS 網址。",
+      "電腦及手機開同一部署 HTTPS 網址並各自輸入雲端口令；電腦新增假資料，手機讀取同一 id 並更新 done=1，回電腦讀取核對；清空手機口令後再讀，確認 401。保留自己的四項驗收結果並遮住口令；完成後可刪除自己建立的 Worker 和 D1。",
+      "若結果不符，按頁面指示查口令／LAB_TOKEN、DB binding、遠端建表與兩部裝置所用網址；斷網時保留輸入，恢復網絡後手動再讀取，本課不會自動重試。"
+    ],
+    "terms_plain_language": [
+      "Cloudflare D1／雲端資料庫：Cloudflare 上保存資料表的資料庫；在本機建立資料表不代表已上雲。",
+      "Worker：接收練習頁請求並讀寫資料庫的後台程式。",
+      "binding／DB：Worker 用來引用指定資料庫的名稱，必須與程式使用的 env.DB 一致；不是密碼。",
+      "database_id：建立 D1 後回傳、要填入設定檔的資料庫識別碼；不是口令。",
+      "Wrangler：課程用來登入 Cloudflare、建立資料庫、設定秘密及部署 Worker 的命令列工具。",
+      "Secret／LAB_TOKEN：存放在後台、用來保護練習讀寫入口的雲端口令；本機口令與雲端口令是兩條不同的口令。",
+      "schema.sql／資料表：資料欄位的結構定義；本課 reminders 每筆包含自動編號 id、標題 title、完成狀態 done（0 未完成、1 已完成）。",
+      "API、GET／POST／PATCH：練習頁與後台讀取、新增、更新資料所用的請求方式。",
+      "HTTP 401／200／201：未授權／請求成功／新增成功的回應狀態；401 在本課留空口令時是預期結果。",
+      "localhost／本機資料：目前這部電腦上的練習服務與資料，不是雲端資料，也不會自動搬上雲。",
+      "HTTPS：部署後兩部裝置開啟的安全網址；需使用同一條部署網址才能驗證同一份雲端資料。",
+      "Node.js、npm：執行本課 JavaScript 練習及安裝工具所需的執行環境與套件命令；頁面要求 Node.js 22 或以上。"
+    ],
+    "media_caption_download_paths": [
+      "../media/08.mp4?pace=5cb2d569a3（影片來源及下載連結）",
+      "../media/08.vtt?pace=5cb2d569a3（繁體字幕 track 及下載連結）",
+      "../media/08.jpg（影片 poster）",
+      "../practice/08.zip（本課練習 ZIP，頁面多處下載連結）",
+      "https://nodejs.org/en/download（Node.js LTS 下載）",
+      "https://developers.cloudflare.com/d1/get-started/",
+      "https://developers.cloudflare.com/d1/best-practices/local-development/",
+      "https://developers.cloudflare.com/workers/configuration/secrets/",
+      "https://developers.cloudflare.com/d1/platform/pricing/",
+      "https://developers.cloudflare.com/workers/platform/pricing/"
+    ],
+    "interactions_and_logic": [
+      "內嵌影片以 video 原生控制播放；繁體字幕 track 指向 VTT，頁內亦有完整大字講稿和隨播放時間更新的大字字幕。",
+      "large-captions.js 讀取影片字幕 cue 及 lesson-action-windows：提供「跟住做」或「只想重溫」模式；跟做時在指定影片段落顯示操作提示和等待倒數，可按「等我做完」暫停、完成後跳過該提示繼續；重溫模式跳過操作等待，不會加速影片。",
+      "字幕播放選項可選 1.0 倍或 0.95 倍、重聽當句及由頭重看；提供字幕重設控制及全頁字體大小連結。",
+      "練習頁的讀取、新增和更新按鈕向 /api/reminders 發 GET、POST、PATCH 請求；口令放在 Authorization Bearer header，不放 URL。新增成功回 201 並把回傳 id 填入 id 欄；回應狀態及 JSON 顯示在頁面。",
+      "按「標記本課已完成」會切換課程完成狀態，site.js 將進度存在該瀏覽器的 localStorage；無法儲存時頁面提示手動記低課號。這是課程進度記錄，不是提醒資料同步。",
+      "練習資料只在按鈕送出請求時讀寫；沒有背景或自動同步，也沒有自動重試。兩部裝置需使用相同部署網址和雲端口令，並各自按讀取。"
+    ],
+    "must_preserve": [
+      "課程目標是以假資料示範單人兩部裝置讀寫同一資料，不是多人登入、正式私人資料系統或通知功能；練習 README 明言沒有設定 FCM、排程或雲端通知。",
+      "本機與雲端是兩個不同資料位置、兩條不同口令；本機新增的資料不會自動搬上雲。兩部裝置只有在使用相同部署 HTTPS 網址並手動按讀取時才讀到同一雲端資料。",
+      "未填或錯誤口令應被拒絕；驗收明確包括空口令 401。雲端 Secret 名是 LAB_TOKEN，資料庫 binding 名是 DB；口令不可放公開程式、網址或截圖。",
+      "資料欄位及驗證限制須保留：id 自增、title 為 1 至 80 字、done 只可為 0 或 1；新增回 201，讀取 200，更新後同 id 的 done=1。",
+      "上雲由學員使用自己的 Cloudflare 帳戶及 Wrangler 操作，必須以新建資料庫的真實 database_id 取代全零示例；確認資料庫與 Worker 名稱，避免覆蓋現有資源。沒有 Cloudflare 帳戶者可只完成本機部分。",
+      "斷網顯示未同步並保留頁面輸入供手動重試；沒有自動重試或背景同步。若新增送出後回應途中斷線，先重新讀取，避免重複新增。",
+      "頁面開工清單所列額度是標明於 2026-12-09 核對的 Workers Free／D1 Free 數字，不應描述為永久保證；頁面亦提醒超額可能令請求失敗，應查帳戶用量。",
+      "準備段要求先解壓 ZIP、修改複製出的檔案；本頁步驟優先於 ZIP 說明，完成檔只作對照。"
+    ]
+  },
+  {
+    "lesson": "09",
+    "title": "關頁都收到通知？",
+    "one_line_summary": "用練習包先測試頁內提示，再以自己管理的 Firebase 測試專案和真手機，分開驗證頁面開住時及切到其他 App 後的網頁推播；未配置或無真機可停在頁內提示並記為未測。",
+    "beginner_goal": "能依照課文安全地準備與部署練習頁，分辨頁內提示、Firebase 接受測試訊息、手機實際收到前景訊息及背景系統通知，並按實測結果填寫驗收記錄。",
+    "steps": [
+      "下載 ../practice/09.zip，解壓後開「由呢度開始.txt」；複製 starter 到獨立資料夾，不要直接改 ZIP 內檔案，finished 留作對照。",
+      "用終端機進入 starter 資料夾，確認 Python 3；啟動本機伺服器（Mac：python3 -m http.server 8099；Windows：py -m http.server 8099），開 http://localhost:8099，按「頁內提示」，確認出現「試煲湯：頁內提示（未發推播）」，再按 Ctrl+C 停伺服器。未有 Firebase 專案可停在這裏。",
+      "要測真推播才建立／使用自己有管理權的 Firebase 練習專案；複製完整 finished 到新資料夾，在 Firebase 專案加入 Web App，將公開配置值填入 config.js 的五個 Firebase 欄位；不可整段貼程式，且 apiKey 是公開設定而非私鑰。",
+      "在 Firebase Cloud Messaging 的 Web Push certificates 產生金鑰，只把公開 VAPID key 填入 config.js 的 vapidPublicKey；私鑰留在 Firebase，不下載、不貼入網頁或公開程式庫。確認 config.js 不再有 REPLACE_ME。",
+      "按第 4 課方法部署自己新資料夾的檔案至公開練習庫最頂層並啟用 GitHub Pages；等待部署完成後以 HTTPS 網址開啟，檢查 firebase-messaging-sw.js 顯示 JavaScript 而非 404。iPhone／iPad 按課文要求先用 Safari 加至主畫面，之後由主畫面圖示開啟。",
+      "用手機開部署頁面，按「啟用通知」並同意；把手機顯示的完整登記碼安全地複製到電腦使用，不公開張貼。電腦端開 Firebase Console Messaging，建立測試通知，手機頁面保持開啟，送出測試訊息並確認頁面出現前景收到訊息。",
+      "第二輪將手機切到其他 App 或關閉頁面，再由 Firebase Console 發送另一條測試通知；只有真機實際顯示系統通知才記作背景測試成功。拒絕權限測試應用另一部手機或瀏覽器，確認拒絕後保留頁內提示、不再自動反覆要求權限。",
+      "在部署版本的驗收記錄填前景、背景及拒絕權限結果，並記錄手機型號、系統、瀏覽器、日期及實際收到時間；Firebase Console 接受只記「服務接受」，沒有真機或未配置就填「未測」，本機模擬不算手機成功。完成後取消本機登記；勿公開登記碼。"
+    ],
+    "terms_plain_language": [
+      "FCM（Firebase Cloud Messaging）：替已同意接收通知的裝置傳送推播訊息的服務。",
+      "FID：課文提及的官方新登記方法；本課不教授，示範的是舊版 FCM token 做法。",
+      "公開鎖匙／公鑰（Public Key、VAPID 公鑰）：可放在網頁設定，讓瀏覽器登記推播用的那一串配對資料。",
+      "私人鎖匙／私鑰（Private Key）：發送端秘密保管、用來證明服務身分的另一串配對資料；本課由 Firebase 代管，不能貼上網。",
+      "Firebase Web App 配置（apiKey、authDomain、projectId、messagingSenderId、appId）：令練習網頁連到自己 Firebase 專案的公開設定值；不是私鑰。",
+      "FCM registration token／裝置登記碼：使用者同意後代表該裝置的長字串，供 Console 測試指定裝置；不應公開。",
+      "HTTPS：加密的網站連線；本課真推播需部署到 HTTPS 網址，不能以 localhost 代替。",
+      "firebase-messaging-sw.js／service worker：網站的背景接收程式；需在正確路徑部署，並確認不是 404。",
+      "前景／背景接收：前景是測試頁面仍開啟時收到頁內訊息；背景是切去其他 App 或關閉頁面後由手機系統顯示通知。",
+      "GitHub Pages：課文用來部署公開 HTTPS 練習頁的寄存服務。",
+      "iOS 主畫面網頁 App：由 Safari 加到主畫面、再從圖示開啟的網站；課文指出 iOS／iPadOS 16.4 起才按此流程測 Web Push。",
+      "REPLACE_ME：練習設定檔中等待使用者替換的佔位字；仍存在即代表設定未填完。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/09.zip",
+      "../media/09.mp4?pace=5cb2d569a3",
+      "../media/09.vtt?pace=5cb2d569a3",
+      "../media/09.jpg",
+      "https://www.python.org/downloads/",
+      "https://firebase.google.com/docs/cloud-messaging/web/get-started",
+      "https://firebase.google.com/docs/cloud-messaging/js/receive",
+      "https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/",
+      "https://firebase.google.com/docs/projects/billing/firebase-pricing-plans"
+    ],
+    "interactions_and_logic": [
+      "頁面有準備、影片、跟做、驗收及下一課的錨點導覽；影片提供繁體字幕軌、大字字幕、完整講稿與字幕／影片下載。大字字幕按影片播放位置更新，暫停或拖動時間軸時可配合閱讀；設有「由頭睇（暫停）」及全頁字體大小控制。",
+      "本機「頁內提示」只顯示「試煲湯：頁內提示（未發推播）」，並不發送推播；手機不響是預期結果。",
+      "真推播流程要求 HTTPS、已部署的接收 service worker、Firebase Web App 配置和公開 VAPID key；通知必須由使用者按鈕啟用並授權，拒絕後保留頁內提示，不會不停重問。",
+      "取得的 FCM registration token 是裝置登記碼，需用於 Firebase Console 的測試；它既不是公開金鑰，也不是私鑰。需分兩輪測試：頁面開啟時核對頁內前景訊息，切去其他 App／關閉頁面時核對真機系統通知。",
+      "Firebase Console 顯示接受訊息只證明服務接受，不代表裝置已顯示；驗收記錄分開記「服務接受」與真機實收，未實測一律可記「未測」。拒絕權限情境要保留頁內提示，不自動再次詢問。",
+      "iOS／iPadOS 流程要求將 HTTPS 網頁加入主畫面並由圖示開啟；收不到通知時依課文檢查通知權限、接收檔路徑／scope 及專注模式。",
+      "「標記本課已完成」按鈕標示本課完成；若瀏覽器不能記住進度，頁面顯示離線提示，建議自行記下進度。"
+    ],
+    "must_preserve": [
+      "保留本課雙層目標：頁內提示人人可做；Firebase 真推播屬選做進階驗收，未配置或沒有真機可停下並填「未測」，不算不合格。",
+      "明確保留本課示範舊版 FCM token 做法、官方主線已改用 FID且本課不教；不要把課程描述成可直接照搬到正式產品。官方文件與練習包說法有差異時，課文要求跟課文及練習檔，不要混用。",
+      "金鑰安全限制不可弱化：只複製公開 VAPID key；私鑰由 Firebase 保管，不下載、不貼網頁／公開程式庫。登記碼只安全傳到自己電腦，不公開或留在公開截圖。",
+      "保留真推播部署條件和停損檢查：用自己有管理權的 Firebase 測試專案、HTTPS、正確路徑的 firebase-messaging-sw.js；404 或設定未完成即停止，不能用 localhost 做真推播。純推播練習不需開 Blaze；不要用私人資料做訊息。",
+      "驗收不能把不同狀態混為一談：頁內提示不是推播；Console 接受只算服務接受；背景成功必須由真機看到系統通知；無真機／未配置或本機模擬只能記未測。",
+      "保留權限拒絕的行為和測試限制：拒絕後不自動重問且頁內提示仍可用；用另一部機或另一瀏覽器測拒絕，不要亂改已同意裝置。",
+      "保留 iPhone／iPad 的特定測試限制：Safari 加至主畫面後由圖示開啟，普通 Safari 分頁不算完成；故障檢查涵蓋通知權限、接收檔路徑／scope、專注模式。",
+      "保留 starter 與 finished 分工、練習檔以解壓複製版本操作、設定和驗收記錄用完整 finished 副本；完成後取消本機登記。"
+    ]
+  },
+  {
+    "lesson": "10",
+    "title": "到鐘先送",
+    "one_line_summary": "用本機假提醒練習檢查到期時間、只接受一次、取消、過期不補送及失敗後重試；雲端與真機通知均為選修。",
+    "beginner_goal": "完成本機練習，能設定兩分鐘等待、比較香港時間與 UTC、在到期前後執行巡查並讀懂 accepted 結果，通過五項測試及親手驗證取消；明白本機假收件不會令手機響。",
+    "steps": [
+      "下載並解壓本課 ZIP，開啟「由呢度開始.txt」；複製 starter 作個人練習，保留 finished 作對照，確認 Python 3 及終端機位置正確。",
+      "將 settings.json 的 delay_seconds 從 45 改為 120，執行 python3 lab.py init；核對香港時間與 UTC 相差八小時，並確認到期時間比建立時間遲兩分鐘。",
+      "到期前執行 python3 lab.py tick，預期 accepted=0；等兩分鐘後、七分鐘前再執行，預期 accepted=1。超過七分鐘會過期不補送，須複製新資料夾重試。",
+      "再執行 tick，預期 accepted=0；執行 python3 lab.py test，確認取消、逾期不補送、一次失敗後重試、重複巡查及到期邊界五項 PASS。",
+      "用另一份全新資料夾，在提醒到期前執行 python3 lab.py cancel demo；到期後 tick 應為 accepted=0。取消後不可改回；已交發送服務的通知不能收回。",
+      "選修：按 finished/cloud/README.md 以獨立 D1 和 Wrangler 做 dry run；本機 cron 要手動觸發，simulated 結果不是真推播。真機選修須先驗證第 9 課即時通知，並遵照 finished/one-phone/README.md 的限制及安全步驟。",
+      "若有部署雲端選修，記錄 D1 Metrics／Workers 用量，將 wrangler.json 的 crons 設為空陣列並重新部署，核對 Cron Triggers 已移除；未部署者可略過。"
+    ],
+    "terms_plain_language": [
+      "UTC（協調世界時）：全球共用的時間表示；課程以 UTC 記錄到期時間，香港時間比 UTC 快八小時。",
+      "排程／cron：按設定時間自動執行巡查；本機練習不會自動執行，須手動打 tick。",
+      "tick：手動模擬巡查一次，檢查有沒有到期提醒。",
+      "accepted：發送服務已接受該筆通知，不等於手機已收到或顯示。",
+      "重試：第一次未成功時按規則再試；本機測試以同一提醒編號重試且次數有限。",
+      "去重：以同一提醒編號辨認已處理項目，避免再次巡查時重複送出。",
+      "逾期／截止時間：超過設定期限後不再補送；本機例子到期後七分鐘才 tick 會得到 0。",
+      "SQLite／D1：分別是本機練習使用的資料庫與 Cloudflare 雲端資料庫；本機、D1 本機模式及遠端 D1 是不同資料位置。",
+      "Wrangler：用來登入及操作 Cloudflare Workers、D1 的命令列工具。",
+      "Metrics／Row Metrics：查看資料庫讀寫行數或 Workers 用量的後台統計。",
+      "schema：資料庫表格及欄位的結構定義。",
+      "simulated：只代表雲端範例模擬處理並記錄結果，不代表真正推播。",
+      "FCM：Firebase Cloud Messaging，即 Firebase 的推播訊息服務。"
+    ],
+    "media_caption_download_paths": [
+      "../practice/10.zip",
+      "../media/10.jpg",
+      "../media/10.mp4?pace=5cb2d569a3",
+      "../media/10.vtt?pace=5cb2d569a3",
+      "https://www.python.org/downloads/",
+      "https://developers.cloudflare.com/workers/configuration/cron-triggers/",
+      "https://developers.cloudflare.com/d1/best-practices/local-development/",
+      "https://developers.cloudflare.com/d1/platform/pricing/",
+      "https://developers.cloudflare.com/workers/platform/pricing/",
+      "https://firebase.google.com/docs/cloud-messaging/error-codes",
+      "https://firebase.google.com/docs/cloud-messaging/js/receive"
+    ],
+    "interactions_and_logic": [
+      "影片原生播放控制搭配繁體字幕；頁面大字字幕按影片時間同步，完整大字講稿可展開閱讀。",
+      "影片增強控制提供 1.0 倍或 0.95 倍播放速度、「重聽呢句」及「由頭睇（暫停）」；播放到特定示範步驟時會顯示相應操作提示。",
+      "操作提示資料列在頁面內的 lesson-action-windows JSON，字幕時間點列在 lesson-caption-cues JSON；腳本在資料有效時才增強影片控制，原生播放及字幕仍可使用。",
+      "本課完成按鈕會切換完成／撤銷狀態，並嘗試將進度存於目前瀏覽器；儲存不可用時會提示瀏覽器未能記住進度。",
+      "本機練習的 tick 是學員手動模擬巡查，不會自行排程或發送真通知；本機範例以同一提醒編號避免重複接受。"
+    ],
+    "must_preserve": [
+      "本課主線是本機假資料及假收件練習；手機不會響，accepted=1 不是手機收到通知。",
+      "本機練習不自動排程；tick 是手動巡查。雲端每分鐘 cron 是選修且有用量，不應說成到期秒級保證。",
+      "時區與期限邏輯必須清楚：UTC 與香港相差八小時；本機 delay_seconds 設 120；到期後七分鐘過期且不補送。",
+      "同一提醒編號用來防止重複派送；成功接受後再巡查應為 accepted=0。",
+      "取消只適用於仍未到期／未接受的提醒；發送服務已接受後取消也不能收回通知。",
+      "本機測試要求五項 PASS；遇到 accepted=0 或 demo already exists，課程先要求檢查狀態、時間、資料夾，不要任意改鐘或重用已建立的資料。",
+      "雲端 D1 與真機發送皆為選修，不做亦可完成本課；雲端 dry run 的 simulated 不是真推播，且本機 D1 與遠端 D1 分開。",
+      "真機選修須先完成第 9 課即時通知驗證；使用同意的測試手機及私密憑證，範例預設停用，不可把教材描述成已部署或已實測。",
+      "完成雲端選修後要移除 cron 並重新部署、核對排程已空及檢查用量；不能只關網頁或終端機。",
+      "價格資訊在側欄標明為 2026-12-09 核對，屬頁面上的日期化說明，不應改寫成永久不變的費用保證。"
+    ]
+  }
+]

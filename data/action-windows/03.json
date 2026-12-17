@@ -1,0 +1,434 @@
+[
+  {
+    "after": 1,
+    "start": 1.65,
+    "end": 11.655,
+    "label": "開 GitHub Desktop"
+  },
+  {
+    "after": 2,
+    "start": 13.265,
+    "end": 78.296667,
+    "label": "File → New repository；Name 填 my-version-lab，勾 Initialize this repository with a README，記低 Local path；Create repository，History 核對 Initial commit",
+    "steps": [
+      {
+        "start": 13.265,
+        "end": 21.265,
+        "label": "揀 File → New repository"
+      },
+      {
+        "start": 21.265,
+        "end": 33.265,
+        "label": "Name 填 my-version-lab"
+      },
+      {
+        "start": 33.265,
+        "end": 41.265,
+        "label": "勾 Initialize this repository with a README"
+      },
+      {
+        "start": 41.265,
+        "end": 53.265,
+        "label": "記低 Local path"
+      },
+      {
+        "start": 53.265,
+        "end": 68.265,
+        "label": "撳 Create repository"
+      },
+      {
+        "start": 68.265,
+        "end": 78.296667,
+        "label": "喺 History 核對 Initial commit"
+      }
+    ]
+  },
+  {
+    "after": 3,
+    "start": 80.281667,
+    "end": 98.318333,
+    "label": "Repository → Show in Explorer／Finder"
+  },
+  {
+    "after": 4,
+    "start": 100.128333,
+    "end": 128.166667,
+    "label": "搵 starter/note.txt，複製入練習庫",
+    "steps": [
+      {
+        "start": 100.128333,
+        "end": 113.128333,
+        "label": "搵 starter/note.txt"
+      },
+      {
+        "start": 113.128333,
+        "end": 128.166667,
+        "label": "複製 note.txt 入練習庫"
+      }
+    ]
+  },
+  {
+    "after": 5,
+    "start": 129.456667,
+    "end": 171.465,
+    "label": "返 Changes 核對並勾 note.txt；Summary 填「加入練習筆記」，Commit to main；History 核對訊息",
+    "steps": [
+      {
+        "start": 129.456667,
+        "end": 136.456667,
+        "label": "返 Changes"
+      },
+      {
+        "start": 136.456667,
+        "end": 145.456667,
+        "label": "核對並勾 note.txt"
+      },
+      {
+        "start": 145.456667,
+        "end": 155.456667,
+        "label": "Summary 填「加入練習筆記」"
+      },
+      {
+        "start": 155.456667,
+        "end": 163.456667,
+        "label": "撳 Commit to main"
+      },
+      {
+        "start": 163.456667,
+        "end": 171.465,
+        "label": "喺 History 核對訊息"
+      }
+    ]
+  },
+  {
+    "after": 7,
+    "start": 177.535,
+    "end": 205.54,
+    "label": "編輯器開庫內 note.txt，「版本：v1」改「版本：v2」",
+    "steps": [
+      {
+        "start": 177.535,
+        "end": 190.535,
+        "label": "用編輯器開庫內 note.txt"
+      },
+      {
+        "start": 190.535,
+        "end": 205.54,
+        "label": "「版本：v1」改成「版本：v2」"
+      }
+    ]
+  },
+  {
+    "after": 8,
+    "start": 207.385,
+    "end": 212.42,
+    "label": "撳編輯器 Save"
+  },
+  {
+    "after": 12,
+    "start": 220.645,
+    "end": 230.671667,
+    "label": "返 GitHub Desktop，撳 Changes"
+  },
+  {
+    "after": 14,
+    "start": 233.406667,
+    "end": 251.441667,
+    "label": "核對刪 v1、加 v2；History 仲係上一筆",
+    "steps": [
+      {
+        "start": 233.406667,
+        "end": 243.406667,
+        "label": "核對刪 v1、加 v2"
+      },
+      {
+        "start": 243.406667,
+        "end": 251.441667,
+        "label": "開 History，確認仲係上一筆"
+      }
+    ]
+  },
+  {
+    "after": 15,
+    "start": 254.116667,
+    "end": 276.148333,
+    "label": "返 Changes；Summary 填「更新筆記到 v2」，只勾 note.txt",
+    "steps": [
+      {
+        "start": 254.116667,
+        "end": 259.116667,
+        "label": "返 Changes"
+      },
+      {
+        "start": 259.116667,
+        "end": 269.116667,
+        "label": "Summary 填「更新筆記到 v2」"
+      },
+      {
+        "start": 269.116667,
+        "end": 276.148333,
+        "label": "確認只勾 note.txt"
+      }
+    ]
+  },
+  {
+    "after": 16,
+    "start": 277.443333,
+    "end": 287.476667,
+    "label": "Commit to main；確認 Changes 清空",
+    "steps": [
+      {
+        "start": 277.443333,
+        "end": 282.443333,
+        "label": "撳 Commit to main"
+      },
+      {
+        "start": 282.443333,
+        "end": 287.476667,
+        "label": "確認 Changes 清空"
+      }
+    ]
+  },
+  {
+    "after": 17,
+    "start": 288.971667,
+    "end": 298.993333,
+    "label": "撳 History，搵「更新筆記到 v2」"
+  },
+  {
+    "after": 18,
+    "start": 300.623333,
+    "end": 310.655,
+    "label": "撳嗰筆提交，核對 v1 改成 v2"
+  },
+  {
+    "after": 22,
+    "start": 316.405,
+    "end": 376.425,
+    "label": "遠端選做：登入自己帳戶，等授權完成；未設定可只做本機",
+    "steps": [
+      {
+        "start": 316.405,
+        "end": 346.405,
+        "label": "遠端選做：登入自己帳戶；未設定可只做本機"
+      },
+      {
+        "start": 346.405,
+        "end": 376.425,
+        "label": "遠端選做：等授權完成"
+      }
+    ]
+  },
+  {
+    "after": 23,
+    "start": 378.42,
+    "end": 403.436667,
+    "label": "逐份已提交檔案查密碼、私鑰及私人資料"
+  },
+  {
+    "after": 24,
+    "start": 405.246667,
+    "end": 485.278333,
+    "label": "遠端選做：Publish repository，核對 Account、名稱，保留 Public（想做第 4 課唔好勾 private）；Publish Repository，等發佈完成；Repository → View on GitHub 核對 v2 同提交訊息",
+    "steps": [
+      {
+        "start": 405.246667,
+        "end": 415.246667,
+        "label": "遠端選做：撳 Publish repository"
+      },
+      {
+        "start": 415.246667,
+        "end": 430.246667,
+        "label": "遠端選做：核對 Account 同名稱"
+      },
+      {
+        "start": 430.246667,
+        "end": 440.246667,
+        "label": "遠端選做：保留 Public（想做第 4 課唔好勾 private）"
+      },
+      {
+        "start": 440.246667,
+        "end": 450.246667,
+        "label": "遠端選做：撳 Publish Repository"
+      },
+      {
+        "start": 450.246667,
+        "end": 470.246667,
+        "label": "遠端選做：等發佈完成"
+      },
+      {
+        "start": 470.246667,
+        "end": 485.278333,
+        "label": "遠端選做：Repository → View on GitHub 核對 v2 同提交訊息"
+      }
+    ]
+  },
+  {
+    "after": 25,
+    "start": 486.638333,
+    "end": 511.65,
+    "label": "返編輯器，庫內 note.txt 嘅 v2 改 v3",
+    "steps": [
+      {
+        "start": 486.638333,
+        "end": 496.638333,
+        "label": "返編輯器，開庫內 note.txt"
+      },
+      {
+        "start": 496.638333,
+        "end": 511.65,
+        "label": "將 v2 改成 v3"
+      }
+    ]
+  },
+  {
+    "after": 26,
+    "start": 513.135,
+    "end": 518.151667,
+    "label": "撳編輯器 Save"
+  },
+  {
+    "after": 27,
+    "start": 519.376667,
+    "end": 557.376667,
+    "label": "返 Changes，只勾 note.txt；Summary 填「更新筆記到 v3」，Commit to main；History 核對新訊息",
+    "steps": [
+      {
+        "start": 519.376667,
+        "end": 525.376667,
+        "label": "返 Changes"
+      },
+      {
+        "start": 525.376667,
+        "end": 532.376667,
+        "label": "確認只勾 note.txt"
+      },
+      {
+        "start": 532.376667,
+        "end": 542.376667,
+        "label": "Summary 填「更新筆記到 v3」"
+      },
+      {
+        "start": 542.376667,
+        "end": 549.376667,
+        "label": "撳 Commit to main"
+      },
+      {
+        "start": 549.376667,
+        "end": 557.376667,
+        "label": "喺 History 核對新訊息"
+      }
+    ]
+  },
+  {
+    "after": 28,
+    "start": 558.486667,
+    "end": 578.491667,
+    "label": "遠端選做：Push origin，等推送完成；有錯先讀訊息",
+    "steps": [
+      {
+        "start": 558.486667,
+        "end": 564.486667,
+        "label": "遠端選做：撳 Push origin"
+      },
+      {
+        "start": 564.486667,
+        "end": 578.491667,
+        "label": "遠端選做：等推送完成；有錯先讀訊息"
+      }
+    ]
+  },
+  {
+    "after": 33,
+    "start": 589.371667,
+    "end": 607.375,
+    "label": "遠端選做：Repository → View on GitHub"
+  },
+  {
+    "after": 34,
+    "start": 608.305,
+    "end": 616.336667,
+    "label": "遠端選做：重新整理，等頁面載入"
+  },
+  {
+    "after": 35,
+    "start": 619.031667,
+    "end": 637.04,
+    "label": "遠端選做：開 note.txt 核對 v3 同「更新筆記到 v3」",
+    "steps": [
+      {
+        "start": 619.031667,
+        "end": 627.031667,
+        "label": "遠端選做：開 note.txt"
+      },
+      {
+        "start": 627.031667,
+        "end": 637.04,
+        "label": "遠端選做：核對 v3 同「更新筆記到 v3」"
+      }
+    ]
+  },
+  {
+    "after": 37,
+    "start": 641.825,
+    "end": 665.836667,
+    "label": "冇變先查：Show in Explorer／Finder，核對改緊庫內 note.txt"
+  },
+  {
+    "after": 38,
+    "start": 667.401667,
+    "end": 693.423333,
+    "label": "冇變先查：帳戶同專案、History 提交及推送狀態",
+    "steps": [
+      {
+        "start": 667.401667,
+        "end": 677.401667,
+        "label": "冇變先查：核對帳戶同專案"
+      },
+      {
+        "start": 677.401667,
+        "end": 685.401667,
+        "label": "冇變先查：核對 History 提交"
+      },
+      {
+        "start": 685.401667,
+        "end": 693.423333,
+        "label": "冇變先查：核對推送狀態"
+      }
+    ]
+  },
+  {
+    "after": 39,
+    "start": 695.163333,
+    "end": 745.175,
+    "label": "改錯先做：編輯器改返並 Save；Changes 填修正訊息，再 Commit",
+    "steps": [
+      {
+        "start": 695.163333,
+        "end": 715.163333,
+        "label": "改錯先做：喺編輯器改返內容"
+      },
+      {
+        "start": 715.163333,
+        "end": 720.163333,
+        "label": "改錯先做：撳 Save"
+      },
+      {
+        "start": 720.163333,
+        "end": 735.163333,
+        "label": "改錯先做：返 Changes 填修正訊息"
+      },
+      {
+        "start": 735.163333,
+        "end": 745.175,
+        "label": "改錯先做：再撳 Commit"
+      }
+    ]
+  },
+  {
+    "after": 40,
+    "start": 747.93,
+    "end": 762.958333,
+    "label": "未登入：喺驗收記錄寫「只完成本機」"
+  }
+]

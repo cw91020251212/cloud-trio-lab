@@ -1,0 +1,315 @@
+{
+  "base_url": "https://cloud-trio-lab-preview.butter-day.workers.dev",
+  "checked_at": "2026-12-17T15:47:35.117261+08:00",
+  "description": "Direct HTTP checks only; not browser playback or complete large ZIP download.",
+  "results": [
+    {
+      "kind": "page",
+      "path": "/",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/resources.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/share.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/01.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/02.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/03.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/04.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/05.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/06.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/07.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/08.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/09.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/10.html",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/01.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/02.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/03.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/04.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/05.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/06.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/07.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/08.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/09.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/10.mp4",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/01.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/02.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/03.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/04.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/05.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/06.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/07.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/08.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/09.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "caption",
+      "path": "/media/10.vtt",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/01.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/02.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/03.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/04.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/05.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/06.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/07.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/08.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/09.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/10.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    },
+    {
+      "kind": "course_zip_head",
+      "path": "/downloads/cloud-trio-course.zip",
+      "status": 403,
+      "expected": false,
+      "error": "HTTP error"
+    }
+  ]
+}

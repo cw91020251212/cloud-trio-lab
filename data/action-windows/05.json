@@ -1,0 +1,446 @@
+[
+  {
+    "after": 1,
+    "start": 2.615,
+    "end": 162.625,
+    "label": "File→New repository；名稱lesson05-practice，勾README，建立；Repository→Show in Explorer/Finder，複製starter嘅index.html同assets入根目錄；Changes填「好版標題」再Commit to main；開index.html核對「煲湯份量計算機」同圖",
+    "steps": [
+      {
+        "start": 2.615,
+        "end": 10.615,
+        "label": "揀File→New repository"
+      },
+      {
+        "start": 10.615,
+        "end": 22.615,
+        "label": "名稱填lesson05-practice"
+      },
+      {
+        "start": 22.615,
+        "end": 27.615,
+        "label": "勾README"
+      },
+      {
+        "start": 27.615,
+        "end": 42.615,
+        "label": "撳建立"
+      },
+      {
+        "start": 42.615,
+        "end": 57.615,
+        "label": "揀Repository→Show in Explorer/Finder"
+      },
+      {
+        "start": 57.615,
+        "end": 102.615,
+        "label": "複製starter嘅index.html同assets入根目錄"
+      },
+      {
+        "start": 102.615,
+        "end": 109.615,
+        "label": "返Changes"
+      },
+      {
+        "start": 109.615,
+        "end": 122.615,
+        "label": "填「好版標題」"
+      },
+      {
+        "start": 122.615,
+        "end": 137.615,
+        "label": "撳Commit to main"
+      },
+      {
+        "start": 137.615,
+        "end": 162.625,
+        "label": "開index.html核對「煲湯份量計算機」同圖"
+      }
+    ]
+  },
+  {
+    "after": 2,
+    "start": 163.995,
+    "end": 194.006667,
+    "label": "開index.html，將h1改成「錯版：唔好用」",
+    "steps": [
+      {
+        "start": 163.995,
+        "end": 178.995,
+        "label": "開index.html，搵h1"
+      },
+      {
+        "start": 178.995,
+        "end": 194.006667,
+        "label": "將h1改成「錯版：唔好用」"
+      }
+    ]
+  },
+  {
+    "after": 3,
+    "start": 194.981667,
+    "end": 230.003333,
+    "label": "Save；返Changes填「故意改壞標題」再Commit to main",
+    "steps": [
+      {
+        "start": 194.981667,
+        "end": 199.981667,
+        "label": "撳Save"
+      },
+      {
+        "start": 199.981667,
+        "end": 206.981667,
+        "label": "返Changes"
+      },
+      {
+        "start": 206.981667,
+        "end": 219.981667,
+        "label": "填「故意改壞標題」"
+      },
+      {
+        "start": 219.981667,
+        "end": 230.003333,
+        "label": "撳Commit to main"
+      }
+    ]
+  },
+  {
+    "after": 5,
+    "start": 232.073333,
+    "end": 240.08,
+    "label": "已上線先撳Push origin"
+  },
+  {
+    "after": 6,
+    "start": 241.035,
+    "end": 271.056667,
+    "label": "已上線：去Actions，等部署完成",
+    "steps": [
+      {
+        "start": 241.035,
+        "end": 249.035,
+        "label": "已上線：去Actions"
+      },
+      {
+        "start": 249.035,
+        "end": 271.056667,
+        "label": "已上線：等部署完成"
+      }
+    ]
+  },
+  {
+    "after": 7,
+    "start": 273.056667,
+    "end": 308.073333,
+    "label": "已上線：Settings→Pages→Visit site，核對錯標題；未上線就開本機檔",
+    "steps": [
+      {
+        "start": 273.056667,
+        "end": 296.056667,
+        "label": "已上線：Settings→Pages→Visit site；未上線就開本機檔"
+      },
+      {
+        "start": 296.056667,
+        "end": 308.073333,
+        "label": "核對顯示錯標題"
+      }
+    ]
+  },
+  {
+    "after": 9,
+    "start": 310.708333,
+    "end": 325.721667,
+    "label": "返Desktop，核對Changes冇改動，再開History",
+    "steps": [
+      {
+        "start": 310.708333,
+        "end": 315.708333,
+        "label": "返Desktop"
+      },
+      {
+        "start": 315.708333,
+        "end": 320.708333,
+        "label": "核對Changes冇改動"
+      },
+      {
+        "start": 320.708333,
+        "end": 325.721667,
+        "label": "開History"
+      }
+    ]
+  },
+  {
+    "after": 10,
+    "start": 327.741667,
+    "end": 337.76,
+    "label": "右擊「故意改壞標題」嗰筆提交"
+  },
+  {
+    "after": 11,
+    "start": 338.525,
+    "end": 348.525,
+    "label": "揀Revert Changes in Commit"
+  },
+  {
+    "after": 12,
+    "start": 350.105,
+    "end": 357.12,
+    "label": "確認History多咗還原提交"
+  },
+  {
+    "after": 13,
+    "start": 359.93,
+    "end": 374.96,
+    "label": "核對錯版提交仍在；已上線再Push origin",
+    "steps": [
+      {
+        "start": 359.93,
+        "end": 367.93,
+        "label": "核對錯版提交仍在"
+      },
+      {
+        "start": 367.93,
+        "end": 374.96,
+        "label": "已上線先撳Push origin"
+      }
+    ]
+  },
+  {
+    "after": 14,
+    "start": 376.095,
+    "end": 406.121667,
+    "label": "已上線：去Actions，等新部署完成",
+    "steps": [
+      {
+        "start": 376.095,
+        "end": 384.095,
+        "label": "已上線：去Actions"
+      },
+      {
+        "start": 384.095,
+        "end": 406.121667,
+        "label": "已上線：等新部署完成"
+      }
+    ]
+  },
+  {
+    "after": 15,
+    "start": 407.386667,
+    "end": 419.416667,
+    "label": "返瀏覽器開同一網址；本機就重開檔"
+  },
+  {
+    "after": 16,
+    "start": 420.686667,
+    "end": 427.723333,
+    "label": "核對標題變返「煲湯份量計算機」"
+  },
+  {
+    "after": 18,
+    "start": 429.793333,
+    "end": 539.798333,
+    "label": "圖片練習：src改成assets/soup.svg，Save；Changes提交「故意改錯圖片大小寫」；已上線先Push origin，去Actions等部署完成；本機未必會破圖",
+    "steps": [
+      {
+        "start": 429.793333,
+        "end": 454.793333,
+        "label": "圖片練習：將src改成assets/soup.svg"
+      },
+      {
+        "start": 454.793333,
+        "end": 459.793333,
+        "label": "撳Save"
+      },
+      {
+        "start": 459.793333,
+        "end": 479.793333,
+        "label": "返Changes填「故意改錯圖片大小寫」"
+      },
+      {
+        "start": 479.793333,
+        "end": 489.793333,
+        "label": "撳Commit to main"
+      },
+      {
+        "start": 489.793333,
+        "end": 499.793333,
+        "label": "已上線先撳Push origin"
+      },
+      {
+        "start": 499.793333,
+        "end": 539.798333,
+        "label": "已上線：去Actions等部署完成；本機未必會破圖"
+      }
+    ]
+  },
+  {
+    "after": 19,
+    "start": 541.363333,
+    "end": 581.376667,
+    "label": "開圖片網址；用Network查實際回應，公開錯路徑應404，本機未必",
+    "steps": [
+      {
+        "start": 541.363333,
+        "end": 553.363333,
+        "label": "開圖片網址"
+      },
+      {
+        "start": 553.363333,
+        "end": 571.363333,
+        "label": "開Network查實際回應"
+      },
+      {
+        "start": 571.363333,
+        "end": 581.376667,
+        "label": "核對公開錯路徑應404；本機未必"
+      }
+    ]
+  },
+  {
+    "after": 22,
+    "start": 585.936667,
+    "end": 610.941667,
+    "label": "對返assets資料夾同Soup.svg，逐字核對大小寫",
+    "steps": [
+      {
+        "start": 585.936667,
+        "end": 597.936667,
+        "label": "開assets資料夾，搵Soup.svg"
+      },
+      {
+        "start": 597.936667,
+        "end": 610.941667,
+        "label": "逐字核對檔名大小寫"
+      }
+    ]
+  },
+  {
+    "after": 24,
+    "start": 615.196667,
+    "end": 645.221667,
+    "label": "返index.html，將src改返assets/Soup.svg",
+    "steps": [
+      {
+        "start": 615.196667,
+        "end": 627.196667,
+        "label": "返index.html，搵src"
+      },
+      {
+        "start": 627.196667,
+        "end": 645.221667,
+        "label": "將src改返assets/Soup.svg"
+      }
+    ]
+  },
+  {
+    "after": 25,
+    "start": 646.271667,
+    "end": 681.288333,
+    "label": "Save；Changes填「修正圖片大小寫」再Commit to main",
+    "steps": [
+      {
+        "start": 646.271667,
+        "end": 651.271667,
+        "label": "撳Save"
+      },
+      {
+        "start": 651.271667,
+        "end": 658.271667,
+        "label": "返Changes"
+      },
+      {
+        "start": 658.271667,
+        "end": 671.271667,
+        "label": "填「修正圖片大小寫」"
+      },
+      {
+        "start": 671.271667,
+        "end": 681.288333,
+        "label": "撳Commit to main"
+      }
+    ]
+  },
+  {
+    "after": 26,
+    "start": 683.978333,
+    "end": 692.0,
+    "label": "已上線先撳Push origin"
+  },
+  {
+    "after": 27,
+    "start": 692.995,
+    "end": 723.026667,
+    "label": "已上線：去Actions，等部署完成",
+    "steps": [
+      {
+        "start": 692.995,
+        "end": 700.995,
+        "label": "已上線：去Actions"
+      },
+      {
+        "start": 700.995,
+        "end": 723.026667,
+        "label": "已上線：等部署完成"
+      }
+    ]
+  },
+  {
+    "after": 28,
+    "start": 725.441667,
+    "end": 770.48,
+    "label": "已上線：另一部機開同一網站網址；localhost唔係公開驗收"
+  },
+  {
+    "after": 29,
+    "start": 772.075,
+    "end": 782.111667,
+    "label": "確認「煲湯份量計算機」同湯碗圖都啱"
+  },
+  {
+    "after": 30,
+    "start": 784.281667,
+    "end": 802.281667,
+    "label": "返Desktop開History，核對錯版同還原仍在",
+    "steps": [
+      {
+        "start": 784.281667,
+        "end": 792.281667,
+        "label": "返Desktop開History"
+      },
+      {
+        "start": 792.281667,
+        "end": 802.281667,
+        "label": "核對錯版同還原提交仍在"
+      }
+    ]
+  },
+  {
+    "after": 31,
+    "start": 804.186667,
+    "end": 834.191667,
+    "label": "仲見舊版先去Actions查部署狀態"
+  },
+  {
+    "after": 33,
+    "start": 836.306667,
+    "end": 866.321667,
+    "label": "真係有還原衝突先停低求助"
+  },
+  {
+    "after": 35,
+    "start": 873.091667,
+    "end": 933.111667,
+    "label": "真有密鑰外洩：去發出密鑰嘅服務撤銷，等停用完成",
+    "steps": [
+      {
+        "start": 873.091667,
+        "end": 908.091667,
+        "label": "真有密鑰外洩先做：去發出密鑰嘅服務撤銷"
+      },
+      {
+        "start": 908.091667,
+        "end": 933.111667,
+        "label": "真有密鑰外洩先做：等停用完成"
+      }
+    ]
+  }
+]

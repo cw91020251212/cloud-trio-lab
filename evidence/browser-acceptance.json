@@ -1,0 +1,4384 @@
+{
+  "layout": [
+    {
+      "path": "/",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "由第一個掣開始｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/studio-pot.webp",
+          "loaded": true,
+          "naturalWidth": 648,
+          "naturalHeight": 517,
+          "width": 217.5,
+          "height": 173.515625,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/resources.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "工具手冊：寄存、推送同收費｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/share.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "分享教材：煲仔 Icon 同 WhatsApp 分享圖｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/whatsapp-course.jpg",
+          "loaded": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 675,
+          "width": 260,
+          "height": 146.25,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 240,
+          "height": 240,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 01 課：整第一個識計數嘅掣｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/02.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 02 課：五秒計時，點樣取消？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/03.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 03 課：儲存咗，點解 GitHub 冇變？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/04.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 04 課：畀朋友開到你個網頁｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/05.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 05 課：推錯版，救返張圖｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/06.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 06 課：記低資料，自己備份｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/07.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 07 課：個掣點搵後台？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/08.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 08 課：手機電腦讀同一份資料｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/09.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 09 課：關頁都收到通知？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/10.html",
+      "width": 320,
+      "status": 200,
+      "viewport": 320,
+      "documentWidth": 320,
+      "bodyWidth": 320,
+      "bodyFont": "19px",
+      "title": "第 10 課：到鐘先送｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "由第一個掣開始｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/studio-pot.webp",
+          "loaded": true,
+          "naturalWidth": 648,
+          "naturalHeight": 517,
+          "width": 258.75,
+          "height": 206.4375,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/resources.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "工具手冊：寄存、推送同收費｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/share.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "分享教材：煲仔 Icon 同 WhatsApp 分享圖｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/whatsapp-course.jpg",
+          "loaded": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 675,
+          "width": 315,
+          "height": 177.1875,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 240,
+          "height": 240,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 01 課：整第一個識計數嘅掣｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/02.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 02 課：五秒計時，點樣取消？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/03.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 03 課：儲存咗，點解 GitHub 冇變？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/04.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 04 課：畀朋友開到你個網頁｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/05.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 05 課：推錯版，救返張圖｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/06.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 06 課：記低資料，自己備份｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/07.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 07 課：個掣點搵後台？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/08.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 08 課：手機電腦讀同一份資料｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/09.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 09 課：關頁都收到通知？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/10.html",
+      "width": 375,
+      "status": 200,
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "bodyFont": "19px",
+      "title": "第 10 課：到鐘先送｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "由第一個掣開始｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/studio-pot.webp",
+          "loaded": true,
+          "naturalWidth": 648,
+          "naturalHeight": 517,
+          "width": 300,
+          "height": 239.34375,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/resources.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "工具手冊：寄存、推送同收費｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/share.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "分享教材：煲仔 Icon 同 WhatsApp 分享圖｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/whatsapp-course.jpg",
+          "loaded": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 675,
+          "width": 688,
+          "height": 290,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 240,
+          "height": 240,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 01 課：整第一個識計數嘅掣｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/02.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 02 課：五秒計時，點樣取消？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/03.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 03 課：儲存咗，點解 GitHub 冇變？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/04.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 04 課：畀朋友開到你個網頁｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/05.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 05 課：推錯版，救返張圖｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/06.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 06 課：記低資料，自己備份｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/07.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 07 課：個掣點搵後台？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/08.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 08 課：手機電腦讀同一份資料｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/09.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 09 課：關頁都收到通知？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/10.html",
+      "width": 768,
+      "status": 200,
+      "viewport": 768,
+      "documentWidth": 768,
+      "bodyWidth": 768,
+      "bodyFont": "19px",
+      "title": "第 10 課：到鐘先送｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 36,
+          "height": 36,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "由第一個掣開始｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/studio-pot.webp",
+          "loaded": true,
+          "naturalWidth": 648,
+          "naturalHeight": 517,
+          "width": 400.25,
+          "height": 319.328125,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/resources.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "工具手冊：寄存、推送同收費｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/share.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "分享教材：煲仔 Icon 同 WhatsApp 分享圖｜雲端搭檔 Cloud Trio Lab",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/whatsapp-course.jpg",
+          "loaded": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 675,
+          "width": 540.5,
+          "height": 290,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 240,
+          "height": 240,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 01 課：整第一個識計數嘅掣｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/02.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 02 課：五秒計時，點樣取消？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/03.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 03 課：儲存咗，點解 GitHub 冇變？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/04.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 04 課：畀朋友開到你個網頁｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/05.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 05 課：推錯版，救返張圖｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/06.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 06 課：記低資料，自己備份｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/07.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 07 課：個掣點搵後台？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/08.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 08 課：手機電腦讀同一份資料｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/09.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 09 課：關頁都收到通知？｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "path": "/lessons/10.html",
+      "width": 1440,
+      "status": 200,
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "bodyWidth": 1440,
+      "bodyFont": "19px",
+      "title": "第 10 課：到鐘先送｜雲端搭檔",
+      "overflowing": [],
+      "images": [
+        {
+          "src": "/assets/cloud-trio-icon.png",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/assets/favicon.png",
+          "loaded": true,
+          "naturalWidth": 48,
+          "naturalHeight": 48,
+          "width": 42,
+          "height": 42,
+          "objectFit": "contain"
+        }
+      ],
+      "pageErrors": []
+    }
+  ],
+  "interactions": {
+    "homeTeacherModeWorks": true,
+    "readerLargeMode": {
+      "size": "large",
+      "bodyFont": "22px"
+    },
+    "soupCalculatorResultForThree": "3 人 × 250 毫升 ＝ 750 毫升",
+    "completionPersistsAfterReload": true,
+    "lessonTeacherModeWorks": true,
+    "stepNavigationMarksActive": "step",
+    "initialStepStatus": "而家自我核對：確認學到的結果",
+    "timerCancelSuppressesOldNoticeAfterFiveSeconds": true,
+    "timerCompletesAfterFiveSeconds": true,
+    "shareRejectsLocalHttp": true,
+    "shareRejectsTemporaryPreview": true,
+    "shareOpensWhatsAppDraftForPublicHttps": true
+  },
+  "media": {
+    "lesson01Metadata": {
+      "duration": 354,
+      "controls": true,
+      "trackSource": "http://127.0.0.1:18765/media/01.vtt?pace=5cb2d569a3",
+      "trackReady": true,
+      "trackCues": 42,
+      "requestFullscreen": true
+    },
+    "playPauseAdvancesVideo": true,
+    "chapterSeekReturnsToVideo": true,
+    "speedControlSets095": true,
+    "videoFullscreenApiWorks": true,
+    "failedVideoShowsFriendlyNotice": true,
+    "failedVideoCanStillReadTranscript": true
+  },
+  "images": [
+    {
+      "path": "/",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 320,
+      "src": "/assets/studio-pot.webp",
+      "loaded": true,
+      "naturalWidth": 648,
+      "naturalHeight": 517,
+      "width": 217.5,
+      "height": 173.515625,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 320,
+      "src": "/assets/whatsapp-course.jpg",
+      "loaded": true,
+      "naturalWidth": 1200,
+      "naturalHeight": 675,
+      "width": 260,
+      "height": 146.25,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 240,
+      "height": 240,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 320,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 320,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 375,
+      "src": "/assets/studio-pot.webp",
+      "loaded": true,
+      "naturalWidth": 648,
+      "naturalHeight": 517,
+      "width": 258.75,
+      "height": 206.4375,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 375,
+      "src": "/assets/whatsapp-course.jpg",
+      "loaded": true,
+      "naturalWidth": 1200,
+      "naturalHeight": 675,
+      "width": 315,
+      "height": 177.1875,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 240,
+      "height": 240,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 375,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 375,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 768,
+      "src": "/assets/studio-pot.webp",
+      "loaded": true,
+      "naturalWidth": 648,
+      "naturalHeight": 517,
+      "width": 300,
+      "height": 239.34375,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 768,
+      "src": "/assets/whatsapp-course.jpg",
+      "loaded": true,
+      "naturalWidth": 1200,
+      "naturalHeight": 675,
+      "width": 688,
+      "height": 290,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 240,
+      "height": 240,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 768,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 768,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 36,
+      "height": 36,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 1440,
+      "src": "/assets/studio-pot.webp",
+      "loaded": true,
+      "naturalWidth": 648,
+      "naturalHeight": 517,
+      "width": 400.25,
+      "height": 319.328125,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/resources.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 1440,
+      "src": "/assets/whatsapp-course.jpg",
+      "loaded": true,
+      "naturalWidth": 1200,
+      "naturalHeight": 675,
+      "width": 540.5,
+      "height": 290,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 240,
+      "height": 240,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/share.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/02.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/03.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/04.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/05.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/06.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/07.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/08.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/09.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 1440,
+      "src": "/assets/cloud-trio-icon.png",
+      "loaded": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1024,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    },
+    {
+      "path": "/lessons/10.html",
+      "viewport": 1440,
+      "src": "/assets/favicon.png",
+      "loaded": true,
+      "naturalWidth": 48,
+      "naturalHeight": 48,
+      "width": 42,
+      "height": 42,
+      "objectFit": "contain",
+      "preservesRatio": true
+    }
+  ],
+  "responsive": [
+    {
+      "path": "/",
+      "width": 320,
+      "columns": 1,
+      "mobileFirstStack": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 320,
+      "columns": 1,
+      "mobileFirstStack": true
+    },
+    {
+      "path": "/",
+      "width": 375,
+      "columns": 1,
+      "mobileFirstStack": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 375,
+      "columns": 1,
+      "mobileFirstStack": true
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "columns": 1,
+      "mobileFirstStack": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 768,
+      "columns": 1,
+      "mobileFirstStack": true
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "columns": 2,
+      "desktopGrid": true
+    },
+    {
+      "path": "/lessons/01.html",
+      "width": 1440,
+      "columns": 2,
+      "desktopGrid": true
+    }
+  ],
+  "errors": [],
+  "scenarios": {
+    "firstOpenStartsFirstLesson": true,
+    "smallPhoneStacksVideoAndPracticeWithoutOverlap": {
+      "width": 320,
+      "ordered": true,
+      "videoFits": true,
+      "stepsFit": true
+    },
+    "smallPhoneCanJumpToPracticeStep": true,
+    "narrowChapterButtonsFit": [
+      {
+        "path": "/lessons/06.html",
+        "width": 320,
+        "fits": true,
+        "buttons": [
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          }
+        ]
+      },
+      {
+        "path": "/lessons/09.html",
+        "width": 320,
+        "fits": true,
+        "buttons": [
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          },
+          {
+            "left": 42,
+            "right": 278,
+            "viewport": 320
+          }
+        ]
+      },
+      {
+        "path": "/lessons/06.html",
+        "width": 375,
+        "fits": true,
+        "buttons": [
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          }
+        ]
+      },
+      {
+        "path": "/lessons/09.html",
+        "width": 375,
+        "fits": true,
+        "buttons": [
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          },
+          {
+            "left": 42,
+            "right": 333,
+            "viewport": 375
+          }
+        ]
+      }
+    ]
+  }
+}

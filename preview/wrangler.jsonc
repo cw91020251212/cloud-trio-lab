@@ -1,0 +1,23 @@
+{
+  "name": "cloud-trio-lab-preview",
+  "main": "./worker.mjs",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": [
+      "/media/01.mp4",
+      "/media/02.mp4",
+      "/media/03.mp4",
+      "/media/04.mp4",
+      "/media/05.mp4",
+      "/media/06.mp4",
+      "/media/07.mp4",
+      "/media/08.mp4",
+      "/media/09.mp4",
+      "/media/10.mp4",
+      "/downloads/cloud-trio-course.zip"
+    ]
+  }
+}

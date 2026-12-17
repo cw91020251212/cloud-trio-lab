@@ -1,35 +1,205 @@
-<!DOCTYPE html>
-<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第07課：個掣點搵後台？｜雲端搭檔 Cloud Trio Lab</title><meta name="description" content="喺網頁撳一下，請後台程式答你而家嘅狀態。再故意問錯地址，對比成功同搵唔到時嘅回覆。"><meta name="theme-color" content="#fffdf6"><meta property="og:locale" content="zh_HK"><meta property="og:site_name" content="雲端搭檔 Cloud Trio Lab"><meta property="og:type" content="website"><meta property="og:title" content="第07課：個掣點搵後台？｜雲端搭檔"><meta property="og:description" content="喺網頁撳一下，請後台程式答你而家嘅狀態。再故意問錯地址，對比成功同搵唔到時嘅回覆。"><link rel="manifest" href="../manifest.webmanifest?brand=8cb86164195b"><link rel="canonical" href="https://cw91020251212.github.io/cloud-trio-lab/lessons/07.html"><meta property="og:url" content="https://cw91020251212.github.io/cloud-trio-lab/lessons/07.html"><meta property="og:image" content="https://cw91020251212.github.io/cloud-trio-lab/assets/whatsapp-course.jpg?brand=99b97b7afd17"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="雲端搭檔 / CLOUD TRIO LAB 品牌分享圖"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="第07課：個掣點搵後台？｜雲端搭檔"><meta name="twitter:description" content="喺網頁撳一下，請後台程式答你而家嘅狀態。再故意問錯地址，對比成功同搵唔到時嘅回覆。"><meta name="twitter:image" content="https://cw91020251212.github.io/cloud-trio-lab/assets/whatsapp-course.jpg?brand=99b97b7afd17"><link rel="icon" href="../assets/favicon.png?brand=8cb86164195b"><link rel="apple-touch-icon" href="../assets/icon-192.png?brand=8cb86164195b"><link rel="stylesheet" href="../assets/site.css?v=20261216"><link rel="stylesheet" href="../assets/reader-v2.css?scale=3"><link rel="stylesheet" href="../assets/course-reading-v2.css?scale=3"><script src="../assets/reader-v2.js?scale=3"></script><script defer src="../assets/site.js?v=20261216"></script><link rel="stylesheet" href="../assets/studio.css?brand=8cb86164195b"><script type="application/json" id="lesson-action-windows">[{"after":4,"start":14.72,"end":49.756667,"label":"\u89e3\u58d3\u7df4\u7fd2 ZIP\uff0c\u5168\u90e8\u6a94\u6848\u653e\u5165\u8cc7\u6599\u593e"},{"after":5,"start":51.291667,"end":65.308333,"label":"\u55ba\u81ea\u5df1\u5605 starter \u8cc7\u6599\u593e\u958b\u7d42\u7aef"},{"after":7,"start":70.323333,"end":112.483333,"label":"\u57f7\u884cnpm install\uff0c\u7b49\u5b89\u88dd\u5b8c\u6210","caption":"\u8ddf\u4f4f\u756b\u9762\u5169\u884c\u6307\u4ee4\uff0c\u5148\u5b89\u88dd\uff0c"},{"after":7,"start":113.073333,"end":131.083333,"label":"\u57f7\u884cnpm run dev\uff0c\u7b49\u672c\u6a5f\u7db2\u5740","caption":"\u8ddf\u4f4f\u756b\u9762\u5169\u884c\u6307\u4ee4\uff0c\u5148\u5b89\u88dd\uff0c\u518d\u555f\u52d5\u3002"},{"after":8,"start":133.143333,"end":149.176667,"label":"\u7559\u4f4f\u7d42\u7aef\uff0c\u55ba\u700f\u89bd\u5668\u958b\u986f\u793a\u5605\u672c\u6a5f\u7db2\u5740"},{"after":11,"start":153.751667,"end":157.77,"label":"\u64b3\u300c\u8b80\u72c0\u614b\u300d"},{"after":12,"start":159.17,"end":165.201667,"label":"\u6838\u5c0d\u8d77\u6b65\u7248\u986f\u793a HTTP 404"},{"after":14,"start":168.786667,"end":176.808333,"label":"\u8fd4\u6587\u5b57\u7de8\u8f2f\u5668"},{"after":15,"start":179.393333,"end":209.405,"label":"\u958b src/worker.js\uff0c/api/state \u6539 /api/status","steps":[{"start":179.393333,"end":191.393333,"label":"\u958bsrc/worker.js"},{"start":191.393333,"end":209.405,"label":"\u5c07/api/state\u6539\u6210/api/status"}]},{"after":17,"start":215.135,"end":219.145,"label":"\u5132\u5b58 worker.js"},{"after":18,"start":220.16,"end":230.166667,"label":"\u8fd4\u700f\u89bd\u5668\uff0c\u518d\u64b3\u300c\u8b80\u72c0\u614b\u300d","steps":[{"start":220.16,"end":226.16,"label":"\u8fd4\u700f\u89bd\u5668"},{"start":226.16,"end":230.166667,"label":"\u64b3\u300c\u8b80\u72c0\u614b\u300d"}]},{"after":21,"start":236.841667,"end":243.85,"label":"\u6838\u5c0d HTTP 200\u3001\u5f8c\u53f0\u6b63\u5e38\uff0f\u7248\u672c1"},{"after":22,"start":245.54,"end":269.575,"label":"\u958b\u958b\u767c\u8005\u5de5\u5177\u63c0 Network\uff0c\u518d\u64b3\u300c\u8b80\u72c0\u614b\u300d","steps":[{"start":245.54,"end":261.54,"label":"\u958b\u958b\u767c\u8005\u5de5\u5177\uff0c\u63c0Network"},{"start":261.54,"end":269.575,"label":"\u64b3\u300c\u8b80\u72c0\u614b\u300d"}]},{"after":23,"start":270.845,"end":284.858333,"label":"\u63c0 status\uff0c\u55ba Headers \u6838\u5c0d GET \u540c200","steps":[{"start":270.845,"end":276.845,"label":"\u63c0status\u8acb\u6c42"},{"start":276.845,"end":284.858333,"label":"\u55baHeaders\u6838\u5c0dGET\u540c200"}]},{"after":24,"start":286.198333,"end":298.208333,"label":"\u63c0 Response\uff0c\u6838\u5c0d ok:true \u540c version:1","steps":[{"start":286.198333,"end":290.198333,"label":"\u63c0Response"},{"start":290.198333,"end":298.208333,"label":"\u6838\u5c0dok:true\u540cversion:1"}]},{"after":25,"start":300.088333,"end":320.101667,"label":"\u300c\u8acb\u6c42\u8def\u5f91\u300d\u6539 /api/missing\uff0c\u518d\u64b3\u300c\u8b80\u72c0\u614b\u300d","steps":[{"start":300.088333,"end":314.088333,"label":"\u300c\u8acb\u6c42\u8def\u5f91\u300d\u6539/api/missing"},{"start":314.088333,"end":320.101667,"label":"\u64b3\u300c\u8b80\u72c0\u614b\u300d"}]},{"after":26,"start":321.801667,"end":337.801667,"label":"\u6838\u5c0d HTTP404\uff1b\u63c0 missing \u5605 Response \u7747 Not found","steps":[{"start":321.801667,"end":327.801667,"label":"\u6838\u5c0dHTTP404"},{"start":327.801667,"end":337.801667,"label":"\u63c0missing\u5605Response\uff0c\u7747Not found"}]},{"after":27,"start":338.986667,"end":347.003333,"label":"\u5207\u8fd4\u958b\u767c\u7d42\u7aef\u7747\u65e5\u8a8c"},{"after":29,"start":350.668333,"end":358.7,"label":"\u6435 GET /api/missing 404 \u8a18\u9304"},{"after":32,"start":364.185,"end":388.19,"label":"\u8fd4\u7db2\u9801\u6539 /api/status\uff0c\u518d\u8b80\u6838\u5c0d200","steps":[{"start":364.185,"end":370.185,"label":"\u8fd4\u7db2\u9801"},{"start":370.185,"end":380.185,"label":"\u300c\u8acb\u6c42\u8def\u5f91\u300d\u6539/api/status"},{"start":380.185,"end":384.185,"label":"\u64b3\u300c\u8b80\u72c0\u614b\u300d"},{"start":384.185,"end":388.19,"label":"\u6838\u5c0dHTTP200"}]},{"after":33,"start":390.35,"end":400.39,"label":"\u82e5\u9023\u5514\u5230\uff0c\u8fd4\u7d42\u7aef\u7747\u6709\u5187\u505c"},{"after":36,"start":405.825,"end":585.838333,"label":"\u9078\u4fee\uff1a\u6539 wrangler.json \u5605 name \u70ba\u7368\u7acb\u540d\u7a31\uff1bnpx wrangler login \u767b\u5165\u6388\u6b0a\uff0c\u518d npx wrangler deploy\uff0c\u7b49\u90e8\u7f72\u5b8c\u6210","steps":[{"start":405.825,"end":435.825,"label":"\u9078\u4fee\uff1a\u6539wrangler.json\u5605name\u70ba\u7368\u7acb\u540d\u7a31"},{"start":435.825,"end":445.825,"label":"\u9078\u4fee\uff1a\u8f38\u5165npx wrangler login"},{"start":445.825,"end":505.825,"label":"\u9078\u4fee\uff1a\u5b8c\u6210\u767b\u5165\u6388\u6b0a"},{"start":505.825,"end":515.825,"label":"\u9078\u4fee\uff1a\u8f38\u5165npx wrangler deploy"},{"start":515.825,"end":585.838333,"label":"\u9078\u4fee\uff1a\u7b49\u90e8\u7f72\u5b8c\u6210"}]},{"after":37,"start":587.188333,"end":642.225,"label":"\u9078\u4fee\uff1a\u958b\u8f38\u51fa\u5605\u516c\u958b\u7db2\u5740\uff0c\u91cd\u8a66 /api/status 200 \u540c /api/missing 404","steps":[{"start":587.188333,"end":602.188333,"label":"\u9078\u4fee\uff1a\u958b\u8f38\u51fa\u5605\u516c\u958b\u7db2\u5740"},{"start":602.188333,"end":610.188333,"label":"\u9078\u4fee\uff1a\u300c\u8acb\u6c42\u8def\u5f91\u300d\u586b/api/status"},{"start":610.188333,"end":614.188333,"label":"\u9078\u4fee\uff1a\u64b3\u300c\u8b80\u72c0\u614b\u300d"},{"start":614.188333,"end":622.188333,"label":"\u9078\u4fee\uff1a\u6838\u5c0dHTTP200"},{"start":622.188333,"end":630.188333,"label":"\u9078\u4fee\uff1a\u300c\u8acb\u6c42\u8def\u5f91\u300d\u6539/api/missing"},{"start":630.188333,"end":634.188333,"label":"\u9078\u4fee\uff1a\u64b3\u300c\u8b80\u72c0\u614b\u300d"},{"start":634.188333,"end":642.225,"label":"\u9078\u4fee\uff1a\u6838\u5c0dHTTP404"}]},{"after":38,"start":643.93,"end":708.948333,"label":"\u9078\u4fee\uff1a\u53e6\u958b\u7d42\u7aef\u57f7\u884c npx wrangler tail\uff0c\u7b49\u9023\u63a5\uff0c\u518d\u64b3\u300c\u8b80\u72c0\u614b\u300d\u6838\u5c0d\u9060\u7aef\u65e5\u8a8c","steps":[{"start":643.93,"end":653.93,"label":"\u9078\u4fee\uff1a\u53e6\u958b\u7d42\u7aef"},{"start":653.93,"end":663.93,"label":"\u9078\u4fee\uff1a\u8f38\u5165npx wrangler tail"},{"start":663.93,"end":688.93,"label":"\u9078\u4fee\uff1a\u7b49\u9023\u63a5\u5b8c\u6210"},{"start":688.93,"end":696.93,"label":"\u9078\u4fee\uff1a\u8fd4\u516c\u958b\u9801\u64b3\u300c\u8b80\u72c0\u614b\u300d"},{"start":696.93,"end":708.948333,"label":"\u9078\u4fee\uff1a\u8fd4\u7d42\u7aef\u6838\u5c0d\u9060\u7aef\u65e5\u8a8c"}]}]</script></head>
-<body data-page="lessons/07.html"><a class="skip" href="#main">跳去內容</a><header><div class="wrap mast"><a class="brand" href="../index.html"><img src="../assets/icon-192.png?brand=8cb86164195b" width="43" height="43" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a><nav aria-label="主選單"><a href="../index.html#course">十課目錄</a><a href="../resources.html">工具手冊</a><a class="navshare" href="../share.html">分享教材 <span aria-hidden="true">↗</span></a></nav></div><div class="readbar" id="reading-controls" data-reader-toolbar hidden><div class="readbar-inner"><strong>文字大小</strong><div class="readchoices" role="group" aria-label="文字大小"><button type="button" data-reader-size="small" aria-pressed="false">細字</button><button type="button" data-reader-size="medium" aria-pressed="true">中字</button><button type="button" data-reader-size="large" aria-pressed="false">大字</button></div></div></div></header>
-<main id="main">
-<link rel="stylesheet" href="../assets/large-captions.css?pace=5cb2d569a3">
-<script defer src="../assets/large-captions.js?pace=5cb2d569a3"></script>
-<div class="wrap lesson-intro"><div class="crumb"><a href="../index.html#course">十課目錄</a> / 進階實作</div><div class="kicker">第 07 課</div><h1>個掣點搵後台？</h1><p class="lead">喺網頁撳一下，請後台程式答你而家嘅狀態。再故意問錯地址，對比成功同搵唔到時嘅回覆。</p><ol class="lesson-path" aria-label="今課次序"><li><a href="#prep-download">1 準備</a></li><li><a href="#watch">2 睇片</a></li><li><a href="#steps">3 跟住做</a></li><li><a href="#check">4 驗收</a></li><li><a href="#next">5 下一課</a></li></ol></div>
-<div class="wrap study"><div class="bodycol">
-<p class="nowline" id="nowline"><span class="nowtag">而家</span> <span id="nowtext">先做 1 準備。做完：練習包解壓咗，見到「由呢度開始.txt」。</span></p><section class="lessonpart" id="prep-download"><div class="kicker">準備</div><h2>先下載，解壓，先開始</h2><p>要用電腦做呢課，手機主要用嚟睇片或者最後驗收。先撳下面下載練習包。</p><p><a class="btn blue" download href="../practice/07.zip">下載本課練習 ↓</a></p><p>下載後要解壓：Windows 喺 ZIP 上面撳右鍵，揀「解壓縮全部」；Mac 直接雙擊 ZIP。解壓後開「由呢度開始.txt」。唔好直接喺 ZIP 入面改檔案，要改解壓後複製出嚟嗰份。<code>starter</code> 係起步檔，<code>finished</code> 係完成檔作對照，唔好一開始就抄完成檔當自己做咗。</p><p><strong>如果 ZIP 入面嘅說明同本頁步驟唔同時，以本頁為準。</strong>睇片唔使一次睇晒：睇一小段，撳暫停，跟住做完嗰步，先再播。片入面示範嘅次序有時同跟住做唔同，驗收結果一樣就得，唔好以為自己做錯。</p></section>
-<section class="lessonpart terminal-primer" id="terminal-primer"><div class="kicker">準備</div><h2>開返終端機（第 6 課教過）</h2><p>第 6 課已經教過點開，今課開返就得。唔記得點開，就照下面三格做返一次。</p><ol class="term-frames"><li><b>1 打開</b><div class="term-win" aria-hidden="true"><span>開</span><kbd>powershell</kbd></div><p>先下載解壓，再複製自己嗰份練習資料夾。Windows：開檔案總管，入到自己嗰份資料夾，撳上面條地址列，打 <code>powershell</code>，按 Enter。Mac：按 Command＋空格，打「終端機」，按 Return。</p></li><li><b>2 入資料夾</b><div class="term-win" aria-hidden="true"><span>入</span><kbd>cd ▭</kbd></div><p>Mac：打 <code>cd</code> 同一格空格，將自己嗰份資料夾拖入，按 Return，再打 <code>ls</code>。Windows 打 <code>dir</code>。要見到 <code>package.json</code> 同 <code>src</code> 資料夾；見唔到即係入錯資料夾，停低唔好打下一句。</p></li><li><b>3 停低</b><div class="term-win" aria-hidden="true"><span>停</span><kbd>Ctrl+C</kbd></div><p>開咗 <code>npm run dev</code> 之後，個窗要開住先有後台；想停就按 Ctrl+C。Mac 都係 Control，唔係 Command。</p></li></ol><p><strong>先檢查 Node：</strong>打 <code>node --version</code> 同 <code>npm --version</code>。見到版本號碼（Node 要 22 或以上）先算裝好；見唔到就停低，先裝 Node.js LTS，唔好繼續。</p><p>未裝或者版本太舊，就去 <a href="https://nodejs.org/en/download">nodejs.org</a> 下載 LTS 版，照預設安裝；畫面可能唔同，認住 LTS 字樣。裝完閂咗終端機再開返，再打一次檢查句。Node 要 v22 或以上先繼續。</p></section>
-<details class="lesson-primer" id="lesson-primer" open><summary id="primer-title">先睇呢啲名詞，成課都會用到</summary><dl><dt>前台網頁、後台程式（本課用 Cloudflare Workers）</dt><dd>前台係你望到、撳得到嘅網頁；後台係接要求、處理再答覆嘅程式。今課喺前台撳「讀狀態」，後台就覆返而家嘅狀態。</dd><dt>程式接口（API，全寫 Application Programming Interface）</dt><dd>即係兩個程式約定點樣問同點樣答。練習入面，網頁向 /api/status 攞狀態；回應碼 200 表示呢次請求成功，404 表示搵唔到指定位置。</dd></dl></details>
-<section class="movie" id="watch"><div class="playcap"><span><i></i> 教學示範</span><span>跟做版 · 粵語旁白 / 繁體字幕 · 11:51</span></div><video id="lesson-video" controls playsinline preload="none" poster="../media/07.jpg" aria-label="第07課粵語教學" aria-describedby="caption-help"><source src="../media/07.mp4?pace=5cb2d569a3" type="video/mp4"><track kind="captions" label="繁體中文" srclang="zh-HK" src="../media/07.vtt?pace=5cb2d569a3"></video></section>
-<p class="afterwatch"><a href="#steps">下一步：跟住做 ↓</a><span>未下載就返上面「先下載，解壓，先開始」；下載咗就直接跟住做。</span><a class="btn blue" download href="../practice/07.zip">下載本課練習 ↓</a></p>
-<details class="watch-extras" id="watch-extras"><summary>字幕、講稿同下載條片</summary>
-<details class="large-captions">
-  <summary id="caption-heading">大字字幕 · 畫面已有，需要先打開</summary>
-  <p id="caption-help">用影片下方嘅播放掣。暫停或拉動時間條，大字字幕會跟住更新。想慢慢睇，撳下面嘅「睇完整大字講稿」。</p>
-  <div class="caption-tools">
-    <a id="caption-reading-controls" href="#reading-controls" hidden>調校全頁字體大小</a>
-    <button id="caption-reset" type="button" disabled>由頭睇（暫停）</button>
-  </div>
-  <p id="large-caption-text" class="large-caption-text" aria-live="off">呢一課，個掣會向後台攞狀態。</p>
-  <noscript><p class="caption-fallback">未開 JavaScript，大字字幕唔會跟住條片。撳下面「睇完整大字講稿」就可以睇晒。</p></noscript>
-</details>
-<details class="more large-transcript" id="large-transcript"><summary>睇完整大字講稿</summary><div class="transcript-copy"><p>呢一課，個掣會向後台攞狀態。</p><p>後台即係幫個網頁處理要求嘅程式，</p><p>今次先喺自己部電腦試。</p><p>先將起步壓縮檔入面嘅檔案，全部抽出嚟，放入一個資料夾。</p><p>喺嗰個資料夾開終端，</p><p>即係輸入指令嗰個視窗。</p><p>跟住畫面兩行指令，先安裝，再啟動。</p><p>開佢顯示嘅本機網址，</p><p>終端要留住；</p><p>呢一步仲未部署上網。</p><p>撳讀狀態，</p><p>起步版會話搵唔到。</p><p>前台就係你見到嗰個網頁。</p><p>返返去程式，</p><p>將後台路徑改到同前台一致。</p><p>路徑即係網址後面，搵嗰個功能用嘅嗰段文字。</p><p>改好就儲存，</p><p>再撳讀狀態。</p><p>前台先檢查回應係咪成功，</p><p>再讀返資料，</p><p>畫面應該見到後台正常同版本一。</p><p>開網絡面板再撳，</p><p>核對狀態係二百，</p><p>回覆有成功資料。</p><p>再故意輸入錯路徑，</p><p>應該見四零四。</p><p>望返終端日誌，</p><p>即係嗰度記低咗嘅請求記錄，</p><p>搵返同一條路徑。</p><p>有回覆都要核對內容，</p><p>唔好當成功。</p><p>改返正確路徑就救返。</p><p>連唔到先睇終端有冇停，</p><p>唔好亂改權限。</p><p>想畀朋友用，</p><p>先登入自己帳戶再部署，</p><p>攞公開網址重試；</p><p>遠端日誌要另開監看，</p><p>本機測試唔會自動上線。</p></div></details>
-<script id="lesson-caption-cues" type="application/json">[{"start":0.219,"end":2.859,"text":"\u5462\u4e00\u8ab2\uff0c\u500b\u63a3\u6703\u5411\u5f8c\u53f0\u651e\u72c0\u614b\u3002"},{"start":3.627,"end":6.525,"text":"\u5f8c\u53f0\u5373\u4fc2\u5e6b\u500b\u7db2\u9801\u8655\u7406\u8981\u6c42\u5605\u7a0b\u5f0f\uff0c"},{"start":7.422,"end":9.173,"text":"\u4eca\u6b21\u5148\u55ba\u81ea\u5df1\u90e8\u96fb\u8166\u8a66\u3002"},{"start":10.15,"end":49.757,"text":"\u5148\u5c07\u8d77\u6b65\u58d3\u7e2e\u6a94\u5165\u9762\u5605\u6a94\u6848\uff0c\u5168\u90e8\u62bd\u51fa\u569f\uff0c\u653e\u5165\u4e00\u500b\u8cc7\u6599\u593e\u3002"},{"start":49.773,"end":65.309,"text":"\u55ba\u55f0\u500b\u8cc7\u6599\u593e\u958b\u7d42\u7aef\uff0c"},{"start":65.325,"end":66.941,"text":"\u5373\u4fc2\u8f38\u5165\u6307\u4ee4\u55f0\u500b\u8996\u7a97\u3002"},{"start":67.84,"end":131.095,"text":"\u8ddf\u4f4f\u756b\u9762\u5169\u884c\u6307\u4ee4\uff0c\u5148\u5b89\u88dd\uff0c\u518d\u555f\u52d5\u3002"},{"start":131.437,"end":149.177,"text":"\u958b\u4f62\u986f\u793a\u5605\u672c\u6a5f\u7db2\u5740\uff0c"},{"start":149.246,"end":150.076,"text":"\u7d42\u7aef\u8981\u7559\u4f4f\uff1b"},{"start":150.396,"end":152.016,"text":"\u5462\u4e00\u6b65\u4ef2\u672a\u90e8\u7f72\u4e0a\u7db2\u3002"},{"start":152.776,"end":157.77,"text":"\u64b3\u8b80\u72c0\u614b\uff0c"},{"start":157.824,"end":165.202,"text":"\u8d77\u6b65\u7248\u6703\u8a71\u6435\u5514\u5230\u3002"},{"start":165.22,"end":167.256,"text":"\u524d\u53f0\u5c31\u4fc2\u4f60\u898b\u5230\u55f0\u500b\u7db2\u9801\u3002"},{"start":167.945,"end":176.809,"text":"\u8fd4\u8fd4\u53bb\u7a0b\u5f0f\uff0c"},{"start":176.828,"end":209.405,"text":"\u5c07\u5f8c\u53f0\u8def\u5f91\u6539\u5230\u540c\u524d\u53f0\u4e00\u81f4\u3002"},{"start":209.424,"end":213.625,"text":"\u8def\u5f91\u5373\u4fc2\u7db2\u5740\u5f8c\u9762\uff0c\u6435\u55f0\u500b\u529f\u80fd\u7528\u5605\u55f0\u6bb5\u6587\u5b57\u3002"},{"start":214.285,"end":219.145,"text":"\u6539\u597d\u5c31\u5132\u5b58\uff0c"},{"start":219.161,"end":230.599,"text":"\u518d\u64b3\u8b80\u72c0\u614b\u3002"},{"start":230.679,"end":232.869,"text":"\u524d\u53f0\u5148\u6aa2\u67e5\u56de\u61c9\u4fc2\u54aa\u6210\u529f\uff0c"},{"start":233.119,"end":234.089,"text":"\u518d\u8b80\u8fd4\u8cc7\u6599\uff0c"},{"start":234.319,"end":243.85,"text":"\u756b\u9762\u61c9\u8a72\u898b\u5230\u5f8c\u53f0\u6b63\u5e38\u540c\u7248\u672c\u4e00\u3002"},{"start":244.307,"end":269.575,"text":"\u958b\u7db2\u7d61\u9762\u677f\u518d\u64b3\uff0c"},{"start":269.607,"end":284.935,"text":"\u6838\u5c0d\u72c0\u614b\u4fc2\u4e8c\u767e\uff0c"},{"start":284.935,"end":298.595,"text":"\u56de\u8986\u6709\u6210\u529f\u8cc7\u6599\u3002"},{"start":298.645,"end":320.102,"text":"\u518d\u6545\u610f\u8f38\u5165\u932f\u8def\u5f91\uff0c"},{"start":320.144,"end":337.802,"text":"\u61c9\u8a72\u898b\u56db\u96f6\u56db\u3002"},{"start":337.821,"end":347.004,"text":"\u671b\u8fd4\u7d42\u7aef\u65e5\u8a8c\uff0c"},{"start":347.024,"end":349.077,"text":"\u5373\u4fc2\u55f0\u5ea6\u8a18\u4f4e\u5497\u5605\u8acb\u6c42\u8a18\u9304\uff0c"},{"start":349.392,"end":358.732,"text":"\u6435\u8fd4\u540c\u4e00\u689d\u8def\u5f91\u3002"},{"start":358.774,"end":360.275,"text":"\u6709\u56de\u8986\u90fd\u8981\u6838\u5c0d\u5167\u5bb9\uff0c"},{"start":360.623,"end":361.543,"text":"\u5514\u597d\u7576\u6210\u529f\u3002"},{"start":362.493,"end":388.19,"text":"\u6539\u8fd4\u6b63\u78ba\u8def\u5f91\u5c31\u6551\u8fd4\u3002"},{"start":388.483,"end":400.39,"text":"\u9023\u5514\u5230\u5148\u7747\u7d42\u7aef\u6709\u5187\u505c\uff0c"},{"start":400.443,"end":402.863,"text":"\u5514\u597d\u4e82\u6539\u6b0a\u9650\u3002"},{"start":402.923,"end":403.733,"text":"\u60f3\u7540\u670b\u53cb\u7528\uff0c"},{"start":404.133,"end":585.839,"text":"\u5148\u767b\u5165\u81ea\u5df1\u5e33\u6236\u518d\u90e8\u7f72\uff0c"},{"start":585.839,"end":642.233,"text":"\u651e\u516c\u958b\u7db2\u5740\u91cd\u8a66\uff1b"},{"start":642.273,"end":708.949,"text":"\u9060\u7aef\u65e5\u8a8c\u8981\u53e6\u958b\u76e3\u770b\uff0c"},{"start":709.176,"end":711.076,"text":"\u672c\u6a5f\u6e2c\u8a66\u5514\u6703\u81ea\u52d5\u4e0a\u7dda\u3002"}]</script>
-<p class="finenote">片內已有繁中字幕，毋須再開 CC。片中係操作重點同預期結果，唔係雲端控制台或手機實收錄影。 <a href="../media/07.mp4?pace=5cb2d569a3" download>下載影片</a> · <a href="../media/07.vtt?pace=5cb2d569a3" download>字幕檔</a></p>
-
-</details>
-<section class="lessonpart" id="steps"><div class="kicker">01</div><h2>跟住做</h2><p class="doneline">做完呢步：你部電腦嘅結果同課文寫嘅一樣。</p><p class="prepkit">先撳上面「下載本課練習」。下載後要解壓：Windows 喺 ZIP 上面撳右鍵，揀「解壓縮全部」；Mac 直接雙擊 ZIP。解壓後開「由呢度開始.txt」，唔好直接改 ZIP 入面嘅檔案。改自己嗰份，保留完成檔作對照。</p><ol class="steps"><li>複製 <code>starter</code> 做自己嗰份，終端機入去，要見到 <code>package.json</code>。今課後台程式要用 Node.js 行；npm 係跟 Node 一齊裝嘅「拎工具」程式。打 <code>npm install</code>，會上網下載 Wrangler（幫你喺自己部電腦試後台嘅工具），要等一陣；資料夾會多咗 <code>node_modules</code>，唔使理、唔好改。見到一堆英文同警告唔代表失敗，最緊要最後冇紅色 <code>ERR!</code>。再打 <code>npm run dev</code>，開終端機顯示嘅本機網址，通常係 <code>http://localhost:8787</code>；終端機保持開住，唔好雙擊網頁檔。</li><li>撳「讀狀態」，起步版應見 HTTP 404，即係「搵唔到指定位置」，係題目故意整錯，唔係你做錯。唔好改畫面輸入格嚟遷就後台；約定好嘅路徑係 <code>/api/status</code>，錯嗰邊係後台。用編輯器開 <code>src/worker.js</code>，將 <code>/api/state</code> 改成 <code>/api/status</code>，儲存，等一兩秒再撳「讀狀態」，唔使重開終端機。應見 HTTP 200、「後台正常」同版本 1。</li><li>開網絡面板對照：喺練習頁撳右鍵，揀「檢查」（Inspect），再撳上面「Network／網絡」。保持開住，再撳一次「讀狀態」，清單會多一行 <code>status</code>，撳佢；右邊搵 Status／狀態要係 200，再撳 Preview／預覽，要見到 <code>ok: true</code>。同時終端機應見類似 <code>GET /api/status 200</code>。畫面可能唔同，認住 Network、200、ok 三個字。用 Safari 搵唔到就用 Chrome／Edge 做呢步，唔係你做錯。</li><li>將前台路徑輸入格改成 <code>/api/missing</code> 再讀，應見 HTTP 404；Network 回覆有 <code>error: Not found</code>，終端機有該路徑同 404。改返 <code>/api/status</code>，應恢復 200。咁就分得清：有回覆唔等於成功，要睇狀態碼同內容。</li><li>喺終端機按 Ctrl+C 停止，再撳「讀狀態」，畫面應提示連唔到後台。重打 <code>npm run dev</code>，返瀏覽器重新整理，先再撳，應恢復。對照 <code>finished</code> 程式時，核對路徑大小寫；網上見到叫你加 <code>no-cors</code> 嘅做法唔好跟，咁做會睇唔到回覆內容，係遮住問題唔係解決。</li><li>選修上線，未有 Cloudflare 帳戶就停喺度，本機部分做完已經合格。想做先開自己帳戶，再將 <code>wrangler.json</code> 嘅 <code>name</code> 改成自己獨立、未用過嘅名，例如 <code>my-status-lab-07-abc</code>；只用細楷英文、數字同連字號，唔好用現有服務名，否則部署會更新嗰個服務。打 <code>npx wrangler login</code>，喺瀏覽器登入同確認授權；多帳戶要核對選啱練習帳戶。打 <code>npx wrangler deploy</code>；第一次可能要按提示設定 workers.dev 子網域，畫面可能唔同，認住 workers.dev 字樣，唔使買域名。用輸出嘅公開 HTTPS 網址重做 200 同 404 測試。本機網址唔可以畀朋友直接開。想睇遠端 logs，另開終端機打 <code>npx wrangler tail</code>，等連接成功先向公開網址撳掣；睇完按 Ctrl+C 停。唔再用就去 Cloudflare 後台核對名稱，刪走呢個練習 Worker，唔好刪其他嘢。</li></ol></section>
-<div class="checkcard" id="check"><div class="kicker">02</div><h2>閂片，自己試一次</h2><p class="doneline">做完呢步：你唔使睇住條片，自己都做到。</p><p>自己留低三項證據就得，唔使交畀任何人：前台顯示後台正常／版本 1；Network 顯示 GET /api/status 200 及 <code>ok: true</code>；錯路徑顯示 404 並喺終端機見到，修正後 200。做咗部署先另外記低自己公開網址測試結果，唔好用 localhost 當公開證據。</p><button class="btn ink" data-complete="07" aria-pressed="false">標記本課已完成</button><span id="saveNote" role="status"></span><p id="offlineNote" hidden>呢個瀏覽器未能記住進度。練習檔仲喺度，記低做到邊一課就得。</p></div>
-<section class="lessonpart"><div class="kicker">03</div><h2>結果唔啱，先查呢度</h2><p>見到 404：核對請求路徑同後台路徑係咪都係 <code>/api/status</code>，連大小寫都要一樣。連唔到：先睇終端機有冇停、網址同埠有冇變；重開後要重新整理頁面。回覆唔係 JSON：先睇 Network 回覆係咪 HTML，多數係開錯地址。今課前台同後台喺同一個網址，唔使另外開來源權限；唔好加 <code>no-cors</code> 遮住問題。日誌只記方法、路徑、狀態，唔好記密碼或私人資料。</p></section><details class="more"><summary>官方文件同延伸閱讀（多數係英文頁，唔使全頁睇晒，只睇連結寫明嗰一節就得）</summary><ul><li><a href="https://developers.cloudflare.com/workers/local-development/">Cloudflare 文件：本機開發（英文頁）</a></li><li><a href="https://developers.cloudflare.com/workers/wrangler/commands/">Cloudflare 文件：Wrangler 指令（英文頁）</a></li><li><a href="https://developers.cloudflare.com/workers/observability/logs/real-time-logs/">Cloudflare 文件：即時記錄（英文頁）</a></li><li><a href="https://developers.cloudflare.com/workers/platform/pricing/">Cloudflare Workers：免費及付費方案</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch">MDN：Fetch 請求、回應及錯誤</a></li></ul></details>
-<div class="paging" id="next"><a href="06.html">← 上一課 <small>記低資料，自己備份</small></a><a href="08.html">下一課 →<small>手機電腦讀同一份資料</small></a></div></div>
-<aside><div class="asidecard" id="lab-kit"><div class="kicker">開工前清單 / 07</div><h2>開工前清單（唔使重做）</h2><h3>要準備咩？</h3><p>電腦、文字編輯器、瀏覽器、Node.js 22 或 24 LTS 及 npm；下載 starter。純本機唔使登入，選修部署先要自己嘅 Cloudflare 帳戶及 Workers 部署權限。</p><h3>使唔使畀錢？</h3><p>本機測試唔用雲端配額。選修部署可用 Workers Free：每日 100,000 次請求，另有 CPU 限制；唔使買域名或升級，Paid 每帳戶每月最低 US$5。資料核對：2026-12-09。</p><a class="btn blue" download href="../practice/07.zip">下載本課練習 <b>↓</b></a><small>解壓後先開「由呢度開始.txt」。</small></div><div class="asideanchors"><a href="#large-transcript">睇完整大字講稿</a><a href="#steps">01　跟住做</a><a href="#check">02　驗收作品</a><a href="../resources.html">常用名詞同收費 ↗</a></div></aside></div></main>
-<footer><div class="wrap foot"><a class="brand" href="../index.html"><img src="../assets/favicon.png?brand=8cb86164195b" width="34" height="34" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a><span>香港廣東話 · 軟件自學工房 · Wong wai</span><a href="../classic/">原站概念教室 ↗</a></div></footer></body></html>
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
+  <meta name="description" content="個掣點搵後台？：喺本機啟動 Cloudflare Worker 後台，令網頁透過 /api/status 讀取狀態，再以故意錯誤嘅 /api/missing 比較成功與找不到時嘅 HTTP 回應及日誌。">
+  <title>第 07 課：個掣點搵後台？｜雲端搭檔</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/reader-v2.css">
+  <link rel="stylesheet" href="../assets/learning.css">
+  <link rel="stylesheet" href="../assets/large-captions.css">
+  <script defer src="../assets/reader-v2.js"></script>
+  <script defer src="../assets/learning.js"></script>
+  <script defer src="../assets/large-captions.js"></script>
+</head>
+<body data-page="lessons/07.html">
+  <a class="skip-link" href="#main">跳去主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" aria-label="雲端搭檔首頁"><img src="../assets/cloud-trio-icon.png" width="42" height="42" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="主選單"><a href="../index.html#curriculum">十課路線</a><a href="../resources.html">工具手冊</a><a href="../share.html">分享教材</a></nav>
+        <div class="mode-picker" role="group" aria-label="選擇學習顯示模式"><button type="button" data-mode="self" aria-pressed="true">自學</button><button type="button" data-mode="teach" aria-pressed="false">導師示範</button></div>
+      </div>
+    </div>
+    <div class="readbar" id="reading-controls" data-reader-toolbar hidden><div class="readbar-inner"><strong>文字大小</strong><div class="readchoices" role="group" aria-label="文字大小"><button type="button" data-reader-size="small" aria-pressed="false">細字</button><button type="button" data-reader-size="medium" aria-pressed="true">中字</button><button type="button" data-reader-size="large" aria-pressed="false">大字</button></div></div></div>
+  </header>
+  <main id="main" data-lesson="07" data-lesson-shell>
+    <div class="wrap lesson-top">
+      <div class="breadcrumb"><a href="../index.html">首頁</a><span aria-hidden="true">/</span><a href="../index.html#curriculum">十課路線</a><span aria-hidden="true">/</span><span>第 07 課</span></div>
+      <span class="lesson-route-label elective">選修路線 · 第 07 課</span>
+      <div class="lesson-title-row"><div><div class="lesson-label">選修 ROUTE / 07 — 6 個小步驟</div><h1>個掣點搵後台？</h1><p>喺本機啟動 Cloudflare Worker 後台，令網頁透過 /api/status 讀取狀態，再以故意錯誤嘅 /api/missing 比較成功與找不到時嘅 HTTP 回應及日誌。</p></div><aside class="lesson-outcome"><small>今課做到呢度就算完成</small>完成本機實作後，能令請求路徑吻合並看到 HTTP 200、畫面顯示「後台正常／版本 1」、Network 回應含 ok: true；亦能故意觸發 HTTP 404、喺回應及終端機日誌核對，然後修正。選修部署者再用公開網址重做測試。</aside></div>
+      <div class="lesson-progress" role="progressbar" aria-label="十課路線位置" aria-valuemin="1" aria-valuemax="10" aria-valuenow="07"><span style="--progress:70%"></span></div>
+    </div>
+    <div class="wrap">
+      <nav class="task-path" aria-label="今課學習流程">
+        <a href="#prepare" data-step-link aria-current="step"><b>01</b>先準備</a><a href="#watch" data-step-link><b>02</b>睇片</a><a href="#steps" data-step-link><b>03</b>跟住做</a><a href="#check" data-step-link><b>04</b>自我核對</a><a href="#next" data-step-link><b>05</b>完成／下一步</a>
+      </nav>
+      <p class="nowstep" id="nowtext" aria-live="polite"><strong>而家</strong><span>先睇準備提示，再按次序完成今課。</span></p>
+    </div>
+    <div class="wrap lesson-workspace">
+      <section class="panel video-panel" id="watch" data-current-step data-step-title="睇片：可以開字幕或先睇講稿" aria-labelledby="video-title">
+        <div class="panel-head"><strong id="video-title">睇片 · 第 07 課</strong><span>MP4 · 原生播放控制</span></div>
+        <div class="video-wrap"><video id="lesson-video" data-course-video controls playsinline preload="metadata" poster="../media/07.jpg" aria-label="第 07 課：個掣點搵後台？ 粵語教學影片"><source src="../media/07.mp4?pace=5cb2d569a3" type="video/mp4"><track kind="captions" src="../media/07.vtt?pace=5cb2d569a3" srclang="zh-Hant" label="繁體中文字幕" default>你的瀏覽器未能播放 HTML5 影片。</video></div>
+        <p class="video-error" data-video-error role="status" aria-live="polite" hidden>影片暫時播唔到。可先重新整理；仍未得，可展開同步大字字幕／完整講稿，或者下載影片後再看。</p>
+        <p class="video-caption">第 07 課影片 · 片長只計睇片時間，跟做可分段完成。 可以用影片下方控制播放、暫停、調音量、字幕及全螢幕。</p>
+        <div class="player-links"><a href="../media/07.mp4?pace=5cb2d569a3" download>下載本課影片 ↓</a><a href="../media/07.vtt?pace=5cb2d569a3" download>下載繁體字幕 ↓</a></div>
+        <div class="video-interactions">
+          <details class="large-captions" id="watch-extras">
+            <summary>同步大字字幕、播放輔助及完整講稿</summary>
+            <div id="caption-reading-controls" hidden>
+              <p id="large-caption-text" class="large-caption-text" aria-live="polite" aria-atomic="true">撳播放掣，就會見到大字字幕。</p>
+              <button id="caption-reset" type="button" aria-controls="lesson-video" disabled>由頭睇（暫停）</button>
+              <p class="caption-help">影片播到邊，呢度就顯示相應字幕。可揀 1.0 或 0.95 倍速、重聽一句，或切換跟做／只想重溫。</p>
+            </div>
+            <details class="transcript"><summary>展開完整大字講稿</summary><div class="transcript-body">呢一課，個掣會向後台攞狀態。
+後台即係幫個網頁處理要求嘅程式，
+今次先喺自己部電腦試。
+先將起步壓縮檔入面嘅檔案，全部抽出嚟，放入一個資料夾。
+喺嗰個資料夾開終端，
+即係輸入指令嗰個視窗。
+跟住畫面兩行指令，先安裝，再啟動。
+開佢顯示嘅本機網址，
+終端要留住；
+呢一步仲未部署上網。
+撳讀狀態，
+起步版會話搵唔到。
+前台就係你見到嗰個網頁。
+返返去程式，
+將後台路徑改到同前台一致。
+路徑即係網址後面，搵嗰個功能用嘅嗰段文字。
+改好就儲存，
+再撳讀狀態。
+前台先檢查回應係咪成功，
+再讀返資料，
+畫面應該見到後台正常同版本一。
+開網絡面板再撳，
+核對狀態係二百，
+回覆有成功資料。
+再故意輸入錯路徑，
+應該見四零四。
+望返終端日誌，
+即係嗰度記低咗嘅請求記錄，
+搵返同一條路徑。
+有回覆都要核對內容，
+唔好當成功。
+改返正確路徑就救返。
+連唔到先睇終端有冇停，
+唔好亂改權限。
+想畀朋友用，
+先登入自己帳戶再部署，
+攞公開網址重試；
+遠端日誌要另開監看，
+本機測試唔會自動上線。</div></details>
+            <details class="chapter-list"><summary>影片操作位置（24 段，可按時間跳播）</summary><ol><li><button type="button" data-seek="14.720"><time>00:14</time><span>解壓練習 ZIP，全部檔案放入資料夾</span></button></li>
+<li><button type="button" data-seek="51.292"><time>00:51</time><span>喺自己嘅 starter 資料夾開終端</span></button></li>
+<li><button type="button" data-seek="70.323"><time>01:10</time><span>執行npm install，等安裝完成</span></button></li>
+<li><button type="button" data-seek="113.073"><time>01:53</time><span>執行npm run dev，等本機網址</span></button></li>
+<li><button type="button" data-seek="133.143"><time>02:13</time><span>留住終端，喺瀏覽器開顯示嘅本機網址</span></button></li>
+<li><button type="button" data-seek="153.752"><time>02:33</time><span>撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="159.170"><time>02:39</time><span>核對起步版顯示 HTTP 404</span></button></li>
+<li><button type="button" data-seek="168.787"><time>02:48</time><span>返文字編輯器</span></button></li>
+<li><button type="button" data-seek="179.393"><time>02:59</time><span>開src/worker.js</span></button></li>
+<li><button type="button" data-seek="191.393"><time>03:11</time><span>將/api/state改成/api/status</span></button></li>
+<li><button type="button" data-seek="215.135"><time>03:35</time><span>儲存 worker.js</span></button></li>
+<li><button type="button" data-seek="220.160"><time>03:40</time><span>返瀏覽器</span></button></li>
+<li><button type="button" data-seek="226.160"><time>03:46</time><span>撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="236.842"><time>03:56</time><span>核對 HTTP 200、後台正常／版本1</span></button></li>
+<li><button type="button" data-seek="245.540"><time>04:05</time><span>開開發者工具，揀Network</span></button></li>
+<li><button type="button" data-seek="261.540"><time>04:21</time><span>撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="270.845"><time>04:30</time><span>揀status請求</span></button></li>
+<li><button type="button" data-seek="276.845"><time>04:36</time><span>喺Headers核對GET同200</span></button></li>
+<li><button type="button" data-seek="286.198"><time>04:46</time><span>揀Response</span></button></li>
+<li><button type="button" data-seek="290.198"><time>04:50</time><span>核對ok:true同version:1</span></button></li>
+<li><button type="button" data-seek="300.088"><time>05:00</time><span>「請求路徑」改/api/missing</span></button></li>
+<li><button type="button" data-seek="314.088"><time>05:14</time><span>撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="321.802"><time>05:21</time><span>核對HTTP404</span></button></li>
+<li><button type="button" data-seek="327.802"><time>05:27</time><span>揀missing嘅Response，睇Not found</span></button></li>
+<li><button type="button" data-seek="338.987"><time>05:38</time><span>切返開發終端睇日誌</span></button></li>
+<li><button type="button" data-seek="350.668"><time>05:50</time><span>搵 GET /api/missing 404 記錄</span></button></li>
+<li><button type="button" data-seek="364.185"><time>06:04</time><span>返網頁</span></button></li>
+<li><button type="button" data-seek="370.185"><time>06:10</time><span>「請求路徑」改/api/status</span></button></li>
+<li><button type="button" data-seek="380.185"><time>06:20</time><span>撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="384.185"><time>06:24</time><span>核對HTTP200</span></button></li>
+<li><button type="button" data-seek="390.350"><time>06:30</time><span>若連唔到，返終端睇有冇停</span></button></li>
+<li><button type="button" data-seek="405.825"><time>06:45</time><span>選修：改wrangler.json嘅name為獨立名稱</span></button></li>
+<li><button type="button" data-seek="435.825"><time>07:15</time><span>選修：輸入npx wrangler login</span></button></li>
+<li><button type="button" data-seek="445.825"><time>07:25</time><span>選修：完成登入授權</span></button></li>
+<li><button type="button" data-seek="505.825"><time>08:25</time><span>選修：輸入npx wrangler deploy</span></button></li>
+<li><button type="button" data-seek="515.825"><time>08:35</time><span>選修：等部署完成</span></button></li>
+<li><button type="button" data-seek="587.188"><time>09:47</time><span>選修：開輸出嘅公開網址</span></button></li>
+<li><button type="button" data-seek="602.188"><time>10:02</time><span>選修：「請求路徑」填/api/status</span></button></li>
+<li><button type="button" data-seek="610.188"><time>10:10</time><span>選修：撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="614.188"><time>10:14</time><span>選修：核對HTTP200</span></button></li>
+<li><button type="button" data-seek="622.188"><time>10:22</time><span>選修：「請求路徑」改/api/missing</span></button></li>
+<li><button type="button" data-seek="630.188"><time>10:30</time><span>選修：撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="634.188"><time>10:34</time><span>選修：核對HTTP404</span></button></li>
+<li><button type="button" data-seek="643.930"><time>10:43</time><span>選修：另開終端</span></button></li>
+<li><button type="button" data-seek="653.930"><time>10:53</time><span>選修：輸入npx wrangler tail</span></button></li>
+<li><button type="button" data-seek="663.930"><time>11:03</time><span>選修：等連接完成</span></button></li>
+<li><button type="button" data-seek="688.930"><time>11:28</time><span>選修：返公開頁撳「讀狀態」</span></button></li>
+<li><button type="button" data-seek="696.930"><time>11:36</time><span>選修：返終端核對遠端日誌</span></button></li></ol></details>
+          </details>
+        </div>
+        <script type="application/json" id="lesson-caption-cues">[{"start":0.219,"end":2.859,"text":"呢一課，個掣會向後台攞狀態。"},{"start":3.627,"end":6.525,"text":"後台即係幫個網頁處理要求嘅程式，"},{"start":7.422,"end":9.173,"text":"今次先喺自己部電腦試。"},{"start":10.15,"end":49.757,"text":"先將起步壓縮檔入面嘅檔案，全部抽出嚟，放入一個資料夾。"},{"start":49.773,"end":65.309,"text":"喺嗰個資料夾開終端，"},{"start":65.325,"end":66.941,"text":"即係輸入指令嗰個視窗。"},{"start":67.84,"end":131.095,"text":"跟住畫面兩行指令，先安裝，再啟動。"},{"start":131.437,"end":149.177,"text":"開佢顯示嘅本機網址，"},{"start":149.246,"end":150.076,"text":"終端要留住；"},{"start":150.396,"end":152.016,"text":"呢一步仲未部署上網。"},{"start":152.776,"end":157.77,"text":"撳讀狀態，"},{"start":157.824,"end":165.202,"text":"起步版會話搵唔到。"},{"start":165.22,"end":167.256,"text":"前台就係你見到嗰個網頁。"},{"start":167.945,"end":176.809,"text":"返返去程式，"},{"start":176.828,"end":209.405,"text":"將後台路徑改到同前台一致。"},{"start":209.424,"end":213.625,"text":"路徑即係網址後面，搵嗰個功能用嘅嗰段文字。"},{"start":214.285,"end":219.145,"text":"改好就儲存，"},{"start":219.161,"end":230.599,"text":"再撳讀狀態。"},{"start":230.679,"end":232.869,"text":"前台先檢查回應係咪成功，"},{"start":233.119,"end":234.089,"text":"再讀返資料，"},{"start":234.319,"end":243.85,"text":"畫面應該見到後台正常同版本一。"},{"start":244.307,"end":269.575,"text":"開網絡面板再撳，"},{"start":269.607,"end":284.935,"text":"核對狀態係二百，"},{"start":284.935,"end":298.595,"text":"回覆有成功資料。"},{"start":298.645,"end":320.102,"text":"再故意輸入錯路徑，"},{"start":320.144,"end":337.802,"text":"應該見四零四。"},{"start":337.821,"end":347.004,"text":"望返終端日誌，"},{"start":347.024,"end":349.077,"text":"即係嗰度記低咗嘅請求記錄，"},{"start":349.392,"end":358.732,"text":"搵返同一條路徑。"},{"start":358.774,"end":360.275,"text":"有回覆都要核對內容，"},{"start":360.623,"end":361.543,"text":"唔好當成功。"},{"start":362.493,"end":388.19,"text":"改返正確路徑就救返。"},{"start":388.483,"end":400.39,"text":"連唔到先睇終端有冇停，"},{"start":400.443,"end":402.863,"text":"唔好亂改權限。"},{"start":402.923,"end":403.733,"text":"想畀朋友用，"},{"start":404.133,"end":585.839,"text":"先登入自己帳戶再部署，"},{"start":585.839,"end":642.233,"text":"攞公開網址重試；"},{"start":642.273,"end":708.949,"text":"遠端日誌要另開監看，"},{"start":709.176,"end":711.076,"text":"本機測試唔會自動上線。"}]</script>
+        <script type="application/json" id="lesson-action-windows">[{"after":4,"start":14.72,"end":49.756667,"label":"解壓練習 ZIP，全部檔案放入資料夾"},{"after":5,"start":51.291667,"end":65.308333,"label":"喺自己嘅 starter 資料夾開終端"},{"after":7,"start":70.323333,"end":112.483333,"label":"執行npm install，等安裝完成","caption":"跟住畫面兩行指令，先安裝，"},{"after":7,"start":113.073333,"end":131.083333,"label":"執行npm run dev，等本機網址","caption":"跟住畫面兩行指令，先安裝，再啟動。"},{"after":8,"start":133.143333,"end":149.176667,"label":"留住終端，喺瀏覽器開顯示嘅本機網址"},{"after":11,"start":153.751667,"end":157.77,"label":"撳「讀狀態」"},{"after":12,"start":159.17,"end":165.201667,"label":"核對起步版顯示 HTTP 404"},{"after":14,"start":168.786667,"end":176.808333,"label":"返文字編輯器"},{"after":15,"start":179.393333,"end":209.405,"label":"開 src/worker.js，/api/state 改 /api/status","steps":[{"start":179.393333,"end":191.393333,"label":"開src/worker.js"},{"start":191.393333,"end":209.405,"label":"將/api/state改成/api/status"}]},{"after":17,"start":215.135,"end":219.145,"label":"儲存 worker.js"},{"after":18,"start":220.16,"end":230.166667,"label":"返瀏覽器，再撳「讀狀態」","steps":[{"start":220.16,"end":226.16,"label":"返瀏覽器"},{"start":226.16,"end":230.166667,"label":"撳「讀狀態」"}]},{"after":21,"start":236.841667,"end":243.85,"label":"核對 HTTP 200、後台正常／版本1"},{"after":22,"start":245.54,"end":269.575,"label":"開開發者工具揀 Network，再撳「讀狀態」","steps":[{"start":245.54,"end":261.54,"label":"開開發者工具，揀Network"},{"start":261.54,"end":269.575,"label":"撳「讀狀態」"}]},{"after":23,"start":270.845,"end":284.858333,"label":"揀 status，喺 Headers 核對 GET 同200","steps":[{"start":270.845,"end":276.845,"label":"揀status請求"},{"start":276.845,"end":284.858333,"label":"喺Headers核對GET同200"}]},{"after":24,"start":286.198333,"end":298.208333,"label":"揀 Response，核對 ok:true 同 version:1","steps":[{"start":286.198333,"end":290.198333,"label":"揀Response"},{"start":290.198333,"end":298.208333,"label":"核對ok:true同version:1"}]},{"after":25,"start":300.088333,"end":320.101667,"label":"「請求路徑」改 /api/missing，再撳「讀狀態」","steps":[{"start":300.088333,"end":314.088333,"label":"「請求路徑」改/api/missing"},{"start":314.088333,"end":320.101667,"label":"撳「讀狀態」"}]},{"after":26,"start":321.801667,"end":337.801667,"label":"核對 HTTP404；揀 missing 嘅 Response 睇 Not found","steps":[{"start":321.801667,"end":327.801667,"label":"核對HTTP404"},{"start":327.801667,"end":337.801667,"label":"揀missing嘅Response，睇Not found"}]},{"after":27,"start":338.986667,"end":347.003333,"label":"切返開發終端睇日誌"},{"after":29,"start":350.668333,"end":358.7,"label":"搵 GET /api/missing 404 記錄"},{"after":32,"start":364.185,"end":388.19,"label":"返網頁改 /api/status，再讀核對200","steps":[{"start":364.185,"end":370.185,"label":"返網頁"},{"start":370.185,"end":380.185,"label":"「請求路徑」改/api/status"},{"start":380.185,"end":384.185,"label":"撳「讀狀態」"},{"start":384.185,"end":388.19,"label":"核對HTTP200"}]},{"after":33,"start":390.35,"end":400.39,"label":"若連唔到，返終端睇有冇停"},{"after":36,"start":405.825,"end":585.838333,"label":"選修：改 wrangler.json 嘅 name 為獨立名稱；npx wrangler login 登入授權，再 npx wrangler deploy，等部署完成","steps":[{"start":405.825,"end":435.825,"label":"選修：改wrangler.json嘅name為獨立名稱"},{"start":435.825,"end":445.825,"label":"選修：輸入npx wrangler login"},{"start":445.825,"end":505.825,"label":"選修：完成登入授權"},{"start":505.825,"end":515.825,"label":"選修：輸入npx wrangler deploy"},{"start":515.825,"end":585.838333,"label":"選修：等部署完成"}]},{"after":37,"start":587.188333,"end":642.225,"label":"選修：開輸出嘅公開網址，重試 /api/status 200 同 /api/missing 404","steps":[{"start":587.188333,"end":602.188333,"label":"選修：開輸出嘅公開網址"},{"start":602.188333,"end":610.188333,"label":"選修：「請求路徑」填/api/status"},{"start":610.188333,"end":614.188333,"label":"選修：撳「讀狀態」"},{"start":614.188333,"end":622.188333,"label":"選修：核對HTTP200"},{"start":622.188333,"end":630.188333,"label":"選修：「請求路徑」改/api/missing"},{"start":630.188333,"end":634.188333,"label":"選修：撳「讀狀態」"},{"start":634.188333,"end":642.225,"label":"選修：核對HTTP404"}]},{"after":38,"start":643.93,"end":708.948333,"label":"選修：另開終端執行 npx wrangler tail，等連接，再撳「讀狀態」核對遠端日誌","steps":[{"start":643.93,"end":653.93,"label":"選修：另開終端"},{"start":653.93,"end":663.93,"label":"選修：輸入npx wrangler tail"},{"start":663.93,"end":688.93,"label":"選修：等連接完成"},{"start":688.93,"end":696.93,"label":"選修：返公開頁撳「讀狀態」"},{"start":696.93,"end":708.948333,"label":"選修：返終端核對遠端日誌"}]}]</script>
+      </section>
+      <aside class="guide-column" aria-label="課堂快捷工具">
+        <div class="guide-card"><span class="small-label">本課成果</span><h2>做到目標先撳完成</h2><p>完成本機實作後，能令請求路徑吻合並看到 HTTP 200、畫面顯示「後台正常／版本 1」、Network 回應含 ok: true；亦能故意觸發 HTTP 404、喺回應及終端機日誌核對，然後修正。選修部署者再用公開網址重做測試。</p>
+          <a class="button practice-download" href="../practice/07.zip" download>下載第 07 課練習包 ↓</a>
+          <p class="fineprint">先下載並解壓；唔好喺 ZIP 預覽內改。片長唔等於完成時間，跟做可以分段。</p>
+          <nav class="guide-nav" aria-label="今課快速跳轉"><a href="#prepare" data-step-link aria-current="step">01 · 先準備</a><a href="#watch" data-step-link>02 · 睇片</a><a href="#steps" data-step-link>03 · 跟住做</a><a href="#check" data-step-link>04 · 核對</a></nav>
+        </div>
+      </aside>
+      <section class="lesson-section" id="prepare" data-current-step data-step-title="先準備：睇清楚設備和課前條件" aria-labelledby="prepare-title">
+        <span class="small-label">開工前 10 秒</span><h2 id="prepare-title">先準備好</h2><div class="risk-card"><strong>先核對版本和網址</strong><p>本機 Worker／API 練習需 Node.js 22 或以上。成功路徑應回 200；錯誤路徑應回 404。localhost 只喺目前呢部電腦用到。</p></div>
+        <p class="step-help">本課練習包：<a href="../practice/07.zip" download>下載第 07 課 ZIP ↓</a>。ZIP 係壓縮包，要先解壓縮，先可以操作入面檔案。</p>
+      </section>
+      <section class="lesson-section" id="steps" data-current-step data-step-title="跟住做：逐項完成並核對結果" aria-labelledby="steps-title">
+        <span class="small-label">STEP BY STEP</span><h2 id="steps-title">跟住做 · 6 個小步驟</h2><ol class="step-list"><li id="step-01"><span>下載並解壓本課練習 ZIP，複製 starter 作自己工作副本，先開「由呢度開始.txt」；finished 只供對照。需用電腦操作，手機主要用來睇片或最後驗收。</span></li> <li id="step-02"><span>檢查 Node.js 版本至少 22，準備 npm；在練習資料夾終端機執行 npm install，再執行 npm run dev，開終端機提供嘅本機網址並保持終端機運行。</span></li> <li id="step-03"><span>在練習頁撳「讀狀態」；起步版預期因後台路徑錯誤而回 HTTP 404。編輯 src/worker.js，將 /api/state 改為 /api/status，儲存後再讀取，預期 HTTP 200、顯示「後台正常」及版本 1。</span></li> <li id="step-04"><span>用瀏覽器開發者工具 Network 面板核對 GET /api/status、狀態碼 200 及 Response/Preview 內 ok: true；同時在終端機核對類似 GET /api/status 200 嘅記錄。</span></li> <li id="step-05"><span>將前台請求路徑改為 /api/missing 再讀取，預期 HTTP 404，回應含 error: Not found，終端機亦有該路徑及 404；改回 /api/status 後應恢復 200。</span></li> <li id="step-06"><span>按 Ctrl+C 停止本機後台測試連線失敗，再 npm run dev 重啟並重新整理頁面。選修部署者按指示設定獨立 Worker 名稱、登入授權、部署並用公開 HTTPS 網址重測；要查看遠端日誌則另開終端機執行 npx wrangler tail。</span></li></ol>
+      </section>
+      <section class="lesson-section lesson-check" id="check" data-current-step data-step-title="自我核對：確認學到的結果" aria-labelledby="check-title">
+        <span class="small-label">自己試一次</span><h2 id="check-title">自我核對</h2><p>完成本機實作後，能令請求路徑吻合並看到 HTTP 200、畫面顯示「後台正常／版本 1」、Network 回應含 ok: true；亦能故意觸發 HTTP 404、喺回應及終端機日誌核對，然後修正。選修部署者再用公開網址重做測試。</p><p class="tip"><strong>卡住時：</strong>返到上面對照今課步驟，先核對你有冇喺正確檔案操作、儲存後有冇重新整理，以及畫面上實際答案。</p>
+        <button class="button" type="button" data-mark-complete aria-pressed="false">標記本課已完成</button><p id="saveNote" role="status" aria-live="polite">完成進度只存喺呢個瀏覽器；如果無法儲存，記低課號就得。</p>
+      </section>
+      <section class="lesson-section course-details" id="details" aria-labelledby="details-title">
+        <span class="small-label">按需要展開</span><h2 id="details-title">名詞白話解釋、細節與原始參考</h2>
+        <details class="explain"><summary>本課 13 個名詞白話解釋</summary><ul><li>前台／後台：前台係使用者看到及操作嘅網頁；後台係接收請求、處理後再回覆嘅程式。</li>
+<li>API（程式接口）：兩個程式約定點樣提出問題及回覆嘅方式。</li>
+<li>路徑（request path）：網址中用來指向某項功能嘅部分，例如 /api/status。</li>
+<li>HTTP 200／404：200 代表請求成功；404 代表指定位置找不到。</li>
+<li>Node.js／npm：Node.js 用來執行本課後台程式；npm 係隨 Node 安裝、用來安裝所需工具嘅程式。</li>
+<li>Wrangler：用來本機測試及部署 Cloudflare Workers 嘅工具。</li>
+<li>Worker／Cloudflare Workers：本課使用嘅 Cloudflare 後台程式服務。</li>
+<li>localhost／本機網址：只在自己電腦上使用嘅測試網址，唔係朋友可直接開嘅公開網址。</li>
+<li>Network／開發者工具：瀏覽器內查看網絡請求、狀態碼及回應內容嘅工具面板。</li>
+<li>JSON：程式常用嘅結構化資料格式，本課會檢查 ok、version 或 error 等欄位。</li>
+<li>日誌（logs）：記錄程式收到嘅請求及處理結果嘅資料。</li>
+<li>no-cors：會令程式無法讀取回應內容嘅請求模式；課程提醒唔好用佢遮掩問題。</li>
+<li>workers.dev：部署 Worker 時可用嘅 Cloudflare 子網域，不需要另買域名。</li></ul></details>
+        <details class="explain"><summary>進階限制與驗收細節</summary><ul><li>題目故意令 starter 後台路徑係 /api/state，而前台約定路徑係 /api/status；學員應修正 src/worker.js 後才由 404 變為 200，唔應叫學員改前台輸入格遷就錯誤後台。</li>
+<li>成功與失敗須同時以 HTTP 狀態碼和回應內容核實：成功係 200、ok: true、version: 1；錯誤路徑係 404、error: Not found。『有回覆』本身唔等於成功。</li>
+<li>本機測試要保持 npm run dev 終端機開啟；按 Ctrl+C 後連線會失敗。重啟後須重新整理頁面；本機測試不會自動部署上網。</li>
+<li>Node.js 需 22 或以上（清單列 22 或 24 LTS）。Windows/Mac 終端機操作有分別；如找不到 Network 面板，可用 Chrome 或 Edge。</li>
+<li>本機部分毋須 Cloudflare 帳戶，完成本機即可合格；部署屬選修。部署須用自己帳戶、選獨立且未使用嘅 Worker 名稱，避免更新現有服務；多帳戶要確認登入正確，停用時只刪自己呢個練習 Worker。</li>
+<li>本機網址不能作為公開測試證據；部署後須用公開 HTTPS 網址重做 200/404。遠端日誌要另開 npx wrangler tail。</li>
+<li>前台和後台在同一網址，毋須另設來源權限；不要加入 no-cors 掩蓋問題。日誌只記方法、路徑及狀態，不應記密碼或私人資料。</li>
+<li>練習 ZIP 如與課頁步驟有出入，以課頁為準；修改解壓後自己複製嘅檔案，不要直接在 ZIP 內改，finished 僅供對照。</li>
+<li>頁面列明本機測試不使用雲端配額；選修部署可用 Workers Free（每日 100,000 次請求，另有 CPU 限制），毋須買域名或升級，Paid 每帳戶每月最低 US$5；頁面標示資料核對日期為 2026-12-09。</li></ul></details>
+        <details class="explain"><summary>影片和頁內互動說明</summary><ul><li>練習頁嘅「讀狀態」按鈕按目前請求路徑向後台提出請求；預期回應不只看 HTTP 狀態碼，亦要核對回應內容。/api/status 回 200 與 ok: true、version: 1；/api/missing 回 404 與 Not found。</li>
+<li>本機終端機會顯示方法、路徑、狀態碼等請求記錄；本機伺服器停止時，前台會提示無法連線。重新啟動後須重新整理頁面。</li>
+<li>課頁影片提供繁體字幕；大字字幕隨影片播放位置、暫停或拖動時間條同步更新，另有「由頭睇（暫停）」及可展開嘅完整大字講稿。停用 JavaScript 時字幕不會同步，但仍可讀完整講稿。</li>
+<li>「標記本課已完成」會切換本課完成狀態並嘗試儲存瀏覽器進度；若瀏覽器無法儲存，頁面會提示記下課號。驗收要求學員自行保留三項證據，毋須提交任何人。</li>
+<li>選修部署後，公開網址可重做正確路徑 200 及錯誤路徑 404；遠端日誌須另開 npx wrangler tail 監看，並在測試時保持連線。</li></ul></details>
+        <details class="explain"><summary>本課官方延伸資料（可略過）</summary><ul><li><a href="https://nodejs.org/en/download" target="_blank" rel="noopener noreferrer">官方參考資料（nodejs.org）↗</a></li> <li><a href="https://developers.cloudflare.com/workers/local-development/" target="_blank" rel="noopener noreferrer">官方參考資料（developers.cloudflare.com）↗</a></li> <li><a href="https://developers.cloudflare.com/workers/wrangler/commands/" target="_blank" rel="noopener noreferrer">官方參考資料（developers.cloudflare.com）↗</a></li> <li><a href="https://developers.cloudflare.com/workers/observability/logs/real-time-logs/" target="_blank" rel="noopener noreferrer">官方參考資料（developers.cloudflare.com）↗</a></li> <li><a href="https://developers.cloudflare.com/workers/platform/pricing/" target="_blank" rel="noopener noreferrer">官方參考資料（developers.cloudflare.com）↗</a></li> <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch" target="_blank" rel="noopener noreferrer">官方參考資料（developer.mozilla.org）↗</a></li></ul></details>
+      </section>
+      <section class="lesson-section" id="next" data-current-step data-step-title="課程完成：決定繼續還是稍後再做" aria-labelledby="next-title">
+        <span class="small-label">完成後</span><h2 id="next-title">停喺度，或者接住學</h2><p>完成目標後，可以先標記本課；進度只會留在目前瀏覽器。也可以分幾次學，唔使一次做完。</p><nav class="lesson-nav"><a href="06.html"><small>上一課</small>第 06 課</a><a href="08.html"><small>下一步 · 按次序繼續</small>第 08 課 →</a></nav>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><a class="brand" href="../index.html"><img src="../assets/favicon.png" width="36" height="36" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a><span>香港廣東話 · 十課實作課</span><a href="../downloads/cloud-trio-course.zip">下載完整課程包</a></div></footer>
+</body>
+</html>

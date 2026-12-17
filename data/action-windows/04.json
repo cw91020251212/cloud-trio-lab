@@ -1,0 +1,350 @@
+[
+  {
+    "after": 1,
+    "start": 2.175,
+    "end": 14.181667,
+    "label": "喺 Desktop 揀自己公開練習庫"
+  },
+  {
+    "after": 3,
+    "start": 18.356667,
+    "end": 40.37,
+    "label": "核對 main 頂層有 index.html"
+  },
+  {
+    "after": 4,
+    "start": 42.205,
+    "end": 58.231667,
+    "label": "開 Settings，再入 Pages"
+  },
+  {
+    "after": 5,
+    "start": 59.481667,
+    "end": 69.52,
+    "label": "Source 揀 Deploy from a branch"
+  },
+  {
+    "after": 6,
+    "start": 71.485,
+    "end": 87.521667,
+    "label": "Branch 揀 main，目錄揀 /(root)",
+    "steps": [
+      {
+        "start": 71.485,
+        "end": 79.485,
+        "label": "Branch 揀 main"
+      },
+      {
+        "start": 79.485,
+        "end": 87.521667,
+        "label": "目錄揀 /(root)"
+      }
+    ]
+  },
+  {
+    "after": 7,
+    "start": 88.226667,
+    "end": 93.26,
+    "label": "撳 Save 儲存發布設定"
+  },
+  {
+    "after": 10,
+    "start": 103.205,
+    "end": 193.226667,
+    "label": "開 Actions 記錄，等部署成功，可能更耐",
+    "steps": [
+      {
+        "start": 103.205,
+        "end": 118.205,
+        "label": "開 Actions 部署記錄"
+      },
+      {
+        "start": 118.205,
+        "end": 193.226667,
+        "label": "等部署成功；可能超過呢段時間"
+      }
+    ]
+  },
+  {
+    "after": 11,
+    "start": 195.436667,
+    "end": 211.473333,
+    "label": "返 Settings，再入 Pages"
+  },
+  {
+    "after": 12,
+    "start": 212.608333,
+    "end": 220.623333,
+    "label": "撳 Visit site，等網站開啟"
+  },
+  {
+    "after": 16,
+    "start": 229.143333,
+    "end": 235.151667,
+    "label": "核對首頁顯示「份量計算機 v1」"
+  },
+  {
+    "after": 17,
+    "start": 237.341667,
+    "end": 282.36,
+    "label": "編輯 index.html：title、h1 嘅 v1 改 v2",
+    "steps": [
+      {
+        "start": 237.341667,
+        "end": 247.341667,
+        "label": "開 index.html，搵 title"
+      },
+      {
+        "start": 247.341667,
+        "end": 262.341667,
+        "label": "將 title 嘅 v1 改成 v2"
+      },
+      {
+        "start": 262.341667,
+        "end": 282.36,
+        "label": "搵 h1，將 v1 改成 v2"
+      }
+    ]
+  },
+  {
+    "after": 18,
+    "start": 283.15,
+    "end": 288.16,
+    "label": "儲存 index.html"
+  },
+  {
+    "after": 19,
+    "start": 288.9,
+    "end": 318.916667,
+    "label": "Desktop 核對改動，填「發布計算機 v2」，Commit to main",
+    "steps": [
+      {
+        "start": 288.9,
+        "end": 298.9,
+        "label": "返 Desktop 核對改動"
+      },
+      {
+        "start": 298.9,
+        "end": 310.9,
+        "label": "填「發布計算機 v2」"
+      },
+      {
+        "start": 310.9,
+        "end": 318.916667,
+        "label": "撳 Commit to main"
+      }
+    ]
+  },
+  {
+    "after": 20,
+    "start": 319.686667,
+    "end": 331.706667,
+    "label": "撳 Push origin，等推送完成",
+    "steps": [
+      {
+        "start": 319.686667,
+        "end": 323.686667,
+        "label": "撳 Push origin"
+      },
+      {
+        "start": 323.686667,
+        "end": 331.706667,
+        "label": "等推送完成"
+      }
+    ]
+  },
+  {
+    "after": 21,
+    "start": 333.221667,
+    "end": 353.223333,
+    "label": "返遠端 main，核對兩個標題係 v2",
+    "steps": [
+      {
+        "start": 333.221667,
+        "end": 341.221667,
+        "label": "返遠端 main"
+      },
+      {
+        "start": 341.221667,
+        "end": 353.223333,
+        "label": "核對兩個標題係 v2"
+      }
+    ]
+  },
+  {
+    "after": 23,
+    "start": 356.813333,
+    "end": 446.813333,
+    "label": "開今次 Actions 記錄，等部署成功，可能更耐",
+    "steps": [
+      {
+        "start": 356.813333,
+        "end": 371.813333,
+        "label": "開今次 Actions 部署記錄"
+      },
+      {
+        "start": 371.813333,
+        "end": 446.813333,
+        "label": "等部署成功；可能超過呢段時間"
+      }
+    ]
+  },
+  {
+    "after": 24,
+    "start": 448.698333,
+    "end": 460.726667,
+    "label": "開同一條 HTTPS 網址，核對 v2",
+    "steps": [
+      {
+        "start": 448.698333,
+        "end": 455.698333,
+        "label": "開同一條 HTTPS 網址"
+      },
+      {
+        "start": 455.698333,
+        "end": 460.726667,
+        "label": "核對顯示 v2"
+      }
+    ]
+  },
+  {
+    "after": 25,
+    "start": 461.766667,
+    "end": 473.775,
+    "label": "「人數」填 3，再撳「計算」",
+    "steps": [
+      {
+        "start": 461.766667,
+        "end": 469.766667,
+        "label": "「人數」填 3"
+      },
+      {
+        "start": 469.766667,
+        "end": 473.775,
+        "label": "撳「計算」"
+      }
+    ]
+  },
+  {
+    "after": 26,
+    "start": 475.325,
+    "end": 480.361667,
+    "label": "核對答案係 900 毫升"
+  },
+  {
+    "after": 27,
+    "start": 483.046667,
+    "end": 518.056667,
+    "label": "複製網站網址，傳畀另一部手機",
+    "steps": [
+      {
+        "start": 483.046667,
+        "end": 493.046667,
+        "label": "複製網站網址"
+      },
+      {
+        "start": 493.046667,
+        "end": 518.056667,
+        "label": "傳網址畀另一部手機"
+      }
+    ]
+  },
+  {
+    "after": 28,
+    "start": 519.586667,
+    "end": 549.615,
+    "label": "手機關 Wi-Fi，開流動數據再開連結",
+    "steps": [
+      {
+        "start": 519.586667,
+        "end": 527.586667,
+        "label": "手機關 Wi-Fi"
+      },
+      {
+        "start": 527.586667,
+        "end": 535.586667,
+        "label": "手機開流動數據"
+      },
+      {
+        "start": 535.586667,
+        "end": 549.615,
+        "label": "手機開收到嘅連結"
+      }
+    ]
+  },
+  {
+    "after": 29,
+    "start": 552.58,
+    "end": 574.615,
+    "label": "手機核對 v2；填 3、撳計算，核對 900",
+    "steps": [
+      {
+        "start": 552.58,
+        "end": 557.58,
+        "label": "手機核對顯示 v2"
+      },
+      {
+        "start": 557.58,
+        "end": 564.58,
+        "label": "手機「人數」填 3"
+      },
+      {
+        "start": 564.58,
+        "end": 568.58,
+        "label": "手機撳「計算」"
+      },
+      {
+        "start": 568.58,
+        "end": 574.615,
+        "label": "手機核對答案係 900"
+      }
+    ]
+  },
+  {
+    "after": 31,
+    "start": 578.7,
+    "end": 613.71,
+    "label": "首頁搵唔到：查 main、/(root)、頂層 index.html",
+    "steps": [
+      {
+        "start": 578.7,
+        "end": 588.7,
+        "label": "首頁搵唔到先查：Branch 係 main"
+      },
+      {
+        "start": 588.7,
+        "end": 598.7,
+        "label": "首頁搵唔到先查：目錄係 /(root)"
+      },
+      {
+        "start": 598.7,
+        "end": 613.71,
+        "label": "首頁搵唔到先查：頂層有 index.html"
+      }
+    ]
+  },
+  {
+    "after": 33,
+    "start": 616.38,
+    "end": 646.405,
+    "label": "仲係舊版：查 Push 同對應部署狀態",
+    "steps": [
+      {
+        "start": 616.38,
+        "end": 628.38,
+        "label": "仲係舊版先查：Push 狀態"
+      },
+      {
+        "start": 628.38,
+        "end": 646.405,
+        "label": "仲係舊版先查：對應部署狀態"
+      }
+    ]
+  },
+  {
+    "after": 34,
+    "start": 647.36,
+    "end": 652.396667,
+    "label": "部署成功後重新整理網站"
+  }
+]

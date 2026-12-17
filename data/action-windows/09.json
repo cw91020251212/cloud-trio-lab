@@ -1,0 +1,481 @@
+[
+  {
+    "after": 1,
+    "start": 1.48,
+    "end": 181.505,
+    "label": "解壓09.zip、讀指引；複製starter，入資料夾執行python3 -m http.server 8099；開http://localhost:8099",
+    "steps": [
+      {
+        "start": 1.48,
+        "end": 26.48,
+        "label": "解壓09.zip"
+      },
+      {
+        "start": 26.48,
+        "end": 61.48,
+        "label": "讀練習指引"
+      },
+      {
+        "start": 61.48,
+        "end": 101.48,
+        "label": "複製starter到自己練習資料夾"
+      },
+      {
+        "start": 101.48,
+        "end": 126.48,
+        "label": "喺該資料夾開終端"
+      },
+      {
+        "start": 126.48,
+        "end": 151.48,
+        "label": "輸入python3 -m http.server 8099"
+      },
+      {
+        "start": 151.48,
+        "end": 181.505,
+        "label": "開http://localhost:8099"
+      }
+    ]
+  },
+  {
+    "after": 2,
+    "start": 182.71,
+    "end": 186.73,
+    "label": "撳「頁內提示」"
+  },
+  {
+    "after": 3,
+    "start": 188.085,
+    "end": 193.095,
+    "label": "確認見到「試煲湯：頁內提示」"
+  },
+  {
+    "after": 9,
+    "start": 204.095,
+    "end": 384.125,
+    "label": "有測試站先做：Ctrl+C停伺服器，複製完整finished到新資料夾；上載自己HTTPS站，等部署完成",
+    "steps": [
+      {
+        "start": 204.095,
+        "end": 214.095,
+        "label": "有測試站先做：Ctrl+C停伺服器"
+      },
+      {
+        "start": 214.095,
+        "end": 259.095,
+        "label": "有測試站先做：複製完整finished到新資料夾"
+      },
+      {
+        "start": 259.095,
+        "end": 314.095,
+        "label": "有測試站先做：上載自己HTTPS站"
+      },
+      {
+        "start": 314.095,
+        "end": 384.125,
+        "label": "有測試站先做：等部署完成"
+      }
+    ]
+  },
+  {
+    "after": 10,
+    "start": 385.91,
+    "end": 420.925,
+    "label": "開自己站嘅firebase-messaging-sw.js；確認係JavaScript，唔係404或HTML",
+    "steps": [
+      {
+        "start": 385.91,
+        "end": 405.91,
+        "label": "開自己站嘅firebase-messaging-sw.js"
+      },
+      {
+        "start": 405.91,
+        "end": 420.925,
+        "label": "確認係JavaScript，唔係404或HTML"
+      }
+    ]
+  },
+  {
+    "after": 15,
+    "start": 433.505,
+    "end": 563.541667,
+    "label": "有Firebase先做：選自己測試專案；Project settings→Cloud Messaging→Web configuration→Web Push certificates→Generate Key Pair；只複製公鑰入config.js嘅vapidPublicKey並儲存",
+    "steps": [
+      {
+        "start": 433.505,
+        "end": 453.505,
+        "label": "有Firebase先做：選自己測試專案"
+      },
+      {
+        "start": 453.505,
+        "end": 478.505,
+        "label": "有Firebase先做：Project settings→Cloud Messaging→Web configuration→Web Push certificates"
+      },
+      {
+        "start": 478.505,
+        "end": 498.505,
+        "label": "有Firebase先做：撳Generate Key Pair"
+      },
+      {
+        "start": 498.505,
+        "end": 513.505,
+        "label": "有Firebase先做：只複製公鑰"
+      },
+      {
+        "start": 513.505,
+        "end": 553.505,
+        "label": "有Firebase先做：貼入config.js嘅vapidPublicKey"
+      },
+      {
+        "start": 553.505,
+        "end": 563.541667,
+        "label": "有Firebase先做：儲存config.js"
+      }
+    ]
+  },
+  {
+    "after": 22,
+    "start": 580.711667,
+    "end": 820.711667,
+    "label": "Project settings→General→Your apps加入Web App；將自己公開配置填config.js嘅firebase五欄，保留公鑰；儲存再部署，等完成後重開自己HTTPS頁",
+    "steps": [
+      {
+        "start": 580.711667,
+        "end": 625.711667,
+        "label": "Project settings→General→Your apps，加入Web App"
+      },
+      {
+        "start": 625.711667,
+        "end": 650.711667,
+        "label": "複製自己Web App嘅公開配置"
+      },
+      {
+        "start": 650.711667,
+        "end": 665.711667,
+        "label": "開config.js，firebase嘅apiKey填自己公開配置值"
+      },
+      {
+        "start": 665.711667,
+        "end": 680.711667,
+        "label": "authDomain填自己公開配置值"
+      },
+      {
+        "start": 680.711667,
+        "end": 695.711667,
+        "label": "projectId填自己公開配置值"
+      },
+      {
+        "start": 695.711667,
+        "end": 710.711667,
+        "label": "messagingSenderId填自己公開配置值"
+      },
+      {
+        "start": 710.711667,
+        "end": 725.711667,
+        "label": "appId填自己公開配置值；保留vapidPublicKey公鑰"
+      },
+      {
+        "start": 725.711667,
+        "end": 735.711667,
+        "label": "儲存config.js"
+      },
+      {
+        "start": 735.711667,
+        "end": 755.711667,
+        "label": "重新部署"
+      },
+      {
+        "start": 755.711667,
+        "end": 800.711667,
+        "label": "等部署完成"
+      },
+      {
+        "start": 800.711667,
+        "end": 820.711667,
+        "label": "重開自己HTTPS頁"
+      }
+    ]
+  },
+  {
+    "after": 23,
+    "start": 822.376667,
+    "end": 827.408333,
+    "label": "已配置先撳「啟用通知」"
+  },
+  {
+    "after": 24,
+    "start": 829.503333,
+    "end": 854.511667,
+    "label": "願意先選「允許」；等登記完成，睇本機token文字格或錯誤",
+    "steps": [
+      {
+        "start": 829.503333,
+        "end": 837.503333,
+        "label": "願意先選「允許」"
+      },
+      {
+        "start": 837.503333,
+        "end": 847.503333,
+        "label": "等通知登記完成"
+      },
+      {
+        "start": 847.503333,
+        "end": 854.511667,
+        "label": "睇本機token文字格或錯誤"
+      }
+    ]
+  },
+  {
+    "after": 25,
+    "start": 855.766667,
+    "end": 910.766667,
+    "label": "只複製token去自己Console：開DevOps & Engagement→Messaging，新建Notifications測試訊息",
+    "steps": [
+      {
+        "start": 855.766667,
+        "end": 870.766667,
+        "label": "只複製token去自己Console"
+      },
+      {
+        "start": 870.766667,
+        "end": 890.766667,
+        "label": "開DevOps & Engagement→Messaging"
+      },
+      {
+        "start": 890.766667,
+        "end": 910.766667,
+        "label": "新建Notifications測試訊息"
+      }
+    ]
+  },
+  {
+    "after": 27,
+    "start": 913.821667,
+    "end": 968.853333,
+    "label": "另用已配置但未授權環境：撳「啟用通知」選拒絕；再按確認冇重問，撳頁內提示確認仍可用",
+    "steps": [
+      {
+        "start": 913.821667,
+        "end": 928.821667,
+        "label": "另開已配置但未授權環境"
+      },
+      {
+        "start": 928.821667,
+        "end": 940.821667,
+        "label": "撳「啟用通知」，選拒絕"
+      },
+      {
+        "start": 940.821667,
+        "end": 952.821667,
+        "label": "再撳「啟用通知」，確認冇重問"
+      },
+      {
+        "start": 952.821667,
+        "end": 958.821667,
+        "label": "撳「頁內提示」"
+      },
+      {
+        "start": 958.821667,
+        "end": 968.853333,
+        "label": "確認頁內提示仍可用"
+      }
+    ]
+  },
+  {
+    "after": 28,
+    "start": 971.128333,
+    "end": 981.166667,
+    "label": "返原本已登記真機，保持測試頁喺前景"
+  },
+  {
+    "after": 30,
+    "start": 985.396667,
+    "end": 1050.423333,
+    "label": "Console填測試訊息「試煲湯」；Send test message→Add an FCM registration token貼token→Test",
+    "steps": [
+      {
+        "start": 985.396667,
+        "end": 1005.396667,
+        "label": "Console填測試訊息「試煲湯」"
+      },
+      {
+        "start": 1005.396667,
+        "end": 1017.396667,
+        "label": "撳Send test message"
+      },
+      {
+        "start": 1017.396667,
+        "end": 1042.396667,
+        "label": "喺Add an FCM registration token貼token"
+      },
+      {
+        "start": 1042.396667,
+        "end": 1050.423333,
+        "label": "撳Test"
+      }
+    ]
+  },
+  {
+    "after": 31,
+    "start": 1051.663333,
+    "end": 1071.681667,
+    "label": "睇真機頁內有冇「前景收到」；未收到唔記成功"
+  },
+  {
+    "after": 32,
+    "start": 1074.086667,
+    "end": 1084.101667,
+    "label": "真機切去另一個App，唔強制停止瀏覽器"
+  },
+  {
+    "after": 33,
+    "start": 1084.801667,
+    "end": 1104.833333,
+    "label": "喺Console再按Send test message→Test，送多條「試煲湯」",
+    "steps": [
+      {
+        "start": 1084.801667,
+        "end": 1094.801667,
+        "label": "喺Console再撳Send test message"
+      },
+      {
+        "start": 1094.801667,
+        "end": 1104.833333,
+        "label": "撳Test，送多條「試煲湯」"
+      }
+    ]
+  },
+  {
+    "after": 34,
+    "start": 1105.748333,
+    "end": 1125.753333,
+    "label": "睇真機系統通知；等送達，冇顯示就留未測"
+  },
+  {
+    "after": 36,
+    "start": 1127.918333,
+    "end": 1147.941667,
+    "label": "睇Console結果；開驗收記錄.txt，接受只記「服務接受」",
+    "steps": [
+      {
+        "start": 1127.918333,
+        "end": 1135.918333,
+        "label": "睇Console結果"
+      },
+      {
+        "start": 1135.918333,
+        "end": 1141.918333,
+        "label": "開驗收記錄.txt"
+      },
+      {
+        "start": 1141.918333,
+        "end": 1147.941667,
+        "label": "服務接受就只記「服務接受」"
+      }
+    ]
+  },
+  {
+    "after": 38,
+    "start": 1150.861667,
+    "end": 1168.898333,
+    "label": "真機真係顯示先記「背景測試成功」"
+  },
+  {
+    "after": 40,
+    "start": 1171.653333,
+    "end": 1196.67,
+    "label": "iPhone未加先做：Safari開自己HTTPS站，分享→加至主畫面→加入",
+    "steps": [
+      {
+        "start": 1171.653333,
+        "end": 1183.653333,
+        "label": "iPhone未加先做：Safari開自己HTTPS站"
+      },
+      {
+        "start": 1183.653333,
+        "end": 1196.67,
+        "label": "iPhone未加先做：分享→加至主畫面→加入"
+      }
+    ]
+  },
+  {
+    "after": 41,
+    "start": 1197.655,
+    "end": 1202.655,
+    "label": "iPhone由新主畫面圖示開，唔用普通Safari分頁"
+  },
+  {
+    "after": 43,
+    "start": 1207.74,
+    "end": 1287.746667,
+    "label": "iPhone新開App未啟用先按掣同意；收唔到先查通知權限、接收檔路徑及scope、專注模式",
+    "steps": [
+      {
+        "start": 1207.74,
+        "end": 1227.74,
+        "label": "iPhone新開App未啟用先按掣同意"
+      },
+      {
+        "start": 1227.74,
+        "end": 1247.74,
+        "label": "收唔到先查：通知權限"
+      },
+      {
+        "start": 1247.74,
+        "end": 1272.74,
+        "label": "收唔到先查：接收檔路徑及scope"
+      },
+      {
+        "start": 1272.74,
+        "end": 1287.746667,
+        "label": "收唔到先查：專注模式"
+      }
+    ]
+  },
+  {
+    "after": 46,
+    "start": 1292.121667,
+    "end": 1362.153333,
+    "label": "驗收記錄填手機型號、系統版本、瀏覽器、日期同實收時刻；儲存",
+    "steps": [
+      {
+        "start": 1292.121667,
+        "end": 1307.121667,
+        "label": "驗收記錄填手機型號"
+      },
+      {
+        "start": 1307.121667,
+        "end": 1327.121667,
+        "label": "填系統版本同瀏覽器"
+      },
+      {
+        "start": 1327.121667,
+        "end": 1352.121667,
+        "label": "填日期同實收時刻"
+      },
+      {
+        "start": 1352.121667,
+        "end": 1362.153333,
+        "label": "儲存驗收記錄"
+      }
+    ]
+  },
+  {
+    "after": 47,
+    "start": 1363.453333,
+    "end": 1378.46,
+    "label": "冇真機或未配置，相關驗收填「未測」並儲存",
+    "steps": [
+      {
+        "start": 1363.453333,
+        "end": 1373.453333,
+        "label": "冇真機或未配置：相關驗收填「未測」"
+      },
+      {
+        "start": 1373.453333,
+        "end": 1378.46,
+        "label": "儲存驗收記錄"
+      }
+    ]
+  }
+]

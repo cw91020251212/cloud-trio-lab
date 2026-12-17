@@ -1,0 +1,327 @@
+{
+  "base_url": "https://cloud-trio-lab-preview.butter-day.workers.dev",
+  "checked_at": "2026-12-17T15:47:51.783309+08:00",
+  "client": "curl default",
+  "description": "Direct HTTP checks only; not browser playback or complete large ZIP download.",
+  "results": [
+    {
+      "kind": "page",
+      "path": "/",
+      "status": 200,
+      "received_bytes": 9757,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/resources.html",
+      "status": 200,
+      "received_bytes": 9133,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/share.html",
+      "status": 200,
+      "received_bytes": 6113,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/01.html",
+      "status": 200,
+      "received_bytes": 28225,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/02.html",
+      "status": 200,
+      "received_bytes": 27391,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/03.html",
+      "status": 200,
+      "received_bytes": 36459,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/04.html",
+      "status": 200,
+      "received_bytes": 30868,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/05.html",
+      "status": 200,
+      "received_bytes": 35738,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/06.html",
+      "status": 200,
+      "received_bytes": 30244,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/07.html",
+      "status": 200,
+      "received_bytes": 32831,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/08.html",
+      "status": 200,
+      "received_bytes": 37137,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/09.html",
+      "status": 200,
+      "received_bytes": 41580,
+      "expected": true
+    },
+    {
+      "kind": "page",
+      "path": "/lessons/10.html",
+      "status": 200,
+      "received_bytes": 28831,
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/01.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/2891595",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/02.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/2718597",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/03.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/5853907",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/04.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/4635083",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/05.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/6469991",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/06.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/4228103",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/07.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/5477758",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/08.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/6647297",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/09.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/9395717",
+      "expected": true
+    },
+    {
+      "kind": "video_range",
+      "path": "/media/10.mp4",
+      "status": 206,
+      "received_bytes": 16,
+      "content_range": "bytes 0-15/5992890",
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/01.vtt",
+      "status": 200,
+      "received_bytes": 2808,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/02.vtt",
+      "status": 200,
+      "received_bytes": 2443,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/03.vtt",
+      "status": 200,
+      "received_bytes": 2530,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/04.vtt",
+      "status": 200,
+      "received_bytes": 2201,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/05.vtt",
+      "status": 200,
+      "received_bytes": 2341,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/06.vtt",
+      "status": 200,
+      "received_bytes": 2434,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/07.vtt",
+      "status": 200,
+      "received_bytes": 2566,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/08.vtt",
+      "status": 200,
+      "received_bytes": 2453,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/09.vtt",
+      "status": 200,
+      "received_bytes": 3052,
+      "expected": true
+    },
+    {
+      "kind": "caption",
+      "path": "/media/10.vtt",
+      "status": 200,
+      "received_bytes": 2097,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/01.zip",
+      "status": 200,
+      "received_bytes": 11121,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/02.zip",
+      "status": 200,
+      "received_bytes": 13937,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/03.zip",
+      "status": 200,
+      "received_bytes": 14632,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/04.zip",
+      "status": 200,
+      "received_bytes": 14571,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/05.zip",
+      "status": 200,
+      "received_bytes": 19350,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/06.zip",
+      "status": 200,
+      "received_bytes": 19503,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/07.zip",
+      "status": 200,
+      "received_bytes": 56424,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/08.zip",
+      "status": 200,
+      "received_bytes": 59537,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/09.zip",
+      "status": 200,
+      "received_bytes": 28102,
+      "expected": true
+    },
+    {
+      "kind": "practice",
+      "path": "/practice/10.zip",
+      "status": 200,
+      "received_bytes": 38231,
+      "expected": true
+    },
+    {
+      "kind": "course_zip_head",
+      "path": "/downloads/cloud-trio-course.zip",
+      "status": 200,
+      "received_bytes": 0,
+      "content_length": "59342478",
+      "expected": true
+    }
+  ]
+}

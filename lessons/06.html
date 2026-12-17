@@ -1,35 +1,191 @@
-<!DOCTYPE html>
-<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第06課：記低資料，自己備份｜雲端搭檔 Cloud Trio Lab</title><meta name="description" content="試吓閂咗網頁再開，睇吓資料仲喺唔喺度；再另存一份備份，親手試一次清空同還原。"><meta name="theme-color" content="#fffdf6"><meta property="og:locale" content="zh_HK"><meta property="og:site_name" content="雲端搭檔 Cloud Trio Lab"><meta property="og:type" content="website"><meta property="og:title" content="第06課：記低資料，自己備份｜雲端搭檔"><meta property="og:description" content="試吓閂咗網頁再開，睇吓資料仲喺唔喺度；再另存一份備份，親手試一次清空同還原。"><link rel="manifest" href="../manifest.webmanifest?brand=8cb86164195b"><link rel="canonical" href="https://cw91020251212.github.io/cloud-trio-lab/lessons/06.html"><meta property="og:url" content="https://cw91020251212.github.io/cloud-trio-lab/lessons/06.html"><meta property="og:image" content="https://cw91020251212.github.io/cloud-trio-lab/assets/whatsapp-course.jpg?brand=99b97b7afd17"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="雲端搭檔 / CLOUD TRIO LAB 品牌分享圖"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="第06課：記低資料，自己備份｜雲端搭檔"><meta name="twitter:description" content="試吓閂咗網頁再開，睇吓資料仲喺唔喺度；再另存一份備份，親手試一次清空同還原。"><meta name="twitter:image" content="https://cw91020251212.github.io/cloud-trio-lab/assets/whatsapp-course.jpg?brand=99b97b7afd17"><link rel="icon" href="../assets/favicon.png?brand=8cb86164195b"><link rel="apple-touch-icon" href="../assets/icon-192.png?brand=8cb86164195b"><link rel="stylesheet" href="../assets/site.css?v=20261216"><link rel="stylesheet" href="../assets/reader-v2.css?scale=3"><link rel="stylesheet" href="../assets/course-reading-v2.css?scale=3"><script src="../assets/reader-v2.js?scale=3"></script><script defer src="../assets/site.js?v=20261216"></script><link rel="stylesheet" href="../assets/studio.css?brand=8cb86164195b"><script type="application/json" id="lesson-action-windows">[{"after":2,"start":4.63,"end":264.646667,"label":"\u7167README\u555f\u52d5\u4f3a\u670d\u5668\u3001\u88dcTODO 1\u53ca2\uff0c\u5132\u5b58\u4e26\u958bhttp://localhost:8066/","steps":[{"start":4.63,"end":24.63,"label":"\u7167README\u55bastarter\u958b\u7d42\u7aef"},{"start":24.63,"end":54.63,"label":"Windows\u8dd1py -m http.server 8066 --bind 127.0.0.1\uff1bMac/Linux\u8dd1python3 -m http.server 8066 --bind 127.0.0.1"},{"start":54.63,"end":79.63,"label":"\u7528\u7d14\u6587\u5b57\u7de8\u8f2f\u5668\u958bapp.js\uff0c\u6435TODO 1"},{"start":79.63,"end":159.63,"label":"\u5f9efinished/app.js\u8907\u88fdBlob\u4e0b\u8f09\u6b65\u9a5f\uff0c\u53d6\u4ee3TODO 1\u5605throw\u55f0\u884c"},{"start":159.63,"end":224.63,"label":"\u6435TODO 2\uff0c\u5c07throw\u55f0\u884c\u6539\u6210localStorage.removeItem(KEY);"},{"start":224.63,"end":234.63,"label":"\u5132\u5b58app.js"},{"start":234.63,"end":264.646667,"label":"\u958bhttp://localhost:8066/\uff1b\u4fdd\u6301\u4f3a\u670d\u5668\u958b\u4f4f"}]},{"after":3,"start":266.026667,"end":276.466667,"label":"\u6435\u8a18\u9304\u683c\uff0c\u8f38\u5165\u8a66\u7172\u6e6f","caption":"\u8f38\u5165\u8a66\u7172\u6e6f\uff0c"},{"after":3,"start":277.351667,"end":282.373333,"label":"\u64b3\u5132\u5b58","caption":"\u8f38\u5165\u8a66\u7172\u6e6f\uff0c\u64b3\u5132\u5b58\uff0c"},{"after":4,"start":283.493333,"end":288.498333,"label":"\u91cd\u65b0\u6574\u7406\u7df4\u7fd2\u9801"},{"after":6,"start":291.778333,"end":296.816667,"label":"\u6838\u5c0d\u91cd\u6574\u5f8c\u4ecd\u6709\u300c\u8a66\u7172\u6e6f\u300d"},{"after":9,"start":301.606667,"end":306.608333,"label":"\u64b3\u300c\u532f\u51fa\u5099\u4efd\u300d\uff0c\u7b49\u4e0b\u8f09"},{"after":10,"start":308.588333,"end":322.606667,"label":"\u958b\u4e0b\u8f09\u8cc7\u6599\u593e\uff0c\u6435soup-backup.json"},{"after":11,"start":324.211667,"end":339.216667,"label":"\u7528\u7d14\u6587\u5b57\u7de8\u8f2f\u5668\u958b\u5099\u4efd\u6a94"},{"after":12,"start":341.011667,"end":351.016667,"label":"\u6838\u5c0dversion\u4fc21\u3001note\u4fc2\u300c\u8a66\u7172\u6e6f\u300d"},{"after":23,"start":375.836667,"end":393.851667,"label":"\u8fd4\u7df4\u7fd2\u9801\uff0c\u64b3\u300c\u6e05\u7a7a\u672c\u8ab2\u300d\u4e26\u78ba\u8a8d","steps":[{"start":375.836667,"end":380.836667,"label":"\u8fd4\u7df4\u7fd2\u9801"},{"start":380.836667,"end":386.836667,"label":"\u64b3\u300c\u6e05\u7a7a\u672c\u8ab2\u300d"},{"start":386.836667,"end":393.851667,"label":"\u78ba\u8a8d\u6e05\u7a7a"}]},{"after":24,"start":395.551667,"end":405.566667,"label":"\u91cd\u65b0\u6574\u7406\uff0c\u6838\u5c0d\u986f\u793a\u300c\u672a\u6709\u8cc7\u6599\u300d","steps":[{"start":395.551667,"end":399.551667,"label":"\u91cd\u65b0\u6574\u7406\u7df4\u7fd2\u9801"},{"start":399.551667,"end":405.566667,"label":"\u6838\u5c0d\u986f\u793a\u300c\u672a\u6709\u8cc7\u6599\u300d"}]},{"after":25,"start":406.526667,"end":424.526667,"label":"\u64b3\u300c\u9078 JSON \u5099\u4efd\u300d\uff0c\u63c0\u4e0b\u8f09\u5605soup-backup.json","steps":[{"start":406.526667,"end":412.526667,"label":"\u64b3\u300c\u9078 JSON \u5099\u4efd\u300d"},{"start":412.526667,"end":424.526667,"label":"\u63c0\u4e0b\u8f09\u5605soup-backup.json"}]},{"after":26,"start":425.696667,"end":429.733333,"label":"\u64b3\u300c\u532f\u5165\u9084\u539f\u300d"},{"after":27,"start":431.473333,"end":441.476667,"label":"\u78ba\u8a8d\u8986\u84cb\u672c\u8ab2\u8a18\u9304\uff0c\u518d\u91cd\u65b0\u6574\u7406","steps":[{"start":431.473333,"end":437.473333,"label":"\u78ba\u8a8d\u8986\u84cb\u672c\u8ab2\u8a18\u9304"},{"start":437.473333,"end":441.476667,"label":"\u91cd\u65b0\u6574\u7406\u7df4\u7fd2\u9801"}]},{"after":28,"start":443.316667,"end":448.348333,"label":"\u6838\u5c0d\u9084\u539f\u5f8c\u898b\u8fd4\u300c\u8a66\u7172\u6e6f\u300d"},{"after":30,"start":451.428333,"end":486.435,"label":"\u63c0invalid-backup.json\u4e26\u532f\u5165\uff0c\u6838\u5c0d\u62d2\u7d55\u4e14\u300c\u8a66\u7172\u6e6f\u300d\u4ecd\u5728","steps":[{"start":451.428333,"end":466.428333,"label":"\u63c0invalid-backup.json"},{"start":466.428333,"end":472.428333,"label":"\u64b3\u300c\u532f\u5165\u9084\u539f\u300d"},{"start":472.428333,"end":479.428333,"label":"\u6838\u5c0d\u986f\u793a\u62d2\u7d55"},{"start":479.428333,"end":486.435,"label":"\u6838\u5c0d\u300c\u8a66\u7172\u6e6f\u300d\u4ecd\u5728"}]},{"after":31,"start":487.88,"end":499.896667,"label":"\u958b\u53e6\u4e00\u500b\u700f\u89bd\u5668\uff0c\u4fdd\u6301\u4f3a\u670d\u5668\u958b\u4f4f"},{"after":32,"start":501.116667,"end":523.156667,"label":"\u8f38\u5165http://localhost:8066/\u4e26\u958b\u555f"},{"after":33,"start":524.231667,"end":529.268333,"label":"\u6838\u5c0d\u65b0\u700f\u89bd\u5668\u986f\u793a\u300c\u672a\u6709\u8cc7\u6599\u300d"},{"after":34,"start":530.738333,"end":562.775,"label":"\u63c0\u4e0b\u8f09\u5099\u4efd\u3001\u532f\u5165\u4e26\u78ba\u8a8d\uff0c\u6838\u5c0d\u300c\u8a66\u7172\u6e6f\u300d","steps":[{"start":530.738333,"end":542.738333,"label":"\u63c0\u4e0b\u8f09\u5605soup-backup.json"},{"start":542.738333,"end":547.738333,"label":"\u64b3\u300c\u532f\u5165\u9084\u539f\u300d"},{"start":547.738333,"end":554.738333,"label":"\u78ba\u8a8d\u8986\u84cb\u672c\u8ab2\u8a18\u9304"},{"start":554.738333,"end":562.775,"label":"\u6838\u5c0d\u898b\u8fd4\u300c\u8a66\u7172\u6e6f\u300d"}]},{"after":36,"start":565.86,"end":577.86,"label":"\u5982\u8cc7\u6599\u5514\u898b\uff0c\u6838\u5c0d\u700f\u89bd\u5668\u53ca\u5b8c\u6574\u7db2\u5740"},{"after":37,"start":579.175,"end":584.211667,"label":"\u78ba\u8a8d\u7528\u4e00\u822c\u8996\u7a97\uff0c\u5514\u4fc2\u7121\u75d5\u6a21\u5f0f"}]</script></head>
-<body data-page="lessons/06.html"><a class="skip" href="#main">跳去內容</a><header><div class="wrap mast"><a class="brand" href="../index.html"><img src="../assets/icon-192.png?brand=8cb86164195b" width="43" height="43" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a><nav aria-label="主選單"><a href="../index.html#course">十課目錄</a><a href="../resources.html">工具手冊</a><a class="navshare" href="../share.html">分享教材 <span aria-hidden="true">↗</span></a></nav></div><div class="readbar" id="reading-controls" data-reader-toolbar hidden><div class="readbar-inner"><strong>文字大小</strong><div class="readchoices" role="group" aria-label="文字大小"><button type="button" data-reader-size="small" aria-pressed="false">細字</button><button type="button" data-reader-size="medium" aria-pressed="true">中字</button><button type="button" data-reader-size="large" aria-pressed="false">大字</button></div></div></div></header>
-<main id="main">
-<link rel="stylesheet" href="../assets/large-captions.css?pace=5cb2d569a3">
-<script defer src="../assets/large-captions.js?pace=5cb2d569a3"></script>
-<div class="wrap lesson-intro"><div class="crumb"><a href="../index.html#course">十課目錄</a> / 進階實作</div><div class="kicker">第 06 課</div><h1>記低資料，自己備份</h1><p class="lead">試吓閂咗網頁再開，睇吓資料仲喺唔喺度；再另存一份備份，親手試一次清空同還原。</p><ol class="lesson-path" aria-label="今課次序"><li><a href="#prep-download">1 準備</a></li><li><a href="#watch">2 睇片</a></li><li><a href="#steps">3 跟住做</a></li><li><a href="#check">4 驗收</a></li><li><a href="#next">5 下一課</a></li></ol></div>
-<div class="wrap study"><div class="bodycol">
-<p class="nowline" id="nowline"><span class="nowtag">而家</span> <span id="nowtext">先做 1 準備。做完：練習包解壓咗，見到「由呢度開始.txt」。</span></p><section class="lessonpart" id="prep-download"><div class="kicker">準備</div><h2>先下載，解壓，先開始</h2><p>要用電腦做呢課，手機主要用嚟睇片或者最後驗收。先撳下面下載練習包。</p><p><a class="btn blue" download href="../practice/06.zip">下載本課練習 ↓</a></p><p>下載後要解壓：Windows 喺 ZIP 上面撳右鍵，揀「解壓縮全部」；Mac 直接雙擊 ZIP。解壓後開「由呢度開始.txt」。唔好直接喺 ZIP 入面改檔案，要改解壓後複製出嚟嗰份。<code>starter</code> 係起步檔，<code>finished</code> 係完成檔作對照，唔好一開始就抄完成檔當自己做咗。</p><p><strong>如果 ZIP 入面嘅說明同本頁步驟唔同時，以本頁為準。</strong>睇片唔使一次睇晒：睇一小段，撳暫停，跟住做完嗰步，先再播。片入面示範嘅次序有時同跟住做唔同，驗收結果一樣就得，唔好以為自己做錯。</p></section>
-<section class="lessonpart terminal-primer" id="terminal-primer"><div class="kicker">準備</div><h2>第一次開終端機</h2><p>終端機係一個打字叫電腦做事嘅視窗。第 1 至 5 課唔使開。今課先會用。三格就係全程。</p><ol class="term-frames"><li><b>1 打開</b><div class="term-win" aria-hidden="true"><span>開</span><kbd>powershell</kbd></div><p>先下載解壓，再複製自己嗰份練習資料夾。Windows：開檔案總管，入到自己嗰份資料夾，撳上面條地址列，打 <code>powershell</code>，按 Enter。Mac：按 Command＋空格，打「終端機」，按 Return。</p></li><li><b>2 入資料夾</b><div class="term-win" aria-hidden="true"><span>入</span><kbd>cd ▭</kbd></div><p>Mac：打 <code>cd</code> 同一格空格，將自己嗰份資料夾拖入，按 Return，再打 <code>ls</code>。Windows 打 <code>dir</code>。要見到 <code>app.js</code> 同 <code>index.html</code>；見唔到即係入錯資料夾，停低唔好打下一句。</p></li><li><b>3 停低</b><div class="term-win" aria-hidden="true"><span>停</span><kbd>Ctrl+C</kbd></div><p>開咗本機伺服器之後，個窗要開住先有網頁；想停就按 Ctrl+C。Mac 都係 Control，唔係 Command。</p></li></ol><p><strong>先檢查 Python：</strong>喺終端機打 <code>python3 --version</code>（Windows 打唔到就試 <code>py --version</code>）。見到類似 <code>Python 3.x</code> 先算裝好；見到「搵唔到指令」就停低，先裝 Python 3，唔好繼續。</p><p>未裝 Python 3，就去 <a href="https://www.python.org/downloads/">python.org/downloads</a> 下載，揀最新穩定版，照預設安裝；畫面可能唔同，認住 Python 3 字樣。裝完閂咗終端機再開返，再打一次檢查句。見到 <code>Python 3.x</code> 先繼續；見到 Python 2 或者搵唔到指令，都唔好繼續。</p></section>
-<details class="lesson-primer" id="lesson-primer" open><summary id="primer-title">先睇呢啲名詞，成課都會用到</summary><dl><dt>瀏覽器本機儲存（localStorage）</dt><dd>網頁將資料放喺而家呢個瀏覽器。用同一部機但換另一個瀏覽器，亦唔會自動見到同一份資料。</dd><dt>純文字備份（JSON，全寫 JavaScript Object Notation）</dt><dd>撳「匯出」會得到一份按固定格式排好嘅文字檔，原本資料唔見時可用佢還原。備份冇加密，即係攞到份檔案嘅人都可以開嚟睇。</dd></dl></details>
-<section class="movie" id="watch"><div class="playcap"><span><i></i> 教學示範</span><span>跟做版 · 粵語旁白 / 繁體字幕 · 9:49</span></div><video id="lesson-video" controls playsinline preload="none" poster="../media/06.jpg" aria-label="第06課粵語教學" aria-describedby="caption-help"><source src="../media/06.mp4?pace=5cb2d569a3" type="video/mp4"><track kind="captions" label="繁體中文" srclang="zh-HK" src="../media/06.vtt?pace=5cb2d569a3"></video></section>
-<p class="afterwatch"><a href="#steps">下一步：跟住做 ↓</a><span>未下載就返上面「先下載，解壓，先開始」；下載咗就直接跟住做。</span><a class="btn blue" download href="../practice/06.zip">下載本課練習 ↓</a></p>
-<details class="watch-extras" id="watch-extras"><summary>字幕、講稿同下載條片</summary>
-<details class="large-captions">
-  <summary id="caption-heading">大字字幕 · 畫面已有，需要先打開</summary>
-  <p id="caption-help">用影片下方嘅播放掣。暫停或拉動時間條，大字字幕會跟住更新。想慢慢睇，撳下面嘅「睇完整大字講稿」。</p>
-  <div class="caption-tools">
-    <a id="caption-reading-controls" href="#reading-controls" hidden>調校全頁字體大小</a>
-    <button id="caption-reset" type="button" disabled>由頭睇（暫停）</button>
-  </div>
-  <p id="large-caption-text" class="large-caption-text" aria-live="off">先跟練習檔開本機網址，</p>
-  <noscript><p class="caption-fallback">未開 JavaScript，大字字幕唔會跟住條片。撳下面「睇完整大字講稿」就可以睇晒。</p></noscript>
-</details>
-<details class="more large-transcript" id="large-transcript"><summary>睇完整大字講稿</summary><div class="transcript-copy"><p>先跟練習檔開本機網址，</p><p>唔好直接雙擊個檔。</p><p>輸入試煲湯，撳儲存，</p><p>再重新整理。</p><p>見返同一句，</p><p>就證明呢個瀏覽器記低咗。</p><p>呢度只存假資料，</p><p>唔好放密碼。</p><p>而家撳匯出備份，</p><p>去下載資料夾搵返個檔。</p><p>用文字編輯器打開，</p><p>核對入面有試煲湯。</p><p>呢份備份係另外存低喺硬碟上嘅純文字檔，</p><p>用文字編輯器就睇到。</p><p>佢唔係雲端同步，</p><p>唔會自動傳去網上，</p><p>再喺其他裝置更新。</p><p>份檔嘅資料冇鎖住（即係未加密），</p><p>攞到個檔嘅人都可以睇到入面嘅資料。</p><p>唔好當佢係保險箱，</p><p>唔好隨便傳畀人。</p><p>確認備份喺度，</p><p>先撳清空本課。</p><p>重新整理應該冇資料。</p><p>揀返備份，</p><p>撳匯入還原，</p><p>確認覆蓋後再重整。</p><p>見返試煲湯先算成功。</p><p>錯格式會被拒絕，</p><p>唔會蓋走原本資料。</p><p>換另一個瀏覽器，</p><p>開同一條網址，</p><p>應該未有資料。</p><p>匯入備份先會見到。</p><p>資料唔見，</p><p>先查瀏覽器同網址有冇變，</p><p>亦避開無痕模式。</p><p>冇備份又清咗瀏覽資料，</p><p>就冇得靠呢課救返。</p></div></details>
-<script id="lesson-caption-cues" type="application/json">[{"start":0.43,"end":2.8,"text":"\u5148\u8ddf\u7df4\u7fd2\u6a94\u958b\u672c\u6a5f\u7db2\u5740\uff0c"},{"start":3.13,"end":264.647,"text":"\u5514\u597d\u76f4\u63a5\u96d9\u64ca\u500b\u6a94\u3002"},{"start":264.762,"end":282.374,"text":"\u8f38\u5165\u8a66\u7172\u6e6f\uff0c\u64b3\u5132\u5b58\uff0c"},{"start":282.448,"end":288.499,"text":"\u518d\u91cd\u65b0\u6574\u7406\u3002"},{"start":288.513,"end":289.493,"text":"\u898b\u8fd4\u540c\u4e00\u53e5\uff0c"},{"start":289.683,"end":296.817,"text":"\u5c31\u8b49\u660e\u5462\u500b\u700f\u89bd\u5668\u8a18\u4f4e\u5497\u3002"},{"start":296.842,"end":298.382,"text":"\u5462\u5ea6\u53ea\u5b58\u5047\u8cc7\u6599\uff0c"},{"start":298.422,"end":299.422,"text":"\u5514\u597d\u653e\u5bc6\u78bc\u3002"},{"start":299.579,"end":306.609,"text":"\u800c\u5bb6\u64b3\u532f\u51fa\u5099\u4efd\uff0c"},{"start":306.663,"end":322.607,"text":"\u53bb\u4e0b\u8f09\u8cc7\u6599\u593e\u6435\u8fd4\u500b\u6a94\u3002"},{"start":322.672,"end":339.217,"text":"\u7528\u6587\u5b57\u7de8\u8f2f\u5668\u6253\u958b\uff0c"},{"start":339.257,"end":351.017,"text":"\u6838\u5c0d\u5165\u9762\u6709\u8a66\u7172\u6e6f\u3002"},{"start":351.035,"end":354.545,"text":"\u5462\u4efd\u5099\u4efd\u4fc2\u53e6\u5916\u5b58\u4f4e\u55ba\u786c\u789f\u4e0a\u5605\u7d14\u6587\u5b57\u6a94\uff0c"},{"start":354.945,"end":356.605,"text":"\u7528\u6587\u5b57\u7de8\u8f2f\u5668\u5c31\u7747\u5230\u3002"},{"start":357.185,"end":358.545,"text":"\u4f62\u5514\u4fc2\u96f2\u7aef\u540c\u6b65\uff0c"},{"start":358.725,"end":360.195,"text":"\u5514\u6703\u81ea\u52d5\u50b3\u53bb\u7db2\u4e0a\uff0c"},{"start":360.475,"end":363.235,"text":"\u518d\u55ba\u5176\u4ed6\u88dd\u7f6e\u66f4\u65b0\u3002"},{"start":363.275,"end":364.745,"text":"\u4efd\u6a94\u5605\u8cc7\u6599\u5187\u9396\u4f4f\uff08\u5373\u4fc2\u672a\u52a0\u5bc6\uff09\uff0c"},{"start":365.2,"end":367.97,"text":"\u651e\u5230\u500b\u6a94\u5605\u4eba\u90fd\u53ef\u4ee5\u7747\u5230\u5165\u9762\u5605\u8cc7\u6599\u3002"},{"start":368.613,"end":369.954,"text":"\u5514\u597d\u7576\u4f62\u4fc2\u4fdd\u96aa\u7bb1\uff0c"},{"start":370.631,"end":373.094,"text":"\u5514\u597d\u96a8\u4fbf\u50b3\u7540\u4eba\u3002"},{"start":373.134,"end":374.424,"text":"\u78ba\u8a8d\u5099\u4efd\u55ba\u5ea6\uff0c"},{"start":374.474,"end":393.852,"text":"\u5148\u64b3\u6e05\u7a7a\u672c\u8ab2\u3002"},{"start":393.939,"end":405.567,"text":"\u91cd\u65b0\u6574\u7406\u61c9\u8a72\u5187\u8cc7\u6599\u3002"},{"start":405.567,"end":424.527,"text":"\u63c0\u8fd4\u5099\u4efd\uff0c"},{"start":424.609,"end":429.734,"text":"\u64b3\u532f\u5165\u9084\u539f\uff0c"},{"start":429.765,"end":441.477,"text":"\u78ba\u8a8d\u8986\u84cb\u5f8c\u518d\u91cd\u6574\u3002"},{"start":441.509,"end":448.38,"text":"\u898b\u8fd4\u8a66\u7172\u6e6f\u5148\u7b97\u6210\u529f\u3002"},{"start":448.465,"end":449.675,"text":"\u932f\u683c\u5f0f\u6703\u88ab\u62d2\u7d55\uff0c"},{"start":450.005,"end":486.435,"text":"\u5514\u6703\u84cb\u8d70\u539f\u672c\u8cc7\u6599\u3002"},{"start":486.521,"end":499.897,"text":"\u63db\u53e6\u4e00\u500b\u700f\u89bd\u5668\uff0c"},{"start":499.97,"end":523.157,"text":"\u958b\u540c\u4e00\u689d\u7db2\u5740\uff0c"},{"start":523.17,"end":529.269,"text":"\u61c9\u8a72\u672a\u6709\u8cc7\u6599\u3002"},{"start":529.291,"end":562.778,"text":"\u532f\u5165\u5099\u4efd\u5148\u6703\u898b\u5230\u3002"},{"start":562.818,"end":563.468,"text":"\u8cc7\u6599\u5514\u898b\uff0c"},{"start":563.868,"end":577.86,"text":"\u5148\u67e5\u700f\u89bd\u5668\u540c\u7db2\u5740\u6709\u5187\u8b8a\uff0c"},{"start":577.903,"end":584.212,"text":"\u4ea6\u907f\u958b\u7121\u75d5\u6a21\u5f0f\u3002"},{"start":584.212,"end":586.51,"text":"\u5187\u5099\u4efd\u53c8\u6e05\u5497\u700f\u89bd\u8cc7\u6599\uff0c"},{"start":586.79,"end":588.39,"text":"\u5c31\u5187\u5f97\u9760\u5462\u8ab2\u6551\u8fd4\u3002"}]</script>
-<p class="finenote">片內已有繁中字幕，毋須再開 CC。片中係操作重點同預期結果，唔係雲端控制台或手機實收錄影。 <a href="../media/06.mp4?pace=5cb2d569a3" download>下載影片</a> · <a href="../media/06.vtt?pace=5cb2d569a3" download>字幕檔</a></p>
-
-</details>
-<section class="lessonpart" id="steps"><div class="kicker">01</div><h2>跟住做</h2><p class="doneline">做完呢步：你部電腦嘅結果同課文寫嘅一樣。</p><p class="prepkit">先撳上面「下載本課練習」。下載後要解壓：Windows 喺 ZIP 上面撳右鍵，揀「解壓縮全部」；Mac 直接雙擊 ZIP。解壓後開「由呢度開始.txt」，唔好直接改 ZIP 入面嘅檔案。改自己嗰份，保留完成檔作對照。</p><ol class="steps"><li>今課唔使學 Python 語言，Python 只係幫你喺自己部電腦開一個臨時網址。複製 <code>starter</code> 資料夾，改名做 <code>my-lesson06</code>，終端機入去呢個資料夾，先打 <code>dir</code>／<code>ls</code>，要見到 <code>app.js</code>。Windows 打 <code>py -m http.server 8066 --bind 127.0.0.1</code>；Mac 打 <code>python3 -m http.server 8066 --bind 127.0.0.1</code>。終端機會停喺度唔郁，係正常，唔好閂。再開瀏覽器去 <code>http://localhost:8066</code>，見到「未有資料」先算啱。唔好雙擊個檔開，因為咁開記低資料嘅方式唔穩定，之後會以為資料唔見咗。</li><li>先證明瀏覽器記得住：喺輸入格自己打「試煲湯」（灰色提示字唔算填好），撳「儲存」，再重新整理。應見返同一句。呢度只存假資料，唔好放密碼。</li><li>而家先補匯出同清空。起步版撳匯出會話未完成，係題目預期，唔係你做錯。用文字編輯器開自己資料夾嘅 <code>app.js</code>，搵「TODO 1」。開 <code>finished/app.js</code>，由 <code>const blob =</code> 嗰行抄到 <code>setTimeout</code> 嗰行，一共 6 行，貼去取代 <code>throw new Error('起步版匯出未完成…')</code> 嗰行。TODO 2 將 <code>throw</code> 嗰行改做 <code>localStorage.removeItem(KEY);</code>。儲存，返瀏覽器重新整理。呢幾行唔使背，知佢係「將資料打包做檔案畀你下載」同「只刪本課嗰筆」就得。</li><li>撳「匯出備份」，去下載資料夾搵 <code>soup-backup.json</code>；如果有 <code>soup-backup (1).json</code>，揀最新嗰份。用文字編輯器打開，應見 <code>version</code> 為 1、<code>note</code> 為「試煲湯」。見到先算有備份，唔好未確認就清空。備份冇加密，攞到檔案嘅人睇得到，唔好放密碼或者私隱。</li><li>確認備份喺硬碟，先撳「清空本課」並確認。重新整理應見「未有資料」。程式只刪本課嗰筆，其他網站資料唔會被清走。</li><li>先撳揀檔嗰格，揀啱啱下載嘅 JSON，見到檔名先撳「匯入還原」，再確認覆蓋。應見「試煲湯」，重新整理仍然存在。再匯入 <code>invalid-backup.json</code>，應被拒絕，原資料保留；咁先證明錯格式唔會蓋走好資料。</li><li>保持伺服器開住，用另一個瀏覽器開完全相同網址 <code>http://localhost:8066</code>。未匯入前應冇資料，匯入備份後先有；咁就證明資料係記喺嗰個瀏覽器，唔係自動同步。屋企得一個瀏覽器就跳過呢步，寫明未試，唔影響前面。手機嘅 localhost 係手機自己，唔係電腦。做完先喺終端機按 Ctrl+C 停伺服器。</li></ol></section>
-<div class="checkcard" id="check"><div class="kicker">02</div><h2>閂片，自己試一次</h2><p class="doneline">做完呢步：你唔使睇住條片，自己都做到。</p><p>自己留低一份匯出嘅假資料 JSON 做證據就得，唔使交畀任何人。自己試一次：清空後為空、匯入後恢復、重新整理仍在；第二個瀏覽器未匯入前為空。錯格式備份要被拒絕，唔可以破壞原資料。</p><button class="btn ink" data-complete="06" aria-pressed="false">標記本課已完成</button><span id="saveNote" role="status"></span><p id="offlineNote" hidden>呢個瀏覽器未能記住進度。練習檔仲喺度，記低做到邊一課就得。</p></div>
-<section class="lessonpart"><div class="kicker">03</div><h2>結果唔啱，先查呢度</h2><p>見到「起步版匯出未完成」：即係 TODO 未補好，返跟住做第 3 步，唔係資料唔見。資料唔見：先核對係咪同一個瀏覽器、同一條完整網址；<code>localhost</code> 同 <code>127.0.0.1</code> 係唔同來源，資料唔會自動跟住搬。唔好用無痕模式當長期保存。儲存被封鎖或容量不足，畫面會報錯；改用一般視窗再匯入。冇有效備份而瀏覽器資料已刪除，本課冇雲端副本可救返。</p></section><details class="more"><summary>官方文件同延伸閱讀（多數係英文頁，唔使全頁睇晒，只睇連結寫明嗰一節就得）</summary><ul><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">MDN：localStorage 的保存範圍與限制</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/set_up_a_local_testing_server">MDN：本機測試伺服器</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Blob">MDN：將資料變成可下載檔案（Blob，英文頁）</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/File/text">MDN：讀取文字檔內容（英文頁）</a></li></ul></details>
-<div class="paging" id="next"><a href="05.html">← 上一課 <small>推錯版，救返張圖</small></a><a href="07.html">下一課 →<small>個掣點搵後台？</small></a></div></div>
-<aside><div class="asidecard" id="lab-kit"><div class="kicker">開工前清單 / 06</div><h2>開工前清單（唔使重做）</h2><h3>要準備咩？</h3><p>電腦、兩個瀏覽器、純文字編輯器及 Python 3。下載練習檔，跟 README 用固定 localhost 網址開啟；唔好雙擊 file: 網址測保存。</p><h3>使唔使畀錢？</h3><p>只用本機，毋須帳戶、付款資料或雲端服務。Python 同瀏覽器免費；本課未設定線上同步。</p><a class="btn blue" download href="../practice/06.zip">下載本課練習 <b>↓</b></a><small>解壓後先開「由呢度開始.txt」。</small></div><div class="asideanchors"><a href="#large-transcript">睇完整大字講稿</a><a href="#steps">01　跟住做</a><a href="#check">02　驗收作品</a><a href="../resources.html">常用名詞同收費 ↗</a></div></aside></div></main>
-<footer><div class="wrap foot"><a class="brand" href="../index.html"><img src="../assets/favicon.png?brand=8cb86164195b" width="34" height="34" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a><span>香港廣東話 · 軟件自學工房 · Wong wai</span><a href="../classic/">原站概念教室 ↗</a></div></footer></body></html>
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
+  <meta name="description" content="記低資料，自己備份：用瀏覽器本機儲存假資料，練習匯出未加密 JSON 備份、清空本課資料、再匯入還原，並比較另一個瀏覽器的保存狀態。">
+  <title>第 06 課：記低資料，自己備份｜雲端搭檔</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/reader-v2.css">
+  <link rel="stylesheet" href="../assets/learning.css">
+  <link rel="stylesheet" href="../assets/large-captions.css">
+  <script defer src="../assets/reader-v2.js"></script>
+  <script defer src="../assets/learning.js"></script>
+  <script defer src="../assets/large-captions.js"></script>
+</head>
+<body data-page="lessons/06.html">
+  <a class="skip-link" href="#main">跳去主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" aria-label="雲端搭檔首頁"><img src="../assets/cloud-trio-icon.png" width="42" height="42" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="主選單"><a href="../index.html#curriculum">十課路線</a><a href="../resources.html">工具手冊</a><a href="../share.html">分享教材</a></nav>
+        <div class="mode-picker" role="group" aria-label="選擇學習顯示模式"><button type="button" data-mode="self" aria-pressed="true">自學</button><button type="button" data-mode="teach" aria-pressed="false">導師示範</button></div>
+      </div>
+    </div>
+    <div class="readbar" id="reading-controls" data-reader-toolbar hidden><div class="readbar-inner"><strong>文字大小</strong><div class="readchoices" role="group" aria-label="文字大小"><button type="button" data-reader-size="small" aria-pressed="false">細字</button><button type="button" data-reader-size="medium" aria-pressed="true">中字</button><button type="button" data-reader-size="large" aria-pressed="false">大字</button></div></div></div>
+  </header>
+  <main id="main" data-lesson="06" data-lesson-shell>
+    <div class="wrap lesson-top">
+      <div class="breadcrumb"><a href="../index.html">首頁</a><span aria-hidden="true">/</span><a href="../index.html#curriculum">十課路線</a><span aria-hidden="true">/</span><span>第 06 課</span></div>
+      <span class="lesson-route-label elective">選修路線 · 第 06 課</span>
+      <div class="lesson-title-row"><div><div class="lesson-label">選修 ROUTE / 06 — 8 個小步驟</div><h1>記低資料，自己備份</h1><p>用瀏覽器本機儲存假資料，練習匯出未加密 JSON 備份、清空本課資料、再匯入還原，並比較另一個瀏覽器的保存狀態。</p></div><aside class="lesson-outcome"><small>今課做到呢度就算完成</small>在固定的本機網址下，親手證明資料可在同一瀏覽器重新整理後保留；下載並核對自己的備份，再安全地清空與還原，並知道資料不是雲端同步、備份不加密。</aside></div>
+      <div class="lesson-progress" role="progressbar" aria-label="十課路線位置" aria-valuemin="1" aria-valuemax="10" aria-valuenow="06"><span style="--progress:60%"></span></div>
+    </div>
+    <div class="wrap">
+      <nav class="task-path" aria-label="今課學習流程">
+        <a href="#prepare" data-step-link aria-current="step"><b>01</b>先準備</a><a href="#watch" data-step-link><b>02</b>睇片</a><a href="#steps" data-step-link><b>03</b>跟住做</a><a href="#check" data-step-link><b>04</b>自我核對</a><a href="#next" data-step-link><b>05</b>完成／下一步</a>
+      </nav>
+      <p class="nowstep" id="nowtext" aria-live="polite"><strong>而家</strong><span>先睇準備提示，再按次序完成今課。</span></p>
+    </div>
+    <div class="wrap lesson-workspace">
+      <section class="panel video-panel" id="watch" data-current-step data-step-title="睇片：可以開字幕或先睇講稿" aria-labelledby="video-title">
+        <div class="panel-head"><strong id="video-title">睇片 · 第 06 課</strong><span>MP4 · 原生播放控制</span></div>
+        <div class="video-wrap"><video id="lesson-video" data-course-video controls playsinline preload="metadata" poster="../media/06.jpg" aria-label="第 06 課：記低資料，自己備份 粵語教學影片"><source src="../media/06.mp4?pace=5cb2d569a3" type="video/mp4"><track kind="captions" src="../media/06.vtt?pace=5cb2d569a3" srclang="zh-Hant" label="繁體中文字幕" default>你的瀏覽器未能播放 HTML5 影片。</video></div>
+        <p class="video-error" data-video-error role="status" aria-live="polite" hidden>影片暫時播唔到。可先重新整理；仍未得，可展開同步大字字幕／完整講稿，或者下載影片後再看。</p>
+        <p class="video-caption">第 06 課影片 · 片長只計睇片時間，跟做可分段完成。 可以用影片下方控制播放、暫停、調音量、字幕及全螢幕。</p>
+        <div class="player-links"><a href="../media/06.mp4?pace=5cb2d569a3" download>下載本課影片 ↓</a><a href="../media/06.vtt?pace=5cb2d569a3" download>下載繁體字幕 ↓</a></div>
+        <div class="video-interactions">
+          <details class="large-captions" id="watch-extras">
+            <summary>同步大字字幕、播放輔助及完整講稿</summary>
+            <div id="caption-reading-controls" hidden>
+              <p id="large-caption-text" class="large-caption-text" aria-live="polite" aria-atomic="true">撳播放掣，就會見到大字字幕。</p>
+              <button id="caption-reset" type="button" aria-controls="lesson-video" disabled>由頭睇（暫停）</button>
+              <p class="caption-help">影片播到邊，呢度就顯示相應字幕。可揀 1.0 或 0.95 倍速、重聽一句，或切換跟做／只想重溫。</p>
+            </div>
+            <details class="transcript"><summary>展開完整大字講稿</summary><div class="transcript-body">先跟練習檔開本機網址，
+唔好直接雙擊個檔。
+輸入試煲湯，撳儲存，
+再重新整理。
+見返同一句，
+就證明呢個瀏覽器記低咗。
+呢度只存假資料，
+唔好放密碼。
+而家撳匯出備份，
+去下載資料夾搵返個檔。
+用文字編輯器打開，
+核對入面有試煲湯。
+呢份備份係另外存低喺硬碟上嘅純文字檔，
+用文字編輯器就睇到。
+佢唔係雲端同步，
+唔會自動傳去網上，
+再喺其他裝置更新。
+份檔嘅資料冇鎖住（即係未加密），
+攞到個檔嘅人都可以睇到入面嘅資料。
+唔好當佢係保險箱，
+唔好隨便傳畀人。
+確認備份喺度，
+先撳清空本課。
+重新整理應該冇資料。
+揀返備份，
+撳匯入還原，
+確認覆蓋後再重整。
+見返試煲湯先算成功。
+錯格式會被拒絕，
+唔會蓋走原本資料。
+換另一個瀏覽器，
+開同一條網址，
+應該未有資料。
+匯入備份先會見到。
+資料唔見，
+先查瀏覽器同網址有冇變，
+亦避開無痕模式。
+冇備份又清咗瀏覽資料，
+就冇得靠呢課救返。</div></details>
+            <details class="chapter-list"><summary>影片操作位置（22 段，可按時間跳播）</summary><ol><li><button type="button" data-seek="4.630"><time>00:04</time><span>照README喺starter開終端</span></button></li>
+<li><button type="button" data-seek="24.630"><time>00:24</time><span>Windows跑py -m http.server 8066 --bind 127.0.0.1；Mac/Linux跑python3 -m http.server 8066 --bind 127.0.0.1</span></button></li>
+<li><button type="button" data-seek="54.630"><time>00:54</time><span>用純文字編輯器開app.js，搵TODO 1</span></button></li>
+<li><button type="button" data-seek="79.630"><time>01:19</time><span>從finished/app.js複製Blob下載步驟，取代TODO 1嘅throw嗰行</span></button></li>
+<li><button type="button" data-seek="159.630"><time>02:39</time><span>搵TODO 2，將throw嗰行改成localStorage.removeItem(KEY);</span></button></li>
+<li><button type="button" data-seek="224.630"><time>03:44</time><span>儲存app.js</span></button></li>
+<li><button type="button" data-seek="234.630"><time>03:54</time><span>開http://localhost:8066/；保持伺服器開住</span></button></li>
+<li><button type="button" data-seek="266.027"><time>04:26</time><span>搵記錄格，輸入試煲湯</span></button></li>
+<li><button type="button" data-seek="277.352"><time>04:37</time><span>撳儲存</span></button></li>
+<li><button type="button" data-seek="283.493"><time>04:43</time><span>重新整理練習頁</span></button></li>
+<li><button type="button" data-seek="291.778"><time>04:51</time><span>核對重整後仍有「試煲湯」</span></button></li>
+<li><button type="button" data-seek="301.607"><time>05:01</time><span>撳「匯出備份」，等下載</span></button></li>
+<li><button type="button" data-seek="308.588"><time>05:08</time><span>開下載資料夾，搵soup-backup.json</span></button></li>
+<li><button type="button" data-seek="324.212"><time>05:24</time><span>用純文字編輯器開備份檔</span></button></li>
+<li><button type="button" data-seek="341.012"><time>05:41</time><span>核對version係1、note係「試煲湯」</span></button></li>
+<li><button type="button" data-seek="375.837"><time>06:15</time><span>返練習頁</span></button></li>
+<li><button type="button" data-seek="380.837"><time>06:20</time><span>撳「清空本課」</span></button></li>
+<li><button type="button" data-seek="386.837"><time>06:26</time><span>確認清空</span></button></li>
+<li><button type="button" data-seek="395.552"><time>06:35</time><span>重新整理練習頁</span></button></li>
+<li><button type="button" data-seek="399.552"><time>06:39</time><span>核對顯示「未有資料」</span></button></li>
+<li><button type="button" data-seek="406.527"><time>06:46</time><span>撳「選 JSON 備份」</span></button></li>
+<li><button type="button" data-seek="412.527"><time>06:52</time><span>揀下載嘅soup-backup.json</span></button></li>
+<li><button type="button" data-seek="425.697"><time>07:05</time><span>撳「匯入還原」</span></button></li>
+<li><button type="button" data-seek="431.473"><time>07:11</time><span>確認覆蓋本課記錄</span></button></li>
+<li><button type="button" data-seek="437.473"><time>07:17</time><span>重新整理練習頁</span></button></li>
+<li><button type="button" data-seek="443.317"><time>07:23</time><span>核對還原後見返「試煲湯」</span></button></li>
+<li><button type="button" data-seek="451.428"><time>07:31</time><span>揀invalid-backup.json</span></button></li>
+<li><button type="button" data-seek="466.428"><time>07:46</time><span>撳「匯入還原」</span></button></li>
+<li><button type="button" data-seek="472.428"><time>07:52</time><span>核對顯示拒絕</span></button></li>
+<li><button type="button" data-seek="479.428"><time>07:59</time><span>核對「試煲湯」仍在</span></button></li>
+<li><button type="button" data-seek="487.880"><time>08:07</time><span>開另一個瀏覽器，保持伺服器開住</span></button></li>
+<li><button type="button" data-seek="501.117"><time>08:21</time><span>輸入http://localhost:8066/並開啟</span></button></li>
+<li><button type="button" data-seek="524.232"><time>08:44</time><span>核對新瀏覽器顯示「未有資料」</span></button></li>
+<li><button type="button" data-seek="530.738"><time>08:50</time><span>揀下載嘅soup-backup.json</span></button></li>
+<li><button type="button" data-seek="542.738"><time>09:02</time><span>撳「匯入還原」</span></button></li>
+<li><button type="button" data-seek="547.738"><time>09:07</time><span>確認覆蓋本課記錄</span></button></li>
+<li><button type="button" data-seek="554.738"><time>09:14</time><span>核對見返「試煲湯」</span></button></li>
+<li><button type="button" data-seek="565.860"><time>09:25</time><span>如資料唔見，核對瀏覽器及完整網址</span></button></li>
+<li><button type="button" data-seek="579.175"><time>09:39</time><span>確認用一般視窗，唔係無痕模式</span></button></li></ol></details>
+          </details>
+        </div>
+        <script type="application/json" id="lesson-caption-cues">[{"start":0.43,"end":2.8,"text":"先跟練習檔開本機網址，"},{"start":3.13,"end":264.647,"text":"唔好直接雙擊個檔。"},{"start":264.762,"end":282.374,"text":"輸入試煲湯，撳儲存，"},{"start":282.448,"end":288.499,"text":"再重新整理。"},{"start":288.513,"end":289.493,"text":"見返同一句，"},{"start":289.683,"end":296.817,"text":"就證明呢個瀏覽器記低咗。"},{"start":296.842,"end":298.382,"text":"呢度只存假資料，"},{"start":298.422,"end":299.422,"text":"唔好放密碼。"},{"start":299.579,"end":306.609,"text":"而家撳匯出備份，"},{"start":306.663,"end":322.607,"text":"去下載資料夾搵返個檔。"},{"start":322.672,"end":339.217,"text":"用文字編輯器打開，"},{"start":339.257,"end":351.017,"text":"核對入面有試煲湯。"},{"start":351.035,"end":354.545,"text":"呢份備份係另外存低喺硬碟上嘅純文字檔，"},{"start":354.945,"end":356.605,"text":"用文字編輯器就睇到。"},{"start":357.185,"end":358.545,"text":"佢唔係雲端同步，"},{"start":358.725,"end":360.195,"text":"唔會自動傳去網上，"},{"start":360.475,"end":363.235,"text":"再喺其他裝置更新。"},{"start":363.275,"end":364.745,"text":"份檔嘅資料冇鎖住（即係未加密），"},{"start":365.2,"end":367.97,"text":"攞到個檔嘅人都可以睇到入面嘅資料。"},{"start":368.613,"end":369.954,"text":"唔好當佢係保險箱，"},{"start":370.631,"end":373.094,"text":"唔好隨便傳畀人。"},{"start":373.134,"end":374.424,"text":"確認備份喺度，"},{"start":374.474,"end":393.852,"text":"先撳清空本課。"},{"start":393.939,"end":405.567,"text":"重新整理應該冇資料。"},{"start":405.567,"end":424.527,"text":"揀返備份，"},{"start":424.609,"end":429.734,"text":"撳匯入還原，"},{"start":429.765,"end":441.477,"text":"確認覆蓋後再重整。"},{"start":441.509,"end":448.38,"text":"見返試煲湯先算成功。"},{"start":448.465,"end":449.675,"text":"錯格式會被拒絕，"},{"start":450.005,"end":486.435,"text":"唔會蓋走原本資料。"},{"start":486.521,"end":499.897,"text":"換另一個瀏覽器，"},{"start":499.97,"end":523.157,"text":"開同一條網址，"},{"start":523.17,"end":529.269,"text":"應該未有資料。"},{"start":529.291,"end":562.778,"text":"匯入備份先會見到。"},{"start":562.818,"end":563.468,"text":"資料唔見，"},{"start":563.868,"end":577.86,"text":"先查瀏覽器同網址有冇變，"},{"start":577.903,"end":584.212,"text":"亦避開無痕模式。"},{"start":584.212,"end":586.51,"text":"冇備份又清咗瀏覽資料，"},{"start":586.79,"end":588.39,"text":"就冇得靠呢課救返。"}]</script>
+        <script type="application/json" id="lesson-action-windows">[{"after":2,"start":4.63,"end":264.646667,"label":"照README啟動伺服器、補TODO 1及2，儲存並開http://localhost:8066/","steps":[{"start":4.63,"end":24.63,"label":"照README喺starter開終端"},{"start":24.63,"end":54.63,"label":"Windows跑py -m http.server 8066 --bind 127.0.0.1；Mac/Linux跑python3 -m http.server 8066 --bind 127.0.0.1"},{"start":54.63,"end":79.63,"label":"用純文字編輯器開app.js，搵TODO 1"},{"start":79.63,"end":159.63,"label":"從finished/app.js複製Blob下載步驟，取代TODO 1嘅throw嗰行"},{"start":159.63,"end":224.63,"label":"搵TODO 2，將throw嗰行改成localStorage.removeItem(KEY);"},{"start":224.63,"end":234.63,"label":"儲存app.js"},{"start":234.63,"end":264.646667,"label":"開http://localhost:8066/；保持伺服器開住"}]},{"after":3,"start":266.026667,"end":276.466667,"label":"搵記錄格，輸入試煲湯","caption":"輸入試煲湯，"},{"after":3,"start":277.351667,"end":282.373333,"label":"撳儲存","caption":"輸入試煲湯，撳儲存，"},{"after":4,"start":283.493333,"end":288.498333,"label":"重新整理練習頁"},{"after":6,"start":291.778333,"end":296.816667,"label":"核對重整後仍有「試煲湯」"},{"after":9,"start":301.606667,"end":306.608333,"label":"撳「匯出備份」，等下載"},{"after":10,"start":308.588333,"end":322.606667,"label":"開下載資料夾，搵soup-backup.json"},{"after":11,"start":324.211667,"end":339.216667,"label":"用純文字編輯器開備份檔"},{"after":12,"start":341.011667,"end":351.016667,"label":"核對version係1、note係「試煲湯」"},{"after":23,"start":375.836667,"end":393.851667,"label":"返練習頁，撳「清空本課」並確認","steps":[{"start":375.836667,"end":380.836667,"label":"返練習頁"},{"start":380.836667,"end":386.836667,"label":"撳「清空本課」"},{"start":386.836667,"end":393.851667,"label":"確認清空"}]},{"after":24,"start":395.551667,"end":405.566667,"label":"重新整理，核對顯示「未有資料」","steps":[{"start":395.551667,"end":399.551667,"label":"重新整理練習頁"},{"start":399.551667,"end":405.566667,"label":"核對顯示「未有資料」"}]},{"after":25,"start":406.526667,"end":424.526667,"label":"撳「選 JSON 備份」，揀下載嘅soup-backup.json","steps":[{"start":406.526667,"end":412.526667,"label":"撳「選 JSON 備份」"},{"start":412.526667,"end":424.526667,"label":"揀下載嘅soup-backup.json"}]},{"after":26,"start":425.696667,"end":429.733333,"label":"撳「匯入還原」"},{"after":27,"start":431.473333,"end":441.476667,"label":"確認覆蓋本課記錄，再重新整理","steps":[{"start":431.473333,"end":437.473333,"label":"確認覆蓋本課記錄"},{"start":437.473333,"end":441.476667,"label":"重新整理練習頁"}]},{"after":28,"start":443.316667,"end":448.348333,"label":"核對還原後見返「試煲湯」"},{"after":30,"start":451.428333,"end":486.435,"label":"揀invalid-backup.json並匯入，核對拒絕且「試煲湯」仍在","steps":[{"start":451.428333,"end":466.428333,"label":"揀invalid-backup.json"},{"start":466.428333,"end":472.428333,"label":"撳「匯入還原」"},{"start":472.428333,"end":479.428333,"label":"核對顯示拒絕"},{"start":479.428333,"end":486.435,"label":"核對「試煲湯」仍在"}]},{"after":31,"start":487.88,"end":499.896667,"label":"開另一個瀏覽器，保持伺服器開住"},{"after":32,"start":501.116667,"end":523.156667,"label":"輸入http://localhost:8066/並開啟"},{"after":33,"start":524.231667,"end":529.268333,"label":"核對新瀏覽器顯示「未有資料」"},{"after":34,"start":530.738333,"end":562.775,"label":"揀下載備份、匯入並確認，核對「試煲湯」","steps":[{"start":530.738333,"end":542.738333,"label":"揀下載嘅soup-backup.json"},{"start":542.738333,"end":547.738333,"label":"撳「匯入還原」"},{"start":547.738333,"end":554.738333,"label":"確認覆蓋本課記錄"},{"start":554.738333,"end":562.775,"label":"核對見返「試煲湯」"}]},{"after":36,"start":565.86,"end":577.86,"label":"如資料唔見，核對瀏覽器及完整網址"},{"after":37,"start":579.175,"end":584.211667,"label":"確認用一般視窗，唔係無痕模式"}]</script>
+      </section>
+      <aside class="guide-column" aria-label="課堂快捷工具">
+        <div class="guide-card"><span class="small-label">本課成果</span><h2>做到目標先撳完成</h2><p>在固定的本機網址下，親手證明資料可在同一瀏覽器重新整理後保留；下載並核對自己的備份，再安全地清空與還原，並知道資料不是雲端同步、備份不加密。</p>
+          <a class="button practice-download" href="../practice/06.zip" download>下載第 06 課練習包 ↓</a>
+          <p class="fineprint">先下載並解壓；唔好喺 ZIP 預覽內改。片長唔等於完成時間，跟做可以分段。</p>
+          <nav class="guide-nav" aria-label="今課快速跳轉"><a href="#prepare" data-step-link aria-current="step">01 · 先準備</a><a href="#watch" data-step-link>02 · 睇片</a><a href="#steps" data-step-link>03 · 跟住做</a><a href="#check" data-step-link>04 · 核對</a></nav>
+        </div>
+      </aside>
+      <section class="lesson-section" id="prepare" data-current-step data-step-title="先準備：睇清楚設備和課前條件" aria-labelledby="prepare-title">
+        <span class="small-label">開工前 10 秒</span><h2 id="prepare-title">先準備好</h2><div class="risk-card"><strong>備份只喺自己手動搬</strong><p>資料儲存在瀏覽器 localStorage；JSON 備份係未加密的普通文字檔，須自己匯出、保管及還原，唔會自動同步。</p></div>
+        <p class="step-help">本課練習包：<a href="../practice/06.zip" download>下載第 06 課 ZIP ↓</a>。ZIP 係壓縮包，要先解壓縮，先可以操作入面檔案。</p>
+      </section>
+      <section class="lesson-section" id="steps" data-current-step data-step-title="跟住做：逐項完成並核對結果" aria-labelledby="steps-title">
+        <span class="small-label">STEP BY STEP</span><h2 id="steps-title">跟住做 · 8 個小步驟</h2><ol class="step-list"><li id="step-01"><span>下載並解壓本課練習 ZIP，開啟「由呢度開始.txt」，複製 starter 資料夾作自己的練習；準備電腦、文字編輯器及 Python 3。</span></li> <li id="step-02"><span>按指引開終端機、進入自己的練習資料夾，確認見到 app.js；啟動綁定 127.0.0.1 的本機伺服器，以 http://localhost:8066 開啟頁面，確認顯示「未有資料」。不要直接雙擊 HTML 檔。</span></li> <li id="step-03"><span>輸入假資料「試煲湯」，按「儲存」並重新整理，確認資料仍在；不可輸入密碼或私隱。</span></li> <li id="step-04"><span>在 app.js 完成兩個 TODO：從 finished/app.js 複製 Blob 下載程式以完成匯出；把清空處的 throw 改為 localStorage.removeItem(KEY)。重新整理後再操作。</span></li> <li id="step-05"><span>按「匯出備份」，在下載資料夾開啟 soup-backup.json，核對 version 為 1、note 為「試煲湯」；確認硬碟上有備份後才按「清空本課」，再整理並確認顯示「未有資料」。</span></li> <li id="step-06"><span>選取有效 JSON 並按「匯入還原」、確認覆蓋；確認「試煲湯」恢復且重新整理後仍在。再試匯入 invalid-backup.json，確認遭拒絕而原資料保留。</span></li> <li id="step-07"><span>伺服器保持開啟時，用另一個瀏覽器開相同網址，確認匯入前沒有資料、匯入備份後才出現資料；若沒有第二個瀏覽器可跳過並註明未試。最後在終端機按 Ctrl+C 停止伺服器。</span></li> <li id="step-08"><span>自行按「標記本課已完成」作進度記錄；驗收可自行保留一份匯出的假資料 JSON，不必提交給任何人。</span></li></ol>
+      </section>
+      <section class="lesson-section lesson-check" id="check" data-current-step data-step-title="自我核對：確認學到的結果" aria-labelledby="check-title">
+        <span class="small-label">自己試一次</span><h2 id="check-title">自我核對</h2><p>在固定的本機網址下，親手證明資料可在同一瀏覽器重新整理後保留；下載並核對自己的備份，再安全地清空與還原，並知道資料不是雲端同步、備份不加密。</p><p class="tip"><strong>卡住時：</strong>返到上面對照今課步驟，先核對你有冇喺正確檔案操作、儲存後有冇重新整理，以及畫面上實際答案。</p>
+        <button class="button" type="button" data-mark-complete aria-pressed="false">標記本課已完成</button><p id="saveNote" role="status" aria-live="polite">完成進度只存喺呢個瀏覽器；如果無法儲存，記低課號就得。</p>
+      </section>
+      <section class="lesson-section course-details" id="details" aria-labelledby="details-title">
+        <span class="small-label">按需要展開</span><h2 id="details-title">名詞白話解釋、細節與原始參考</h2>
+        <details class="explain"><summary>本課 7 個名詞白話解釋</summary><ul><li>瀏覽器本機儲存（localStorage）：網頁把資料放在目前瀏覽器的儲存空間；不同瀏覽器或來源不會自動共用。</li>
+<li>JSON（JavaScript Object Notation）：按固定格式排列的純文字資料；本課用它作可讀、可匯入的備份檔。</li>
+<li>Blob：把程式中的資料包裝成可供瀏覽器下載的檔案內容；練習用它產生 JSON 備份。</li>
+<li>本機伺服器／localhost：在自己電腦暫時提供練習網頁的服務；localhost 指正在使用的裝置，不代表網上雲端。</li>
+<li>來源（origin）：由網址協定、主機名及連接埠組成的網站範圍；瀏覽器按來源分開保存資料。</li>
+<li>TODO：練習程式中標示尚待完成的位置；本課只需按指示補上匯出及清空兩段程式。</li>
+<li>未加密純文字：備份沒有保護或上鎖，取得檔案的人可直接閱讀，因此不能放密碼或私隱。</li></ul></details>
+        <details class="explain"><summary>進階限制與驗收細節</summary><ul><li>本課示範的用途是瀏覽器本機保存及手動備份／還原，不能描述成雲端同步、自動備份或跨裝置自動恢復。</li>
+<li>必須提醒只用假資料，不能把密碼或私隱放進本機紀錄或 JSON 備份；備份不加密，任何取得檔案的人都可讀取。</li>
+<li>清空只移除本課專屬 localStorage 鍵，不可用 localStorage.clear() 清除同一來源的其他資料；執行前先確認備份已下載。</li>
+<li>有效匯入會覆蓋本課單筆記錄而不合併；先驗證格式再寫入，錯格式須拒絕且保留既有資料。</li>
+<li>練習需以固定網址 http://localhost:8066 經本機伺服器開啟，不應直接雙擊 file:；localhost 與 127.0.0.1、不同瀏覽器／設定檔都可能對應不同保存範圍。</li>
+<li>若沒有有效備份而瀏覽器資料已刪除，本課沒有雲端副本可救回；無痕模式不適合作長期保存。</li>
+<li>第二個瀏覽器驗收可因設備不足跳過並註明未試，不影響前面驗收；不要將練習 JSON 提交給任何人。</li>
+<li>課程的原有標題、廣東話用語、粵語影片與繁體字幕、大字字幕／講稿、逐步操作和安全警告都屬本課內容。</li></ul></details>
+        <details class="explain"><summary>影片和頁內互動說明</summary><ul><li>練習頁以 localStorage 保存一筆本課 note；同一瀏覽器及來源重新整理仍可讀取，換瀏覽器、設定檔或來源不會自動共享。程式使用本課專屬鍵 trio-lesson06-note-v1，清空只移除該鍵，不會清除同來源其他網站資料。</li>
+<li>starter 起步版的儲存、讀取及匯入已可用；匯出和清空兩個 TODO 尚未完成時會顯示未完成錯誤，按課文修改後才可下載或清除。finished/app.js 提供對照。</li>
+<li>匯出會把 version 1 及 note 打包為名為 soup-backup.json 的 JSON 文字檔下載；此檔案是另存於硬碟的本機備份，不會自動上傳或同步到雲端，且沒有加密。</li>
+<li>匯入需先選檔，檔案上限 16 KB；只接受 version 為 1、note 為 1 至 500 字，且只含 version、note 欄位的格式。有效檔案須另行確認，並會覆蓋本課現有記錄而非合併；格式錯誤不會覆蓋原資料。</li>
+<li>Python 3 在本課只用來啟動綁定 127.0.0.1 的臨時本機伺服器，不是要學 Python 語言。localhost 是當前裝置本身；手機的 localhost 不是電腦。須固定協定、主機名及連接埠，localhost 與 127.0.0.1 屬不同來源。</li>
+<li>頁面影片使用原生播放控制及繁體中文字幕；另有可展開的大字字幕、跟隨影片時間更新的字幕文字、完整大字講稿及影片／字幕下載。</li>
+<li>本課完成按鈕會切換已完成狀態並記錄課程進度；若瀏覽器不能保存進度，頁面提示學員自行記下進度。</li></ul></details>
+        <details class="explain"><summary>本課官方延伸資料（可略過）</summary><ul><li><a href="https://www.python.org/downloads/" target="_blank" rel="noopener noreferrer">官方參考資料（www.python.org）↗</a></li> <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage" target="_blank" rel="noopener noreferrer">官方參考資料（developer.mozilla.org）↗</a></li> <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/set_up_a_local_testing_server" target="_blank" rel="noopener noreferrer">官方參考資料（developer.mozilla.org）↗</a></li> <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Blob" target="_blank" rel="noopener noreferrer">官方參考資料（developer.mozilla.org）↗</a></li> <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/File/text" target="_blank" rel="noopener noreferrer">官方參考資料（developer.mozilla.org）↗</a></li></ul></details>
+      </section>
+      <section class="lesson-section" id="next" data-current-step data-step-title="課程完成：決定繼續還是稍後再做" aria-labelledby="next-title">
+        <span class="small-label">完成後</span><h2 id="next-title">停喺度，或者接住學</h2><p>完成目標後，可以先標記本課；進度只會留在目前瀏覽器。也可以分幾次學，唔使一次做完。</p><nav class="lesson-nav"><a href="05.html"><small>上一課</small>第 05 課</a><a href="07.html"><small>下一步 · 按次序繼續</small>第 07 課 →</a></nav>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><a class="brand" href="../index.html"><img src="../assets/favicon.png" width="36" height="36" alt=""><span>雲端搭檔<small>CLOUD TRIO LAB</small></span></a><span>香港廣東話 · 十課實作課</span><a href="../downloads/cloud-trio-course.zip">下載完整課程包</a></div></footer>
+</body>
+</html>
