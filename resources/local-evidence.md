@@ -177,13 +177,3 @@ PY
 `done=0` 係未完成，`done=1` 係已完成。重新開連線仍讀到 1，證明呢次更新已保存喺同一個本機檔案。重做時由第一節開新目錄，避免再建同一張表而出錯。
 
 呢段只係 SQLite 資料操作對照，冇啟動 Worker、冇 D1 binding，亦冇測口令或 401。第08課嘅 D1 雲端資料庫要另外建立同部署。兩部裝置讀寫同一條 HTTPS 網址，先係課程要求嘅雲端同步驗收。
-
-## 今次實際執行嘅證據
-
-2026-12-09 喺 Linux 沙盒實際執行，隔離目錄係 `/tmp/cloud-trio-evidence-6b34kola`。HTTP 伺服器測完已停止；本機 Git 同 SQLite 檔案保留喺該目錄。暫存目錄可能由系統清理，課程保存嘅係以下文字記錄。
-
-補充畫面資料放喺 `/home/ubuntu/trio_lab/course/production/evidence/03.json`、`05.json` 同 `08.json`。每份最多五行，內容都來自今次結果。
-
-原始記錄同樣放喺 evidence 目錄：`03-git-transcript.txt` 記錄提交同本機 Push；`05-revert-transcript.txt` 記錄還原後內容及歷史；`05-http-transcript.txt` 記錄實際 curl 請求；`08-sqlite-transcript.txt` 記錄 SQLite 操作同三次讀取。
-
-今次只完成本機對照。GitHub 發佈、Cloudflare 部署同兩機驗收都冇執行，課程章節檔案亦冇更改。
